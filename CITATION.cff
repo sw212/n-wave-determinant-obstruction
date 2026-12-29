@@ -1,7 +1,7 @@
 cff-version: "1.2.0"
 message: "Please cite the versioned research draft when referring to the proposed result or its verification code."
 title: "A finite-separability obstruction for the N-wave determinant"
-version: "0.1.1"
+version: "0.1.2"
 authors:
   - family-names: "Welsh"
     given-names: "Stefan"
@@ -13,6 +13,6 @@ preferred-citation:
     - family-names: "Welsh"
       given-names: "Stefan"
   year: 2026
-  version: "0.1.1"
-  notes: "Research draft dated 29 December 2026. Revision adds the smooth joint-kernel and value-only velocity-count results. Proposed proof awaiting independent review. The manuscript describes human and AI contributions."
-  url: "https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.1"
+  version: "0.1.2"
+  notes: "Research draft dated 29 December 2026. Revision proves the sharp six-position minimum for five doublets within the smooth autonomous anchored finite-jet class; the unrestricted case remains open. Proposed proof awaiting independent review. The manuscript describes human and AI contributions."
+  url: "https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.2"

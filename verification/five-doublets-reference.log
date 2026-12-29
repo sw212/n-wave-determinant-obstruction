@@ -1,0 +1,5 @@
+special pencil: 200 exact residue identities; coefficient rank 6 and residue span rank 4 at 4 width tuples
+transport: 5040 split resonances, 560 unequal-speed edge spans of rank 4, 480 four-wave shortcut lists
+spin invariants at lengths 1..5: [0, 1, 1, 3, 6]; two degree-5 cyclic evaluations (trace, shuffle)/i: (2, 12), (-2, 4)
+grade 2..10 upper costs: [1, 1, 2, 3, 4, 4, 5, 5, 6]; 35 Chen period counts, degree-10 extraction restricted to weights 10..14
+PASS: exact finite checks (not a verification of the analytic theorems)
