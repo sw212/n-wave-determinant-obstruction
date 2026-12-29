@@ -1,5 +1,11 @@
 # Revision history
 
+## v0.1.11 — 29 December 2026
+
+- Added §§44–47, effective compact seam obstruction at positive simple critical-line zeta ordinates, exact finite-cutoff local lifts, finite cost and lifetime lower/upper bounds.
+- Wide-core one-sided smooth and two-sided Lipschitz examples with invisible cusp. A weakly continuous effective path cannot stay compact on a time interval; jointly compact times form a meagre set. Quantitative moment lower bound excludes specified double-exponential tails, without establishing sharp decay thresholds.
+- Updated independent verification. The signed packet evolution remains a chosen research law, not an arithmetic axiom. Earlier releases remain unchanged.
+
 ## v0.1.10 — 29 December 2026
 
 - Added §§40–43. Every finite feasible bare budget has a unique physical extremizer saturating the exact pointwise boundary cap. For each fixed nonempty admissible finite or infinite spectrum, the first two excess coefficients come from endpoint Poisson mass and the reduced resolvent. The leading coefficient is positive; no pointwise endpoint limit or simple-eigenvalue assumption is needed.

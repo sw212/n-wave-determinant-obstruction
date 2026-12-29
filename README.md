@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.10 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.11 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.10.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.10.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.11.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.11.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -24,6 +24,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 
 **Exact finite-budget law (§§40–43).** At every feasible finite bare budget, the unique physical minimizer saturates the entire boundary ceiling: its modulus is the smaller of the physical optimum and the local bare ceiling. For every fixed admissible finite or infinite spectrum, the excess over the relaxed optimum has a positive inverse-square-root term and an explicit inverse-budget term, including multiple top singular values. For each fixed finite spectrum the expansion converges; a moving one-pair example shows why its coefficients are not uniform. This concerns a chosen norm, not a new spatial site count.
 
+**Compact effective seam obstruction (§§44–47).** For three distinct widths with nonnegative compact initial profiles, no two-sided material-L¹-differentiable effective lift can match the signed N-wave law at every positive simple critical-line zeta ordinate. Every finite cutoff is locally realizable, with a factorial lower bound for compact tangent cost and a collapsing upper bound on compact lifetime. A suitable wide-core class admits all-real-value-packet forward smooth and two-sided Lipschitz lifts with an invisible cusp. Weakly L¹-continuous effective paths have jointly compact times meagre. The moment radius of increment plus interaction grows at least as \(1/(5\pi)\) times log n, excluding specified double-exponential tail exponents. These concern the chosen signed law, not an intrinsic SAC selector or a new determinant site count.
+
 ## What the proof tests
 
 Take $A=\mathrm{diag}(a,a,b,b,c,c,d,d)$ and a smooth periodic Hermitian field $H$ with zero diagonal blocks of size two. The evolution is
@@ -41,6 +43,10 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.10
+
+Exact finite-budget envelopes and asymptotic coefficients appeared in §§40–43. [Previous snapshot](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.10).
 
 ## Revision v0.1.9
 
@@ -139,6 +145,8 @@ bash verification/check.sh
 
 [strip_costs.py](verification/strip_costs.py) tests the strip Poisson and differentiated identities at three widths and three central orders, and compares independent incomplete-gamma and Hurwitz evaluations of actual central values for eight odd prime conductors. This is numerical regression, not a proof of a zero count, GRH, or the limiting exponent. [Reference output](verification/strip-costs-reference.log).
 
+[compact_effective_seams.py](verification/compact_effective_seams.py) checks interpolation, Wronskians, sampled invisible buffers, Hermitian time derivatives and convolution moments. [Reference output](verification/compact-effective-seams-reference.log).
+
 [physical_budget.py](verification/physical_budget.py) checks the repeated-eigenvalue Schur coefficient, the cap Poisson integral and the first three terms against independent one-pair finite-budget root solves. [Reference output](verification/physical-budget-reference.log).
 
 [physical_extrema.py](verification/physical_extrema.py) checks rational cutoff algebra, the difference between one-pair objectives and finite model-space norming-vector identities. [Reference output](verification/physical-extrema-reference.log).
@@ -149,8 +157,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.10.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.10.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.11.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.11.tex
 ```
 
 ## Contributions and review
@@ -159,4 +167,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.10, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.10).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.11, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.11).
