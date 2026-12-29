@@ -1,5 +1,11 @@
 # Revision history
 
+## v0.1.13 — 29 December 2026
+
+- Added §§53–54: compact return-time constraints, then the stronger phase-only linear counting theorem. Every nonzero synchronized even compact smooth initial datum excludes a compact endpoint on every active edge at each nonzero time, even for real signed measures and arbitrary changed masses.
+- The phase-only theorem requires only real signed compact measure transforms and a nonconstant real even decaying entire input of finite exponential type; arbitrary nonzero real amplitudes at the nodes are allowed. Retain preceding restricted arguments for provenance. Positive noncompact existence for arbitrary narrow data remains open; neither intrinsic SAC dynamics nor a stronger determinant count is asserted.
+- Added five independent exact verification fixture groups. Earlier immutable releases unchanged.
+
 ## v0.1.12 — 29 December 2026
 
 - Added §§48–52, sharp single-node lifetime, finite-list moment-body radius and exact quadratic versus quartic examples at actual zeta ordinates. All-node lifetime is smaller than every fixed power as width goes to zero (not an assertion of zero lifetime at a fixed width).
