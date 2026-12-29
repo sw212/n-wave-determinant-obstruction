@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.11 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.12 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.11.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.11.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.12.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.12.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -26,6 +26,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 
 **Compact effective seam obstruction (§§44–47).** For three distinct widths with nonnegative compact initial profiles, no two-sided material-L¹-differentiable effective lift can match the signed N-wave law at every positive simple critical-line zeta ordinate. Every finite cutoff is locally realizable, with a factorial lower bound for compact tangent cost and a collapsing upper bound on compact lifetime. A suitable wide-core class admits all-real-value-packet forward smooth and two-sided Lipschitz lifts with an invisible cusp. Weakly L¹-continuous effective paths have jointly compact times meagre. The moment radius of increment plus interaction grows at least as \(1/(5\pi)\) times log n, excluding specified double-exponential tail exponents. These concern the chosen signed law, not an intrinsic SAC selector or a new determinant site count.
 
+**Narrow synchronized seams (§§48–52).** With fixed masses, one real value packet has a sharp quadratic lifetime, and every fixed list of m packets allows a compact positive lift for time at least c ε^(2m). Certain lacunary true-ordinate lists attain that power, while the first two true zeta packets allow Θ(ε²), not Θ(ε⁴). All positive simple critical-line nodes together force lifetime O_m(ε^(2m)) for every fixed m as ε tends to zero; this does not establish zero lifetime at fixed ε. A separate endpoint theorem excludes compact real (even signed) endpoints at nonzero time if the initial transform has finitely many nonreal zeros, or if only finitely many nonreal zero multiplicities change. The actual signed law is an added assumption, not an arithmetic selector.
+
 ## What the proof tests
 
 Take $A=\mathrm{diag}(a,a,b,b,c,c,d,d)$ and a smooth periodic Hermitian field $H$ with zero diagonal blocks of size two. The evolution is
@@ -43,6 +45,10 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.11
+
+Compact effective seam obstruction and tail formation appeared in §§44–47. [Previous snapshot](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.11).
 
 ## Revision v0.1.10
 
@@ -145,6 +151,8 @@ bash verification/check.sh
 
 [strip_costs.py](verification/strip_costs.py) tests the strip Poisson and differentiated identities at three widths and three central orders, and compares independent incomplete-gamma and Hurwitz evaluations of actual central values for eight odd prime conductors. This is numerical regression, not a proof of a zero count, GRH, or the limiting exponent. [Reference output](verification/strip-costs-reference.log).
 
+[narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
+
 [compact_effective_seams.py](verification/compact_effective_seams.py) checks interpolation, Wronskians, sampled invisible buffers, Hermitian time derivatives and convolution moments. [Reference output](verification/compact-effective-seams-reference.log).
 
 [physical_budget.py](verification/physical_budget.py) checks the repeated-eigenvalue Schur coefficient, the cap Poisson integral and the first three terms against independent one-pair finite-budget root solves. [Reference output](verification/physical-budget-reference.log).
@@ -157,8 +165,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.11.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.11.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.12.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.12.tex
 ```
 
 ## Contributions and review
@@ -167,4 +175,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.11, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.11).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.12, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.12).

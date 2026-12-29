@@ -1,0 +1,9 @@
+Exact barycentric Taylor identities: 20
+140-digit-context positivity probes (sampled, not a sign proof): 2585
+Independent Lagrange-form divided differences: 12
+Nonzero exact finite moment Wronskians: 5
+Balanced two-atom wedge slope checks: 12
+Synchronized three-width matrix trajectories: 24
+First two zeta packets: exact coarse-bracket sign enclosure passed
+Four-nonreal-zero example: global rational middle-floor bound passed
+Exact spline and positivity spot checks: 385

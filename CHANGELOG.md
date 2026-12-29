@@ -1,5 +1,11 @@
 # Revision history
 
+## v0.1.12 — 29 December 2026
+
+- Added §§48–52, sharp single-node lifetime, finite-list moment-body radius and exact quadratic versus quartic examples at actual zeta ordinates. All-node lifetime is smaller than every fixed power as width goes to zero (not an assertion of zero lifetime at a fixed width).
+- Compact endpoint nonreturn for transforms whose nonreal zero multiplicities differ at finitely many sites, even without sign or fixed-mass restrictions at the fitted endpoint; explicit compact smooth examples with zero or four nonreal zeros.
+- Updated independent verification. No intrinsic arithmetic selector or new determinant spatial-site result. Earlier releases unchanged.
+
 ## v0.1.11 — 29 December 2026
 
 - Added §§44–47, effective compact seam obstruction at positive simple critical-line zeta ordinates, exact finite-cutoff local lifts, finite cost and lifetime lower/upper bounds.
