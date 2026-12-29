@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.4 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.5 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.4.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.4.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.5.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.5.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -12,7 +12,7 @@ Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$
 
 This includes arbitrary jointly smooth position and finite-jet ordered kernels (smooth up to all simplex faces, including at vacuum), as well as well-defined singular distributional kernels with that Taylor support. Constant spectator slots count in the ordered integral model. No polynomial dependence, analyticity, or vanishing when one slot is zero is required. The theorem is not a bound on arbitrary measurements or algorithms: it does not apply to nonsmooth vacuum readouts or nonlocal observables lacking the stated Taylor support.
 
-**Positive arithmetic seams at one finite level (§§22–23).** Fix the two positive masses of every unequal-width edge. Strictly positive profiles realize arbitrary sufficiently small smooth initial fields independently at any finite selection of positive representation/ordinate pairs, while every actual arithmetic pair evolves for a common short interval by the signed N-wave law. For the five-doublet model, the six-site minimum also holds for observables of those finitely many fields if calibration reduces to the determinant on the invariant slice where only one distinguished positive trivial packet is nonzero. Other calibrations, infinitely many packets and full-divisor or profile observables are outside this statement.
+**Positive arithmetic seams at one finite level (§§22–23).** Fix the two positive masses of every unequal-width edge. Strictly positive profiles realize arbitrary sufficiently small smooth initial fields independently at any finite selection of positive representation/ordinate pairs, while every actual arithmetic pair evolves for a common short interval by the signed N-wave law. For the five-doublet model, the six-site minimum also holds for observables of those finitely many fields if calibration reduces to the determinant on the invariant slice where only one distinguished positive trivial packet is nonzero. That finite-selection statement does not cover full-divisor or raw-profile observables; the weighted full-spectrum extension is below.
 
 ## What the proof tests
 
@@ -31,6 +31,14 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.5
+
+- **§24: different multipliers, one tower and one time interval.** Every finite quotient receives a positive fixed-mass seam, and averaging a finer profile over the kernel recovers the coarser profile. A weighted Banach neighborhood gives a common local time; with spatial derivative control the profiles are smooth. This is not strict pullback and does not assert a single finite-level SAC divisor.
+- **§25: all positive sampled values, not just a finite list.** The constructive right inverse realizes every array in a small explicit weighted ℓ¹ ball on *all* positive type/ordinate pairs. Reality fixes the other sign; no independent spectral jets or unweighted uniform interpolation are claimed. A full sampled-value readout with the stated invariant-slice calibration inherits the six-site lower bound; the sharp upper bound uses smooth selected-coordinate projection.
+- **§26: the obstruction to a common arithmetic sign symbol.** Under GRH for the primitive odd quadratic family no one continuous sign symbol works across conductors; even separate bounded analytic symbols on a fixed strip have unbounded costs. For values alone the cost grows at least polylogarithmically; matching every zero's multiplicity gives the stronger conductor exponent. On the working strip the same bounds apply to the actual quadratic coefficient. This is not a proof of GRH.
+- **§27: a randomly translated rigid stencil cannot suffice.** A nonzero mixed derivative of the calibrated determinant must explore every adjacent relative displacement on disjoint matching-edge transports. A finite family of fixed shapes fails for any number of slots; generic widths require all four relative offsets in the support.
+- [Exact finite tower fixture](verification/tower.py) and [reference output](verification/tower-reference.log). The synthetic frequency checks label averages, convolution, increasing energy, two mass zeros and a positivity budget; it is not used as evidence of an actual arithmetic zero.
 
 ## Revision v0.1.4
 
@@ -81,6 +89,9 @@ The initial [immutable v0.1.0 release](https://github.com/sw212/n-wave-determina
 | How does a distributional Taylor-support condition imply an intrinsic minimum of six distinct sites? | §21 |
 | Can actual positive fixed-mass arithmetic profiles realize an open set of one N-wave packet? | §22 |
 | How can finitely many positive packets be made independent, and when does six-site minimality transfer? | §23 |
+| What if all positive packets are sampled on all levels? | §§24–25 |
+| Why must the analytic sign symbols have conductor-dependent costs? | §26 |
+| Can a common random shift make a rigid stencil sufficient? | §27 |
 
 ## Reproduce the checks
 
@@ -99,8 +110,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.4.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.4.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.5.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.5.tex
 ```
 
 ## Contributions and review
@@ -109,4 +120,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.4, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.4).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.5, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.5).

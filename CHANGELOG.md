@@ -1,5 +1,11 @@
 # Revision history
 
+## v0.1.5 — 29 December 2026
+
+- Added §§24–25: local positive two-mass lifts on projectively compatible Galois quotients via type-dependent symbols, plus countable interpolation on the full positive value spectrum in an explicitly weighted ℓ¹ neighborhood. Distinguishes weighted synthesis, value-only determinant transfer, original strict pullback and unrestricted raw profiles.
+- Added §26: under the stated critical-line hypothesis, quadratic conductor growth prevents a shared sign symbol and forces diverging analytic norms. The stronger exponent uses multiplicities. The actual quadratic multiplier on the working strip obeys the same obstruction.
+- Added §27: field-transport constraints exclude randomly translated fixed stencils even with arbitrarily many sites. Added one exact finite tower fixture; older proofs, verification files and reference outputs are retained.
+
 ## v0.1.4 — 29 December 2026
 
 - Added §22: local positive two-mass seam lifts at a fixed finite Galois level, realizing every small initial field at a selected positive trivial ordinate while jointly evolving every actual arithmetic pair. Specified the source’s analytic premises, sign reversal, finite-level inflation, and the limits of the resulting packet-only six-site transfer.
