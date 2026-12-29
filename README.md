@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.6 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.7 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.6.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.6.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.7.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.7.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -15,6 +15,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Positive arithmetic seams at one finite level (§§22–23).** Fix the two positive masses of every unequal-width edge. Strictly positive profiles realize arbitrary sufficiently small smooth initial fields independently at any finite selection of positive representation/ordinate pairs, while every actual arithmetic pair evolves for a common short interval by the signed N-wave law. For the five-doublet model, the six-site minimum also holds for observables of those finitely many fields if calibration reduces to the determinant on the invariant slice where only one distinguished positive trivial packet is nonzero. That finite-selection statement does not cover full-divisor or raw-profile observables; the weighted full-spectrum extension is below.
 
 **Sharp two-sided cost of the sign law (§§28–30).** For distinct positive disk nodes βⱼ with symmetric constant Hermite jets of order mⱼ, set aⱼ=βⱼ², Q₀=∏aⱼᵐʲ and L=Σmⱼ(aⱼ⁻¹−aⱼ). With a fixed central zero of order 2h+1 and fixed protected mass/pole jets, the optimal bounded norm plus one is comparable to Q₀⁻¹(1+L)^{h−1/2}. No mutual node separation is assumed. The physical multiplier rF has the same cost scale on U₂. Conditional on GRH, the two signs double the full-spectrum Hermite conductor lower exponent from B/4 to B/2; the compact-window exponent is exact. Multiplicity-weighted counts do not imply this power for value-only data. A different disk Hardy norm selects a unique off-spectrum extension and yields convergent finite Gram approximations and local tower evolutions; its choice is not forced by SAC.
+
+**Arithmetic conductor limit (§§31–33).** The Hermite and value-only problems give different bounds. With one sign value per distinct zero, the log cost divided by log log q has lower limit at least B, assuming the family’s GRH. With arithmetic multiplicity imposed as the Hermite order, a strip Poisson identity proves that the conductor exponent tends to B/2 exactly when the first nonzero central derivative of the Dirichlet L-function, divided by its factorial, has subpower absolute size in both directions. For any two fixed admissible strip widths, the difference of the normalized log costs tends to half the width difference. Under the additional GRH for auxiliary quadratic characters, the full-family lower limit is exactly B/2 (one on the physical strip): the matching rate holds for at least X^{1−o(1)} primes in each large dyadic interval. This does not settle the full-family upper bound or imply a positive proportion.
 
 ## What the proof tests
 
@@ -33,6 +35,10 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.6
+
+The two-sided per-spectrum sign cost and Hardy selection are described above. [Previous snapshot](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.6).
 
 ## Revision v0.1.5
 
@@ -112,12 +118,14 @@ bash verification/check.sh
 
 [sign_costs.py](verification/sign_costs.py) checks exact repeated-node residues, signed Stieltjes divided differences, single-node central extremals and nested confluent Hardy Gram projections on rational synthetic input. It does not certify actual zero locations, conditioning or GRH. [Reference output](verification/sign-costs-reference.log).
 
+[strip_costs.py](verification/strip_costs.py) tests the strip Poisson and differentiated identities at three widths and three central orders, and compares independent incomplete-gamma and Hurwitz evaluations of actual central values for eight odd prime conductors. This is numerical regression, not a proof of a zero count, GRH, or the limiting exponent. [Reference output](verification/strip-costs-reference.log).
+
 To rebuild the PDF with a full TeX Live installation, run the following from the repository root.
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.6.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.6.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.7.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.7.tex
 ```
 
 ## Contributions and review
@@ -126,4 +134,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.6, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.6).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.7, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.7).

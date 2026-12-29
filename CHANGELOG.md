@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.7 — 29 December 2026
+
+- Added §§31–33: the explicit distinct-value polylogarithmic lower exponent, strip Poisson identities relating the Hermite cost to the leading central Dirichlet derivative, and a necessary and sufficient criterion for the full matching exponent. Proved the relative cost law for any fixed admissible widths.
+- With auxiliary quadratic GRH, obtained the exact full-family Hermite liminf and its attainment on at least X^{1−o(1)} primes in each large dyadic interval. The all-conductor upper bound remains open. Added finite checks independent of the analytic arguments. Earlier release files remain unchanged.
+
 ## v0.1.6 — 29 December 2026
 
 - Added §§28–29: a sharp two-sided minimax law, uniform over positive symmetric disk spectra for each fixed central order and fixed noncentral protected jets. The actual physical multiplier on the working strip has the same scale. Proved the exact compact-window Hermite conductor exponent and improved the conditional all-spectrum lower exponent from B/4 to B/2, without asserting an unrestricted matching conductor upper bound or a power bound for value-only data.

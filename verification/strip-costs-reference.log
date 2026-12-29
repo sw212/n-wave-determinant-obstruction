@@ -1,0 +1,5 @@
+Strip boundary value and second derivative: 3 widths x 3 central orders; residuals below 2e-10.
+Odd prime-conductor central values: incomplete-gamma and independent Hurwitz evaluations agree at 8 primes within 2e-11.
+Square and twice-square signs in the dyadic-moment proof checked at 6 primes congruent to 7 mod 8.
+Cross-width regularization at small positive ordinates: 6 fixtures including a subcritical strip.
+Finite floating-point regressions only: not certified Dirichlet zeros, prime asymptotics or a GRH test.
