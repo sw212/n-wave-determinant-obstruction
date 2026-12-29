@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.9 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.10 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.9.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.9.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.10.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.10.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -20,7 +20,9 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 
 **Positive-density matching and small positive zeros (§§34–36).** Assuming GRH for the quadratic family and the stated auxiliary real twists, a common subset of relative dyadic lower density at least 3/4 in each odd class (3 and 7 modulo 8) has nonzero central value of subpower absolute size and the predicted two-sided Hermite norm exponent at every fixed strip width and central order. The 75% nonvanishing lower bound is known; the additional conclusion is about size and interpolation cost. The excess exponent is determined, up to a mean absolute error tending to zero, by the summed logarithmic depths and the deepest positive zero below the microscopic scale. The predicted exponent holds in density one exactly when polynomially small first strictly positive zeros have density zero for every fixed power. This condition is not established. Exact central zeros are excluded from that statistic. Separately, §36 gives a uniform formula for every conductor under GRH for the original family alone, using a wider window of radius 1/log log q and a normalized error O(log log log q / log log q).
 
-**Which extension minimizes the norm? (§§37–39).** On a fixed disk regulator, the bare supremum norm selects a unique scaled inner sign symbol. On the physical strip, minimizing the norm of the actual N-wave coefficient gives the same infimum with or without a bound on the bare symbol, but only the relaxed class attains it. Its bare symbol belongs to Hardy $H^p$ exactly for $0<p<1/2$. With bare budget $R$, the excess is $O(R^{-1/2})$ for every admissible spectrum and is bounded above and below by positive multiples of $R^{-1/2}$ for every nonempty finite spectrum, with spectrum-dependent constants. A matching lower rate on arbitrary infinite spectra remains open. The norm is chosen, not dictated by SAC or ASDYM.
+**Which extension minimizes the norm? (§§37–39).** On a fixed disk regulator, the bare supremum norm selects a unique scaled inner sign symbol. On the physical strip, minimizing the norm of the actual N-wave coefficient gives the same infimum with or without a bound on the bare symbol, but only the relaxed class attains it. Its bare symbol belongs to Hardy $H^p$ exactly for $0<p<1/2$. With bare budget $R$, the excess is $O(R^{-1/2})$ for every admissible spectrum and is bounded above and below by positive multiples of $R^{-1/2}$ for every nonempty finite spectrum, with spectrum-dependent constants. Section 41 extends the matching rate to infinite spectra. The norm is chosen, not dictated by SAC or ASDYM.
+
+**Exact finite-budget law (§§40–43).** At every feasible finite bare budget, the unique physical minimizer saturates the entire boundary ceiling: its modulus is the smaller of the physical optimum and the local bare ceiling. For every fixed admissible finite or infinite spectrum, the excess over the relaxed optimum has a positive inverse-square-root term and an explicit inverse-budget term, including multiple top singular values. For each fixed finite spectrum the expansion converges; a moving one-pair example shows why its coefficients are not uniform. This concerns a chosen norm, not a new spatial site count.
 
 ## What the proof tests
 
@@ -39,6 +41,10 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.9
+
+Bare and physical extrema appeared in §§37–39. [Previous snapshot](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.9).
 
 ## Revision v0.1.8
 
@@ -133,6 +139,8 @@ bash verification/check.sh
 
 [strip_costs.py](verification/strip_costs.py) tests the strip Poisson and differentiated identities at three widths and three central orders, and compares independent incomplete-gamma and Hurwitz evaluations of actual central values for eight odd prime conductors. This is numerical regression, not a proof of a zero count, GRH, or the limiting exponent. [Reference output](verification/strip-costs-reference.log).
 
+[physical_budget.py](verification/physical_budget.py) checks the repeated-eigenvalue Schur coefficient, the cap Poisson integral and the first three terms against independent one-pair finite-budget root solves. [Reference output](verification/physical-budget-reference.log).
+
 [physical_extrema.py](verification/physical_extrema.py) checks rational cutoff algebra, the difference between one-pair objectives and finite model-space norming-vector identities. [Reference output](verification/physical-extrema-reference.log).
 
 [microscopic.py](verification/microscopic.py) checks the prime-character sign reductions in both classes and multiplicity bookkeeping on finite synthetic spectra. [Reference output](verification/microscopic-reference.log).
@@ -141,8 +149,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.9.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.9.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.10.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.10.tex
 ```
 
 ## Contributions and review
@@ -151,4 +159,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.9, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.9).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.10, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.10).

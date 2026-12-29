@@ -1,0 +1,4 @@
+Repeated-top-space Schur coefficient, exact rational checks: 108
+Boundary cap and paired Poisson kernel, exact rational checks: 273
+Independent one-pair outer-cap solves through cubic order: 12
+Finite regression only; the infinite-spectrum endpoint and norm results are analytic.

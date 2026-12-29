@@ -1,5 +1,11 @@
 # Revision history
 
+## v0.1.10 — 29 December 2026
+
+- Added §§40–43. Every finite feasible bare budget has a unique physical extremizer saturating the exact pointwise boundary cap. For each fixed nonempty admissible finite or infinite spectrum, the first two excess coefficients come from endpoint Poisson mass and the reduced resolvent. The leading coefficient is positive; no pointwise endpoint limit or simple-eigenvalue assumption is needed.
+- For fixed finite data the entire expansion converges near infinite budget. One signed pair gives the cubic term explicitly and rules out uniform normalized coefficients on unrestricted moving data. Neither a conductor-family estimate nor a new determinant site count is claimed.
+- Added independent scalar quadrature and exact finite algebra fixtures. Earlier releases remain unchanged.
+
 ## v0.1.9 — 29 December 2026
 
 - Added §§37–39: the unique scaled-inner minimizer of the bare analytic norm, using Sarason's lifting theorem and a two-ended Hilbert–Schmidt estimate. Finite symmetric exhaustions converge in disk Hardy norm.
