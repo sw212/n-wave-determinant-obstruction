@@ -1,5 +1,11 @@
 # Revision history
 
+## v0.1.9 — 29 December 2026
+
+- Added §§37–39: the unique scaled-inner minimizer of the bare analytic norm, using Sarason's lifting theorem and a two-ended Hilbert–Schmidt estimate. Finite symmetric exhaustions converge in disk Hardy norm.
+- For the physical coefficient, the relaxed optimum is unique but no bounded bare symbol attains it. Its bare Hardy threshold is exactly one half; an explicit jet-preserving approximation costs at most a constant times the inverse square root of the bare budget. A rational norming vector proves the matching lower rate for every nonempty finite spectrum. No matching lower rate for arbitrary infinite spectra, and no intrinsic arithmetic selection, is claimed.
+- Added exact finite fixtures. Earlier release files remain unchanged.
+
 ## v0.1.8 — 29 December 2026
 
 - Added §§34–36: a multiplicity budget and a single subfamily of dyadic relative lower density at least 3/4 in each odd prime class with subpower nonzero central values and the matching full-spectrum Hermite sign-cost exponent (under the stated GRH). The underlying 75% nonvanishing phenomenon is credited to Andrade and Baluyot.

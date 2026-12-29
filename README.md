@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.8 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.9 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.8.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.8.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.9.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.9.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -19,6 +19,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Arithmetic conductor limit (§§31–33).** The Hermite and value-only problems give different bounds. With one sign value per distinct zero, the log cost divided by log log q has lower limit at least B, assuming the family’s GRH. With arithmetic multiplicity imposed as the Hermite order, a strip Poisson identity proves that the conductor exponent tends to B/2 exactly when the first nonzero central derivative of the Dirichlet L-function, divided by its factorial, has subpower absolute size in both directions. For any two fixed admissible strip widths, the difference of the normalized log costs tends to half the width difference. Under the additional GRH for auxiliary quadratic characters, the full-family lower limit is exactly B/2 (one on the physical strip): the matching rate holds for at least X^{1−o(1)} primes in each large dyadic interval. That first-moment bound alone does not imply a positive proportion.
 
 **Positive-density matching and small positive zeros (§§34–36).** Assuming GRH for the quadratic family and the stated auxiliary real twists, a common subset of relative dyadic lower density at least 3/4 in each odd class (3 and 7 modulo 8) has nonzero central value of subpower absolute size and the predicted two-sided Hermite norm exponent at every fixed strip width and central order. The 75% nonvanishing lower bound is known; the additional conclusion is about size and interpolation cost. The excess exponent is determined, up to a mean absolute error tending to zero, by the summed logarithmic depths and the deepest positive zero below the microscopic scale. The predicted exponent holds in density one exactly when polynomially small first strictly positive zeros have density zero for every fixed power. This condition is not established. Exact central zeros are excluded from that statistic. Separately, §36 gives a uniform formula for every conductor under GRH for the original family alone, using a wider window of radius 1/log log q and a normalized error O(log log log q / log log q).
+
+**Which extension minimizes the norm? (§§37–39).** On a fixed disk regulator, the bare supremum norm selects a unique scaled inner sign symbol. On the physical strip, minimizing the norm of the actual N-wave coefficient gives the same infimum with or without a bound on the bare symbol, but only the relaxed class attains it. Its bare symbol belongs to Hardy $H^p$ exactly for $0<p<1/2$. With bare budget $R$, the excess is $O(R^{-1/2})$ for every admissible spectrum and is bounded above and below by positive multiples of $R^{-1/2}$ for every nonempty finite spectrum, with spectrum-dependent constants. A matching lower rate on arbitrary infinite spectra remains open. The norm is chosen, not dictated by SAC or ASDYM.
 
 ## What the proof tests
 
@@ -37,6 +39,10 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.8
+
+Positive-density and uniform microscopic-window statements are in §§34–36. [Previous snapshot](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.8).
 
 ## Revision v0.1.7
 
@@ -127,14 +133,16 @@ bash verification/check.sh
 
 [strip_costs.py](verification/strip_costs.py) tests the strip Poisson and differentiated identities at three widths and three central orders, and compares independent incomplete-gamma and Hurwitz evaluations of actual central values for eight odd prime conductors. This is numerical regression, not a proof of a zero count, GRH, or the limiting exponent. [Reference output](verification/strip-costs-reference.log).
 
+[physical_extrema.py](verification/physical_extrema.py) checks rational cutoff algebra, the difference between one-pair objectives and finite model-space norming-vector identities. [Reference output](verification/physical-extrema-reference.log).
+
 [microscopic.py](verification/microscopic.py) checks the prime-character sign reductions in both classes and multiplicity bookkeeping on finite synthetic spectra. [Reference output](verification/microscopic-reference.log).
 
 To rebuild the PDF with a full TeX Live installation, run the following from the repository root.
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.8.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.8.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.9.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.9.tex
 ```
 
 ## Contributions and review
@@ -143,4 +151,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.8, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.8).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.9, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.9).
