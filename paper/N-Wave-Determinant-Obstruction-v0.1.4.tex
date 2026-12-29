@@ -1,0 +1,1347 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,xcolor,sectsty}
+\usepackage[bookmarksopen=true,hidelinks]{hyperref}
+\hypersetup{pdftitle={A finite-separability obstruction for the N-wave determinant},
+  pdfauthor={Stefan Welsh},pdfsubject={Research draft v0.1.4, repeated widths and finite-packet arithmetic seam lifts},
+  pdfkeywords={N-wave equation, conservation laws, repeated eigenvalues, spatial ordering, local functionals, Artin packets, Fourier interpolation}}
+\definecolor{ink}{HTML}{123D4B}
+\definecolor{accent}{HTML}{0C726F}
+\sectionfont{\sffamily\large\bfseries\color{ink}}
+\subsectionfont{\sffamily\normalsize\bfseries\color{accent}}
+\subsubsectionfont{\sffamily\normalsize\bfseries\color{ink}}
+\usepackage{fancyhdr}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{13pt}
+\setlength{\footskip}{29pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{ink}N-WAVE EQUATION\quad /\quad CONSERVATION LAWS}
+\fancyhead[R]{\sffamily\footnotesize\color{accent}RESEARCH DRAFT\quad /\quad v0.1.4}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Stefan Welsh\qquad /\qquad 29 December 2026}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\definecolor{muted}{HTML}{A5C3C0}
+\let\oldheadrule\headrule
+\let\oldfootrule\footrule
+\renewcommand{\headrule}{{\color{muted}\oldheadrule}}
+\renewcommand{\footrule}{{\color{muted}\oldfootrule}}
+\setcounter{secnumdepth}{-1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{2pt}}
+\raggedbottom
+\tolerance=1500
+\emergencystretch=2.5em
+\widowpenalty=9000
+\clubpenalty=9000
+\newcommand{\av}[1]{\left\langle #1\right\rangle}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\calW}{\mathcal W}
+\newcommand{\shuffle}{\mathbin{\sqcup\!\sqcup}}
+\newcommand{\pg}[1]{\clearpage\section{#1}}
+\begin{document}
+{\sffamily\bfseries\fontsize{23}{26}\selectfont\color{ink}
+A finite-separability obstruction\\for the N-wave determinant\par}
+\vspace{5pt}
+{\sffamily\large\color{accent}Four and five distinct widths, each occurring twice\par}
+{\sffamily\large\color{accent}Finite-level positive arithmetic seam lifts\par}
+\vspace{7pt}
+{\sffamily\bfseries Stefan Welsh}\quad
+{\sffamily\small Research direction and problem selection}\par
+{\sffamily\small 29 December 2026\quad / \quad Research draft awaiting independent review}\par
+
+\textbf{Revision guide.} Sections 1--9 treat four doublets. Sections 10--15 prove the five-doublet six-position minimum for anchored autonomous kernels. Sections 16--19 remove anchoring and establish complementary polynomial extensions. Section 20 proves the full regular jointly smooth finite-jet theorem. Section 21 proves the stronger intrinsic Taylor-support minimum for smooth observables, allowing distributional kernels and collision singularities under the stated five-site support condition. Sections 22--23 construct positive simultaneous signed N-wave lifts at one finite Galois level and transfer this sharp minimum to finite-packet observables with an invariant-slice calibration.
+\section{Can finitely many local averages recover the determinant?}
+
+Let \(\calW=\{a,b,c,d\}\) consist of distinct positive numbers. Set
+\(A=\mathrm{diag}(a,a,b,b,c,c,d,d)\). On the circle of length \(L\),
+consider smooth Hermitian fields satisfying
+\[
+  H_t=\{A,H_x\}+\ii[A,H^2],\qquad H_{\alpha\alpha}=0
+  \quad(\alpha\in\calW).
+  \tag{1}
+\]
+Here \(\{A,B\}=AB+BA\), and \(H_{\alpha\alpha}\) is the entire
+two-by-two diagonal block. We seek a time-independent conserved
+functional \(\mathcal F\) with \(\mathcal F[H]=\det(A-H)\) on spatially
+constant fields. We call this requirement \emph{constant-field calibration}.
+
+\textbf{Theorem.} No such functional can be written near \(H=0\) as
+\[
+  \mathcal F[H]=\Phi(M_1[H],\ldots,M_s[H]),\qquad
+  M_j[H]=\frac1L\int_0^L
+  f_j(x,H,H_x,\ldots,\partial_x^{k_j}H)\,dx
+  \tag{2}
+\]
+with \(s,k_j\) finite, the densities smooth and periodic in \(x\), and
+\(\Phi\) smooth near the vacuum values. This includes every finite sum of
+finite products of such averages. Calibration on small constant fields
+already gives the contradiction.
+
+\subsection{The four coefficients that detect the obstruction}
+
+For each width \(\alpha\), choose a directed simple five-cycle
+that visits both copies of \(\alpha\) and one copy of each other width. For any
+conserved functional of the form (2), the four coefficients in its
+constant-field Taylor polynomial must sum to zero. The determinant
+instead gives
+\[
+ \boxed{\displaystyle -abcd\sum_{\alpha\in\calW}\frac1\alpha<0.}
+\]
+For \(1,2,4,8\), the mismatch is \(0\) versus \(-120\).
+
+The distinction matters because an ordered four-point integral
+construction does achieve calibration. Four spatial variables are
+minimal in the integral class defined in \S{}6. The theorem leaves open
+other types of nonlocal kernels and nonsmooth readouts at the level
+of the original theorem. The revision strengthens it in \S9:
+arbitrary smooth joint spatial kernels of finite field-jet order
+also fail, even without finite separation rank. Value-only ordered
+kernels have a different velocity-count lower bound.
+
+\subsection{Contributions and review status}
+
+Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex
+agents contributed to the mathematical arguments, prepared this
+manuscript from the research notes, and wrote and ran the exact checks.
+The internal checks were performed by AI agents. Independent human
+review is pending.
+
+\pg{1. Reduction to a graded conservation law}
+
+Write \(a_i\) for the width of physical vertex \(i\), and
+\(h_{ij}=H_{ij}\). Indices \(i,j\) refer to individual vertices, while
+Greek indices refer to blocks. Only edges with \(a_i\ne a_j\) are
+allowed. In these coordinates the evolutionary derivation \(D=T+N\)
+acts by
+\[
+ T h_{ij}=(a_i+a_j)\partial_x h_{ij},\qquad
+ N h_{ij}=\ii(a_i-a_j)\sum_k h_{ik}h_{kj}.
+ \tag{3}
+\]
+Both derivations commute with \(\partial_x\). Any smooth initial field
+can be used in the infinitesimal conservation identity. Indeed,
+translation along each characteristic turns (3) into an integral
+equation with a locally Lipschitz quadratic nonlinearity. Local
+existence follows by contraction in the uniform norm, and differentiated
+equations propagate smoothness on a common short interval. The
+Hermitian and zero-block constraints are preserved.
+
+\subsection{Separating weights in the presence of explicit spatial dependence}
+
+Give \(\partial_x^k H\) weight \(1+k\). Both parts of (3) raise weight
+by one. Taylor-expand \(D\mathcal F=0\) at the vacuum through field
+degree six. Only finitely many Taylor terms are needed since the vector
+field vanishes at zero. Expanding \(\Phi\) as well as the densities
+expresses each coefficient as a polynomial in local polynomial means
+with smooth periodic coefficient functions.
+
+Evaluate at \(H(x)=s h(nx)\) for positive integers \(n\). A term of
+total derivative order \(j\) gains \(n^j\). With
+\(\av{g}=L^{-1}\int_0^L g(x)\,dx\), Fourier expansion gives
+\[
+ \av{w(x)g(nx)}
+ =\av{w}\av{g}+\sum_{\ell\ne 0}\widehat w_{-n\ell}\widehat g_\ell
+ =\av{w}\av{g}+O(n^{-M})
+\]
+for every \(M\), by smoothness. Thus each amplitude coefficient is a
+polynomial in \(n\) up to a remainder smaller than any inverse power.
+Since the identity holds for every \(n\), each polynomial coefficient
+vanishes. This operation replaces each coefficient function by its mean.
+It commutes with evolutionary differentiation, which acts on field jets
+and leaves the prescribed coefficients alone.
+
+At ordinary field degree \(m\), extract the output of derivative order
+\(6-m\). Collecting these identities gives \(DP=0\) for the autonomous
+weight-five input \(P\). The restriction of \(P\) to constant fields is
+the homogeneous quintic part of \(\det(A-H)\). Indeed only derivative
+order zero survives there, and averaging the explicit coefficients
+does not alter that restriction.
+
+\subsection{Symmetry}
+
+Average \(P\) over \(U(2)^4\) acting by constant block conjugation.
+Its orbit lies in a finite-dimensional polynomial space. This preserves
+both conservation and calibration. Complexify the oriented variables
+\(h_{ij}\) and \(h_{ji}\) as independent entries. Polynomial identities
+on the Hermitian real form determine their complexifications, as one
+can see by writing each pair as \(u+\ii v,u-\ii v\).
+
+\pg{2. Why products cannot supply the selected coefficients}
+
+\subsection{Freeness of products of means}
+
+Let \(V\) be the space of autonomous polynomial single means with zero
+vacuum value, taken modulo equality as functionals. We claim the natural
+map from the symmetric algebra \(\mathrm{Sym}(V)\) to polynomial
+functionals is injective.
+
+Take any relation with maximum product length \(r\) and work in a finite
+subspace \(V_0\) containing its factors. Choose \(r\) disjoint small
+intervals. Evaluation on bumps supported in any one interval spans
+\(V_0^*\). To see this, suppose a mean vanishes for all those bumps.
+Its first variation against compactly supported tests vanishes, hence
+its Euler derivatives vanish at every jet attained in that interval.
+A polynomial jet times an interior cutoff realizes any prescribed
+finite jet at an interior point. Autonomy makes the Euler derivatives
+identically zero everywhere. The mean is then constant on the space of
+periodic fields and is zero at the vacuum.
+
+A zero-vacuum mean is additive on disjointly supported bumps. Take one
+bump in each interval and the mixed finite difference in all \(r\)
+bumps at zero. All lower products vanish, leaving \(r!\) times the
+polar form of the top tensor on the \(r\) evaluation vectors. These
+vectors span independently, so the top tensor vanishes. Descending in
+\(r\) proves the claim.
+
+\subsection{The factors on constant fields}
+
+Since \(D\) maps \(V\) to \(V\), it preserves product length on the
+symmetric algebra. Freeness makes each length component of \(P\)
+separately conserved. For a component \(S\in\mathrm{Sym}^r V\), let
+\(W\) be the span of its contractions with \(r-1\) covectors. It is the
+smallest subspace with \(S\in\mathrm{Sym}^r W\).
+
+Regard \(S\) as a symmetric tensor. Apply the projection \(V\to V/W\)
+in the first slot of \(DS=0\). All terms with differentiation in
+another slot disappear. Contracting those other slots shows
+\(DW\subset W\). The weight grading on \(V\) is direct, by the same
+amplitude and frequency test as in \S{}1. The finite space \(W\) has a
+bounded weight range, so \(D|_W\) is nilpotent.
+
+On constants the evolution reduces to \(\dot H=\ii[A,H^2]\). Along
+each such orbit, every member of \(W\) therefore evolves as a polynomial
+in time. Hermitian orbits are global and bounded because
+\[
+ \frac{d}{dt}\tr H^2=2\ii\,\tr(H[A,H^2])=0.
+\]
+A bounded polynomial is constant. Each supporting factor thus restricts
+to an invariant of the constant ODE, even when it fails to be conserved
+by the full PDE on its own.
+
+The constant ODE is homogeneous quadratic and equivariant under
+diagonal unitary conjugation. Consequently homogeneous field-degree
+components and diagonal-torus character components of its polynomial
+invariants are again invariants.
+
+\pg{3. Excluding products by directed edge contractions}
+
+Let \(C_\alpha\) denote a directed cycle on five distinct physical
+vertices with width order
+\[
+  \alpha\ \longrightarrow\ \beta\ \longrightarrow\ \alpha\
+  \longrightarrow\ \gamma\ \longrightarrow\ \delta\
+  \longrightarrow\ \alpha ,
+\]
+where the final arrow returns to the starting vertex. The two
+occurrences of \(\alpha\) in the five vertices use different copies.
+Write \(m_\alpha=\prod_{(i,j)\in C_\alpha} h_{ij}\).
+Under the diagonal torus an edge \(i\to j\) has character \(e_i-e_j\).
+
+The constant ODE differentiates an edge by splitting it into a
+two-edge path. Conversely, to enumerate all contributions to a target
+monomial one contracts adjacent directed edges, retaining only
+contractions to an allowed edge. An allowed edge \(i\to j\) can be
+split through a vertex at a third width. The resulting path has a
+unique contraction, with nonzero multiplier \(\ii(a_i-a_j)\).
+There are therefore no nonzero linear invariants.
+
+All factors in \S{}2 vanish at the vacuum. A product of length at least
+two can contribute to degree five only as a quadratic times a cubic.
+The two edges taken by the quadratic have three possible forms.
+
+\subsection{Disjoint edges}
+
+For \(i\to j\) and \(k\to l\) disjoint, split \(i\to j\) through a
+fresh physical vertex \(m\) of a width other than \(a_i,a_j\). The two
+other widths have four copies between them, of which at most two are
+already used. The monomial \(h_{im}h_{mj}h_{kl}\) has a unique
+contraction. Thus the original quadratic coefficient is zero.
+
+\subsection{A path between different widths}
+
+For \(i\to k\to j\) with \(a_i\ne a_j\), all quadratic monomials of
+character \(e_i-e_j\) are paths of length two. Split \(k\to j\)
+through \(i\). The resulting \(h_{ik}h_{ki}h_{ij}\) can only contract
+to the original path, since the two opposite edges would contract to
+a loop. The multiplier \(\ii(a_k-a_j)\) is nonzero. This quadratic
+coefficient also vanishes.
+
+\subsection{A path between distinct copies of the same width}
+
+Now \(a_i=a_j\), \(i\ne j\). The complementary cubic has character
+\(e_j-e_i\). It must consist of a path \(j\to u\to v\to i\). A
+disconnected cycle would leave the forbidden edge \(j\to i\).
+The four vertices are distinct, since \(u,v\) are both outside the
+endpoint block and their connecting edge is allowed.
+
+Split \(u\to v\) through \(j\). In \(h_{ju}h_{uj}h_{jv}h_{vi}\)
+the only admissible contraction is \(u\to j\to v\). The alternatives
+give a loop or \(j\to i\). Its multiplier \(\ii(a_u-a_v)\) is
+nonzero. Thus these cubic invariants vanish, even though a quadratic
+invariant with same-width endpoints can survive.
+
+It follows that the four coefficients \([m_\alpha]P\) on constant
+fields come entirely from the length-one component of \(P\).
+
+\pg{4. The single-mean constraint}
+
+Write that component as \(L_2+L_3+L_4+L_5\), with subscripts denoting
+field degree. There is no linear contribution, since a single
+fourth derivative averages to zero. Each \(L_j\) has weight five.
+Block-unitary invariance and integration by parts give
+\[
+ L_2=\tfrac12\sum_{i,j}c_{ij}
+       \av{h_{ij}\,\partial_x^3 h_{ji}},\qquad c_{ji}=-c_{ij}.
+ \tag{4}
+\]
+Indeed torus invariance pairs reversed edges, permutations within each
+block identify their coefficients, and moving three derivatives
+across the pairing changes sign. Write \(c_{\alpha\beta}\) for the
+common coefficient on an oriented width pair.
+
+\subsection{A resonant triangle fixes the quadratic part}
+
+The degree-three equation is \(TL_3+NL_2=0\). On a directed triangle
+\(i\to j\to k\to i\) let the three Fourier momenta be \(p,q,r\)
+with \(p+q+r=0\). Transport multiplies the symbol by
+\[
+ \ii\big((a_i+a_j)p+(a_j+a_k)q+(a_k+a_i)r\big).
+\]
+In \(NL_2\), move all three derivatives to the unsplit edge in each
+term. The two halves of (4) agree, and the resulting symbol is
+\(\sum_{\rm cyc} c_{ij}(a_i-a_j)p^3\), with cyclically assigned
+momenta. The identities hold on the full frequency lattice in the
+zero-sum plane and hence, by polynomiality, throughout that plane.
+Set \((p,q,r)=(a_j-a_i,a_k-a_j,a_i-a_k)\). Transport vanishes, giving
+\[
+ \sum_{\rm cyc} c_{ij}(a_i-a_j)^4=0,\qquad
+ c_{\alpha\beta}=\frac{u_\alpha-u_\beta}{(\alpha-\beta)^4}.
+ \tag{5}
+\]
+The second statement follows by fixing a reference width and applying
+the triangle relation to each pair with that reference.
+
+\subsection{Removing the quadratic part}
+
+The conserved block traces \(B_{\alpha,5}\) constructed on the next
+page have precisely the span (5). Subtract a linear combination so
+that \(L_2=0\), referring below to the residual terms by the same names.
+
+For an autonomous polynomial mean killed by \(T\), a nonzero monomial
+symbol requires all its edge speeds to coincide. On the zero-total-momentum
+hyperplane its polynomial symbol, symmetrized over identical fields,
+is multiplied by a linear form. The polynomial ring there has no zero
+divisors. That form vanishes identically exactly for equal speeds.
+
+Now \(TL_3=0\), and every invariant cubic is a triangle of three
+distinct widths, so \(L_3=0\). Hence \(TL_4=0\). Any term of \(NL_4\)
+producing \(m_\alpha\) must contract the five-cycle to a four-cycle on
+at least three widths, or produce a forbidden edge. A walk at fixed
+speed alternates between at most two widths. Thus \(NL_4\) has no such
+term. By \(TL_5+NL_4=0\), the residual five-cycle symbol vanishes too.
+This works even if two disjoint width pairs have equal sums.
+
+\pg{4.1. The local block traces}
+
+Here is a derivation including the sign conventions. All series below
+are formal. Put
+\[
+ X=A-\varepsilon H,\quad Y=A^2-\varepsilon\{A,H\},\qquad
+ \ii\varepsilon\Psi_x=X\Psi,\quad\ii\varepsilon\Psi_t=Y\Psi .
+\]
+Then \(\ii\varepsilon(X_t-Y_x)+[X,Y]=0\) is (1), since
+\([X,Y]=-\varepsilon^2[A,H^2]\).
+
+\subsection{Periodic formal gauge}
+
+Let \(\pi\) project onto the diagonal blocks. Seek
+\(F=I+\sum_{n\ge1}\varepsilon^n F_n\), \(\pi F_n=0\), and
+\(D'=A+\sum_{n\ge1}\varepsilon^n D_n\), \(\pi D_n=D_n\),
+such that \(XF-\ii\varepsilon F_x=FD'\). Writing \(F_0=I\) gives
+\[
+ \begin{aligned}
+ D_n&=-\pi(HF_{n-1}),\\
+ [A,F_n]&=(1-\pi)\left(HF_{n-1}+\ii\partial_xF_{n-1}
+                     +\sum_{k=1}^{n-1}F_{n-k}D_k\right).
+ \end{aligned}
+ \tag{6}
+\]
+The off-block equation divides only by distinct width differences.
+All coefficients are periodic differential polynomials of weight \(n\),
+and \(D_1=0\). The gauge is equivariant under constant block unitaries.
+
+Set \(E=F^{-1}YF-\ii\varepsilon F^{-1}F_t\).
+The transformed equation is
+\(\ii\varepsilon(D'_t-E_x)+[D',E]=0\). In each diagonal block the
+commutator has trace zero. Thus
+\[
+ B_{\alpha,n}=\av{\tr (D_n)_{\alpha\alpha}}
+\]
+is conserved. Also \(E\) is block diagonal. Its leading coefficient
+is \(A^2\), and the first nonzero off-block coefficient would have
+to commute with \(A\), which is impossible.
+
+\subsection{Quadratic coefficients and constant fields}
+
+For \(a_i=\alpha\), \(a_j=\beta\ne\alpha\), the linear term in
+\((F_n)_{ji}\) is
+\((\ii\partial_x)^{n-1}h_{ji}/(\beta-\alpha)^n\). Hence
+\[
+ B_{\alpha,5}^{(2)}
+ =-\sum_{i\in\alpha,\ j\notin\alpha}
+     \frac{\av{h_{ij}(\ii\partial_x)^3h_{ji}}}{(a_j-\alpha)^4}.
+\]
+The contribution at \(\beta\) is opposite after integration by parts.
+Consequently \(\sum_\alpha (u_\alpha/\ii) B_{\alpha,5}\) realizes (5).
+
+On constants \(X=FD'F^{-1}\). With
+\(S_\tau=D'_{\tau\tau}-\tau I\), factorization gives
+\[
+ \log\frac{\det(zI-A+\varepsilon H)}{\det(zI-A)}
+ =-\sum_{\tau\in\calW}\sum_{m\ge1}
+    \frac{\tr S_\tau^m}{m(z-\tau)^m}.
+ \tag{7}
+\]
+The negative simple residue at \(\tau\) of the order-\(n\) coefficient
+is exactly \(B_{\tau,n}\). No analytic convergence is required.
+
+\pg{5. The zero-sum test for four directed five-cycles}
+
+Write \(q(z)=\prod_{\tau\in\calW}(z-\tau)\), so
+\(P_0(z)=\det(zI-A)=q(z)^2\). Choose one cycle \(C_\alpha\)
+as in \S{}3 for each repeated width \(\alpha\). For any polynomial
+functional \(J\), let \(\ell_\alpha(J)\) be the coefficient of
+\(m_\alpha\) after restriction to spatial constants.
+
+In the normalized determinant of (7), the coefficient of
+\(\varepsilon^5 m_\alpha\) is
+\[
+  R_\alpha(z)=\frac{1}{(z-\alpha)q(z)}.
+\]
+Indeed, the permutation is a five-cycle of positive sign, and the
+unused vertices contribute the three remaining diagonal factors.
+The formal logarithm has the same coefficient. Any product correction
+would require a proper nonempty subset of the directed cycle edges
+to be closed, which is impossible.
+
+It follows from (7) that
+\(\ell_\alpha(B_{\tau,5})=-\Res_{z=\tau}R_\alpha(z)\). Now
+\[
+ \sum_{\alpha\in\calW}R_\alpha(z)=\frac{q'(z)}{q(z)^2}
+      =-\left(\frac1{q(z)}\right)' .
+\]
+A rational derivative has zero simple residues at every pole. Thus
+each charge, and by \S\S{}2--4 every possible \(P\), satisfies
+\[
+ \sum_{\alpha\in\calW}\ell_\alpha(P)=0.
+\]
+In \(\det(A-H)\) all five off-diagonal entries change sign, and the
+unused diagonal product is \(abcd/\alpha\). The required sum is
+\(-abcd\sum_\alpha\alpha^{-1}<0\). This contradicts calibration
+and proves the theorem. \hfill\(\square\)
+
+\subsection{An exact example}
+
+For widths \(1,2,4,8\), the columns below correspond to the repeated
+width of each selected five-cycle. The entries are rational numbers.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Charge & \(1\) & \(2\) & \(4\) & \(8\) & Sum\\
+\midrule
+\(B_{1,5}\) & \(31/441\) & \(-1/21\) & \(-1/63\) & \(-1/147\) & \(0\)\\
+\(B_{2,5}\) & \(-1/12\) & \(1/36\) & \(1/24\) & \(1/72\) & \(0\)\\
+\(B_{4,5}\) & \(1/72\) & \(1/48\) & \(-7/288\) & \(-1/96\) & \(0\)\\
+\(B_{8,5}\) & \(-1/1176\) & \(-1/1008\) & \(-1/672\) & \(47/14112\) & \(0\)\\
+\midrule
+\(\det(A-H)\) & \(-64\) & \(-32\) & \(-16\) & \(-8\) & \(\mathbf{-120}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Larger width patterns}
+
+If at least four distinct positive widths each occur at least twice,
+retain two copies of each of those four widths and set all other field
+entries to zero. This subsystem is invariant. Provided the required
+cross-block edges are allowed and the spectator widths are nonzero,
+the extra diagonal factors multiply the determinant by a nonzero
+constant. The same obstruction follows by restriction and division
+by that constant. If within-width entries are permitted, their zero
+subspace is invariant as well.
+
+\pg{6. Why four ordered spatial points suffice}
+
+For comparison, count the largest number of independent spatial
+variables in any one term of a finite sum of integrals of smooth
+functions of finite jets at those variables. Allow ordered integration
+domains, for example \(0<y<x<L\). Products count by expanding them
+into multiple integrals. This comparison is separate from the
+obstruction for arbitrary smooth compositions in (2).
+
+\subsection{A conserved matrix observable}
+
+Fix one width \(\alpha\) and abbreviate \((D_j)_{\alpha\alpha}\)
+by \(D_j^\alpha\). In the block system (6), remove the scalar
+propagation \(\exp(-\ii\alpha x/\varepsilon)\) and let \(M_\alpha\)
+be the remaining spatial monodromy over one period. Its spatial
+generator is \(-\ii(\varepsilon D_2^\alpha+\varepsilon^2 D_3^\alpha
++\cdots)\). Flatness and periodicity of the time coefficient imply
+that \(M_\alpha\) evolves by conjugation. The same is true of
+\[
+ K_\alpha=\frac{\ii\varepsilon}{L}\log M_\alpha
+ =\varepsilon^2 U_\alpha+\varepsilon^3 V_\alpha+O(\varepsilon^4).
+\]
+The formal logarithm exists since \(M_\alpha=I+O(\varepsilon)\).
+Expanding the ordered exponential and subtracting half the square of
+its first-order term gives
+\[
+ U_\alpha=\av{D_2^\alpha},\qquad
+ V_\alpha=\av{D_3^\alpha}
+    -\frac{\ii}{2L}\int_{0<y<x<L}
+              [D_2^\alpha(x),D_2^\alpha(y)]\,dy\,dx .
+\]
+On constant fields \(K_\alpha=S_\alpha\). On general fields each
+coefficient of \(\det K_\alpha\) is conserved. Orders four and five are
+\[
+ E_{\alpha,4}=\det U_\alpha,\qquad
+ E_{\alpha,5}=\tr U_\alpha\,\tr V_\alpha-\tr(U_\alpha V_\alpha).
+ \tag{8}
+\]
+They use at most two and three independent spatial variables respectively.
+
+\subsection{Recovering the constant determinant}
+
+On constants write the ratio in (7) as
+\(1+\sum_{r=2}^{8}\varepsilon^r f_r(z)\).
+Each \(f_r\) decays as \(O(z^{-r})\), by the principal-minor expansion,
+and has poles of order at most two. At orders two and three only
+simple poles occur. Indeed, the factor for width \(\alpha\) is
+\[
+ 1-\frac{\tr S_\alpha}{z-\alpha}
+   +\frac{\det S_\alpha}{(z-\alpha)^2},
+ \qquad S_\alpha=O(\varepsilon^2).
+\]
+Through order five, no nonconstant term of another block can multiply
+a double pole. Hence (8) gives the double-pole coefficients at orders
+four and five.
+
+At each order \(r\), the logarithmic coefficient in (7) equals \(f_r\)
+plus a known polynomial in the preceding \(f_j\). Its simple residues
+are \(-B_{\alpha,r}\). Subtracting the known correction recovers the
+simple residues of \(f_r\). Together with (8) and decay at infinity
+this determines the functions through order five.
+
+\pg{7. Reconstruction, minimality and scope}
+
+For \(r\ge6\), the simple residues alone determine \(f_r\) in the
+specified rational class. In fact, a difference with zero simple
+residues is a sum of double poles. Its primitive vanishing at infinity
+has denominator dividing \(q\) and is \(O(z^{1-r})\). A nonzero
+rational function with denominator of degree at most four cannot
+decay that fast. Therefore the difference vanishes.
+
+Choose a linear left inverse to each injective residue map on its
+image and extend it linearly to all residue data. At orders four and
+five use the joint simple- and double-pole data. The recursion now
+defines conserved rational functions \(\widehat f_r\) for spatially
+varying fields, even if a given tuple of conserved data does not
+come from constants. On constants \(\widehat f_r=f_r\). The desired
+ordered functional is
+\[
+ \widehat{\mathcal F}
+ =P_0(0)\left(1+\sum_{r=2}^{8}\widehat f_r(0)\right).
+\]
+At \(z=0\) the matrix in the determinant is \(-A+H\), and dimension
+eight is even. This gives exactly \(\det(A-H)\). Taking the real part
+is permissible if a real-valued representative is desired.
+
+The recursion is homogeneous in the formal grade. Every single-mean
+input has grade at least two. The grade-four determinant in (8) uses
+two points, and the grade-five term uses at most three. Through grade
+eight, that grade-five term can occur with at most one more input of
+grade two or three. All other products use at most half their total
+grade in points. Thus four points suffice.
+
+\subsection{Why fewer than four points cannot work}
+
+Relabel so \(a<b<c<d\). Use a matching with width pairs \(ab,ac,bd,cd\),
+assigning each physical vertex to exactly one pair. Its four speeds
+satisfy \(a+b<a+c<b+d<c+d\). Restrict to real amplitudes \(h_e\)
+on the matched edges and their reverses. Then \(H^2\) is diagonal,
+so each amplitude translates independently at its speed.
+
+At a constant background with every \(h_e\ne0\), take one variation
+in each amplitude. For a functional using fewer than four points, the
+mixed derivative vanishes on four variations with pairwise disjoint
+supports. In every term, two variations must be evaluated at the same
+point, and differentiation cannot enlarge support.
+
+For arbitrary four support centres on the circle, a common translation
+time separates their translated positions. For each pair the collision
+times form a discrete set because the speeds differ. Sufficiently small
+neighbourhoods of these centres are therefore also separated at that
+time. Conservation fixes the mixed derivative under the translations,
+since the background is constant. By compactness, take a finite cover
+of the product circle by such product neighbourhoods. Subdivide each
+circle by a smooth partition of unity fine enough that every product
+of supports lies in one of them. Multilinearity now forces the mixed
+derivative to vanish on all variations.
+
+On four constant unit variations the required derivative of
+\(\prod_{e=(i,j)}(a_i a_j-h_e^2)\) is
+\(16\prod_e h_e\ne0\). Hence four is minimal. \hfill\(\square\)
+
+\pg{8. Exact checks and review guide}
+
+The proof of nonexistence uses symbolic identities for arbitrary
+distinct positive widths. The scripts provide reproducible checks
+of the example \(1,2,4,8\). Both use only the Python standard library.
+Run \texttt{bash verification/check.sh} from the repository root.
+
+\subsection{Residues and signs}
+
+\texttt{residues.py} constructs the four directed cycles using
+zero-based vertices with widths \((1,1,2,2,4,4,8,8)\). It computes
+negative simple residues by evaluating the regular factor at a simple
+pole or differentiating it at a double pole. It obtains the determinant
+coefficients separately from permutation parity and the unused
+diagonal entries. The script checks every entry in the table in \S{}5.
+
+\subsection{The four character spaces}
+
+\texttt{characters.py} lists commutative monomials in oriented allowed
+edges, selects a diagonal-torus character, and applies the constant
+part of (3) without its common factor \(\ii\). Rational elimination
+gives the following dimensions.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Degree & Character & Domain & Active rows & Full target & Rank\\
+\midrule
+2 & \(e_0-e_2+e_4-e_6\) & 2 & 12 & 12 & 2\\
+2 & \(e_0-e_2\) & 4 & 24 & 41 & 4\\
+2 & \(e_0-e_1\) & 6 & 24 & 24 & 5\\
+3 & \(e_0-e_1\) & 24 & 144 & 216 & 24\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+An active row is a target monomial occurring in the derivative of at
+least one domain monomial. The full target also includes zero rows.
+The same-width quadratic has a one-dimensional kernel. The script
+checks the corresponding path coefficients \(1/(a_0-a_k)\) directly.
+
+\pg{9. Beyond finite separability: smooth joint and value-only kernels}
+
+This revision extends the preceding four-doublet obstruction.
+The proof of Sections 1--8 and its ordered four-point construction
+are retained unchanged. In what follows the same PDE, constant-field
+calibration, width-block constraint, and periodic boundary conditions
+are imposed.
+
+\subsection{No finite smooth joint spatial-jet integral}
+
+\textbf{Theorem.} There is no calibrated conserved functional that
+is a finite sum of integrals of the form
+\[
+  \int_{\mathbb T^d}
+   K(x_1,\ldots,x_d,j^J H(x_1),\ldots,j^J H(x_d))
+   \,dx_1\cdots dx_d,
+\]
+with smooth joint periodic \(K\), finite \(d,J\), possibly followed
+by a finite smooth outer readout of such integrals. The coefficient
+kernel need not have finite separation rank. The obstruction
+holds for every finite number of spatial variables in this
+smooth-kernel class. In particular it does not prohibit the
+ordered, nonsmooth spatial kernels of the four-point construction.
+
+\textit{Proof.} Normalize the period to \(2\pi\), which only rescales
+coordinates. Taylor-expand the conservation identity through
+amplitude degree six, as in Section 1. Each Taylor monomial is a
+smooth coefficient in the joint spatial variables multiplied by
+a product, slot by slot, of entries of \(H\) and its spatial
+derivatives. There are finitely many monomials at each degree
+because the field-jet orders and numbers of variables are finite.
+A Taylor monomial of the outer readout concatenates the spatial
+variables of finitely many factors and has the same form.
+
+For a trigonometric-polynomial test field \(h\), set \(H=s h(nx)\)
+for positive integers \(n\). In the polarized conservation
+identity at amplitude degree \(p\leq6\), each term is a finite
+sum of expressions of the form
+\[
+ n^j\widehat K(nm)\,\mathcal A(h),\qquad m\in\mathbb Z^d,
+\]
+where \(j\) is the total spatial derivative order of the field
+factors after applying the evolutionary derivation, and
+\(\mathcal A(h)\) does not depend on \(n\). The Leibniz rule is
+used for the quadratic variation and contributes no other powers
+of \(n\). For \(m\ne0\), smoothness of the joint coefficient
+makes its Fourier coefficients decay faster than every power
+of \(n\). The \(m=0\) contribution is precisely the result of
+replacing the coefficient by its joint torus mean. It is now a
+finite product of autonomous local polynomial means, one per
+spatial slot. Equality for every \(n\) forces every polynomial
+coefficient to vanish, in particular the coefficient \(j=6-p\)
+at each amplitude degree \(p\).
+
+With weight \(1+k\) for \(\partial_x^kH\), the evolutionary
+derivation raises weight by one. The averaged autonomous
+weight-five input polynomial is therefore conserved; its
+weight-six output vanishes by the preceding coefficient
+identities. Polarization and density extend those identities
+from trigonometric polynomials to smooth fields.
+On constant fields the replacement of the coefficient kernel by
+its mean preserves the homogeneous quintic calibration, since
+all spatial derivatives of the constant field vanish. This
+contradicts Sections 2--5, which rule out precisely the
+autonomous finite separable weight-five polynomial with that
+calibration. \(\square\)
+
+\subsection{An independent bound for derivative-free ordered kernels}
+
+Let \(k\) be the number of distinct pair sums of the four widths.
+There are six unordered pairs and at least five distinct sums.
+Indeed, for sorted distinct widths the only possible equality
+between different pairs is \(a+d=b+c\).
+
+\textbf{Proposition.} Assume a calibrated conserved functional
+has vacuum derivatives through degree eight, with the following
+\(d\)-position locality: its polarized derivatives vanish whenever
+more than \(d\) of their inputs have mutually disjoint supports.
+If its seventh vacuum derivative extends boundedly to products
+of the uniform norm, then \(d\geq k\). No boundedness of the eighth
+derivative is required. In particular value-only finite-measure
+kernels, including ordered ones, require at least five spatial
+positions, and six if all pair sums are distinct.
+
+\textit{Proof.} Use the closed sequence of width labels
+\[
+0,1,2,3,0,1,3,2\quad(\text{return to }0).
+\]
+Each label occurs twice; assign distinct physical copies at the
+two occurrences. This is a simple directed cycle of eight physical
+vertices, meeting every unordered width pair once or twice.
+Let \(E_i\) be its oriented matrix units. The mixed eighth
+vacuum derivative of \(\det(A-H)\) on these constant unit
+directions is \(-1\), the sign of the eight-cycle permutation.
+The identity with real Hermitian fields extends by complex
+multilinear polarization to these directions.
+
+Write \(B_p=D^p\mathcal F(0)\), \(Lh=\{A,h_x\}\), and
+\(N_2(h,g)=\ii[A,hg+gh]\). Polarization of infinitesimal
+conservation at degree \(p\) gives
+\[
+ \sum_i B_p(h_1,\ldots,Lh_i,\ldots,h_p)
+ +\sum_{i<j}B_{p-1}(N_2(h_i,h_j),h_{\rm other})=0.
+\]
+Partition each constant scalar probe into a finite sum of smooth
+bumps supported in small arcs. For each product of eight such
+bumps use translated inputs \(h_i^t(x)=\phi_i(x+v_i t)E_i\),
+where \(v_i\) is the pair sum of its edge. At the dilated scale
+\(nx\) the identity gives exactly
+\[
+ \frac{d}{dt}B_p(h_1^t(n\cdot),\ldots,h_p^t(n\cdot))
+ =-\frac1n\sum_{i<j}
+ B_{p-1}(N_2(h_i^t,h_j^t)(n\cdot),h_{\rm other}^t(n\cdot)).
+\]
+Choose one edge per distinct velocity. For any fixed bounded
+time interval of positive length, the times when two of these
+translated short arcs overlap have total measure \(O(\varepsilon)\)
+as the arc width \(\varepsilon\) tends to zero, uniformly in
+their initial centers. This follows by counting the crossings
+of their relative linear motion modulo the period. For sufficiently
+small fixed \(\varepsilon\) there is a time at which the \(k\)
+representative arcs are mutually disjoint. Their inverse images
+under \(x\mapsto nx\) are disjoint as well.
+
+If \(d<k\), locality makes the eighth jet zero at that time
+for each product box. Integrate the displayed identity backwards
+and sum over the finite partition of the constant probes.
+All seventh-jet test inputs are bounded in uniform norm
+independently of \(n\), but the calibrated constant coefficient
+is \(-1\). This forces the supremum of the seventh derivative
+on these explicit rescaled probe families to be \(\Omega(n)\),
+contradicting boundedness. No boundedness of \(B_8\) was used.
+Only adjacent cycle edges can have nonzero \(N_2\); their
+contraction gives a directed seven-cycle unless the shortcut
+is within one width block, in which case it vanishes. \(\square\)
+
+For \(d=4\) and six distinct pair sums, the same tour alternates
+the two repeated pair classes \(01,23\) with the four single
+classes \(12,03,13,02\). Any adjacent contraction can lose at
+most one distinct velocity (one edge is in a repeated class).
+Thus each nonzero seven-cycle still has at least five velocities.
+Reapply the partition and transport argument to the contracted
+bump products. They are uniformly bounded smooth profiles after
+any of the finitely many translations and contractions.
+One further integration forces an \(\Omega(n^2)\) sixth vacuum
+derivative on the resulting six-cycle probes. This is a necessary
+growth bound, not a sufficient construction. For the resonant
+case \(a+d=b+c\) the all-width \(\Omega(n)\) seventh derivative
+bound still applies; no quadratic claim is made by this argument.
+
+These bounds are consistent with the derivative-bearing ordered
+four-point construction. They do not prove that more than four
+points are necessary when field derivatives are permitted.
+
+\subsection{Uniformly continuous value-only integrals}
+
+The value-only lower bound also holds without differentiability of
+the functional if it is uniformly continuous on a near-vacuum
+uniform-norm ball and satisfies \(d\)-position mixed finite-difference
+locality at every sufficiently small background. Ordinary continuous
+field-value kernels on bounded ranges with finite or dominated
+spatial measures satisfy these hypotheses.
+
+Indeed, along characteristics the semilinear Duhamel formula gives
+\(\|H(t/n)-U(t/n)H(0)\|_\infty=O(n^{-1})\)
+for bounded small smooth initial data, uniformly on the fixed time
+interval, where \(U\) is free transport. Conservation and uniform
+continuity imply approximate free-transport invariance along these
+families. Take the eight mixed finite differences of the constant
+determinant on small symmetric cycle-edge probes
+\(\varepsilon(E_i+E_i^*)\). Their value is exactly
+\(-2\varepsilon^8\), because the directed cycle and its reverse
+are the only two permutations using every edge once. Partition each
+probe by the same smooth scalar partition of unity and telescope
+using \(\Delta_{v+w}=\Delta_v+\mathrm{translation}_v\Delta_w\).
+Each product box yields a difference at a small translated background.
+Choose the time that separates the \(k\) representative supports,
+apply approximate free invariance to all terms, and use locality to
+make the separated mixed difference zero. Summing finitely many
+\(o(1)\) terms contradicts the calibrated coefficient.
+This proof needs locality at arbitrary small backgrounds, not
+just at the vacuum, and uniform rather than merely pointwise
+continuity.
+
+\subsection{Related five-doublet result and scope}
+
+For five doublets, an Euler tour of the complete width graph uses
+every pair once. The same wave-packet exclusion requires at least
+seven velocity classes and generically ten for derivative-free
+kernels. For five spatial positions the eighth vacuum jet must
+grow at least quadratically on suitable high-frequency probes at
+all widths, and the seventh at least cubically when all ten pair
+sums are distinct. These are related results, not a resolution of
+five versus six for general derivative-bearing ordered kernels.
+Sections 1--9 treat four doublets. Sections 10--15 prove a sharper five-doublet result for autonomous anchored finite-jet kernels.
+
+The additional finite check \texttt{velocities.py} verifies the
+eight-cycle width assignment and the determinant permutations,
+and enumerates adjacent contractions for representative exact
+width tuples. It is supplementary to the uniform analytic argument.
+
+\subsection{Scope of the result}
+
+The two conclusions concern different classes. Four is the minimum
+for the multiple integrals of \S{}6. No finite smooth composition of
+local averages can satisfy the same conservation and calibration
+requirements. Section 9 strengthens the exclusion to arbitrary
+finite smooth joint kernels and quantifies the necessary velocity
+or derivative growth for value-only or finite-position kernels.
+Singular derivative-bearing kernels and extra spectral data remain
+distinct; the ordered four-point construction still applies. No claim
+of historical priority is made.
+
+\subsection{Selected background}
+
+The proof gives its own reductions. For context on formal gauges,
+ordered exponentials and locality of functionals, see the following.
+
+{\small
+\begin{enumerate}
+\item F. Delduc, L. Fehér and L. Gallot.
+\emph{Nonstandard Drinfeld--Sokolov reduction} (1997).
+\href{https://arxiv.org/abs/solv-int/9708002}{\textcolor{accent}{arXiv:solv-int/9708002}}.
+\item W. Magnus. \emph{On the exponential solution of differential equations
+for a linear operator}. Communications on Pure and Applied Mathematics
+\textbf{7} (1954), 649--673.
+\href{https://doi.org/10.1002/cpa.3160070404}{\textcolor{accent}{doi:10.1002/cpa.3160070404}}.
+\item C. Brouder, N. V. Dang, C. Laurent-Gengoux and K. Rejzner.
+\emph{Properties of field functionals and characterization of local
+functionals} (2017).
+\href{https://arxiv.org/abs/1705.01937}{\textcolor{accent}{arXiv:1705.01937}}.
+\end{enumerate}
+}
+\pg{10. Five doublets: what is being counted?}
+
+Now take \(0<a_1<\dots<a_5\), \(A=\operatorname{diag}(a_1I_2,\ldots,a_5I_2)\), and the same periodic equation (1), with all five internal blocks of \(H\) zero. Write \(j^sH(x)=(H,\partial_xH,\ldots,\partial_x^s H)(x)\). A \emph{position} is one independently integrated coordinate in the ordered simplex. Derivatives at the same coordinate do not increase this count. We fix the cut \(x=0\) of a circle of length \(L\).
+
+\textbf{Theorem (five doublets).} Consider finite sums of constants and terms
+\[
+ \int_{0<x_1<\cdots<x_d<L} K\big(j^sH(x_1),\ldots,j^sH(x_d)\big)\,d^dx .
+ \tag{10}
+\]
+Each \(K\) is smooth near the vacuum, independent of the spatial coordinates, and vanishes whenever any one of its jet arguments is zero (\emph{anchored}). Among such conserved functionals agreeing with \(\det(A-H)\) on every constant field where defined, the minimum of the maximum \(d\) is six. The conservation and calibration identities may be tested on sufficiently small fields. Products count after expansion into ordered integrals. In the differential-polynomial case we prove a stronger statement: every block-unitarily invariant conserved sum of autonomous words of length at most five, whose letters are zero at the vacuum, belongs to the scalar charge algebra at that same additive cost.
+
+This theorem is about five doublets, not the four-doublet result of \S\S{}1--9. In the proof of this section the anchoring hypothesis matters: \(\int_{x<y}f(jH(x))\,1\,dx\,dy=\int (L-x)f(jH(x))\,dx\) has an explicit positional weight after the spectator is integrated out. Arbitrary positional, spectator and distributional kernels are outside this anchored proof. Sections 16--19 treat spectators and two classes of explicit positional dependence. No bound for arbitrary nonlocal readouts without a spatial-support assumption is asserted.
+
+\subsection{Conserved charges and a six-position construction}
+The recursion (6), flatness argument of \S{}4.1 and monodromy construction of \S{}6 apply to five blocks. To avoid confusing the earlier \(B_{\alpha,r}\) trace notation with a determinant, throughout \S\S{}10--15 put
+\[
+ S_{\alpha,r}=[\varepsilon^r]\tr K_\alpha,\qquad
+ B_{\alpha,r}=[\varepsilon^r]\det K_\alpha,\qquad
+ K_\alpha=(\ii\varepsilon/L)\log M_\alpha.
+\]
+The trace of a logarithm of an ordered exponential is the integral of the trace of its generator. Thus \(S_{\alpha,r}=\av{\tr D_r^\alpha}\) costs one position; \(B_{\alpha,r}\) costs at most \(r-2\) because the post-central-phase generator starts at \(\varepsilon D_2\) and each of the two shift factors supplies an additional \(\varepsilon\). All densities are autonomous differential polynomials zero at vacuum. Independent block gauges conjugate the monodromy; these scalar charges are unaffected. All \(S_{\alpha,r}\) sum to zero at each grade, by the trace of the full system (the periodic gauge log determinant contributes only a total derivative).
+
+Let \(q(z)=\prod_\alpha(z-\alpha)\). On constants set \(F=\det(zI-A+\varepsilon H)/q^2=1+\sum_{r=2}^{10}\varepsilon^r f_r\). Each \(f_r=O(z^{-r})\) has at most double poles at the widths. Write \(S_\alpha=\sum\varepsilon^rS_{\alpha,r}\), \(B_\alpha=\sum\varepsilon^rB_{\alpha,r}\). Then
+\[
+ F=\prod_\alpha\left(1-\frac{S_\alpha}{z-\alpha}+\frac{B_\alpha}{(z-\alpha)^2}\right),\qquad
+ S_{\alpha,r}=-\Res_\alpha[\varepsilon^r]\log F.
+ \tag{11}
+\]
+At grades 2 through 6 use the product directly. At \(r\ge7\), a difference of two candidates with zero simple residues has a primitive with denominator dividing \(q\) and decay \(O(z^{1-r})\), hence vanishes. Thus the simple residues of \(f_r\), extracted from (11) and preceding grades, determine it. Choose a linear left inverse on the residue image and extend linearly off that image, as in \S{}7. The costs for \(r=2,\ldots,10\) are bounded by \((1,1,2,3,4,4,5,5,6)\): through 6 a new determinant coefficient has cost \(r-2\); thereafter only products of lower grades and a local trace enter. At \(r=10\), the largest product costs include \(4+2\) and \(3+3\) for grades \(6+4\) and \(5+5\), or \(5+1\) for \(8+2\). Evaluating the reconstructed \(q^2F\) at \(z=0,\varepsilon=1\) gives the calibration (ten is even). This proves the upper bound in the anchored class.
+
+\pg{11. Why the scalar charge algebra needs six}
+Suppose a polynomial in finitely many \(S_{\alpha,r}, B_{\alpha,r}\), each monomial of assigned cost at most five, has the required calibration. It suffices to require its homogeneous degree-ten part to agree with \(\det(-H)\) on constants. Indeed constant shifts of grade \(r\) are homogeneous in \(H\) of degree \(r\). Write \(R(g)=(\Res_\alpha g)_\alpha\) for the vector of simple residues.
+
+\subsection{A test family that comes from actual complex pencils}
+For any real polynomial \(P\) of degree at most three nonzero at the widths, and parameters \(\mu,c\), prescribe the characteristic polynomial
+\[
+ D(z,t)=q^2+t^2qP+\tfrac12t^4 P^2-\mu t^6q'-\tfrac\mu2 t^8P'+t^{10}c .
+ \tag{12}
+\]
+We may use complex, not necessarily Hermitian, constant test matrices here: a polynomial identity valid on all off-block Hermitian matrices extends to all off-block complex matrices, the complexification of that real vector space. We show that (12) is realized in this complexified space for every fixed distinct width tuple. At each double width \(a\) there are two branches \(z=a+t^2 y_\pm+O(t^3)\), where \(q'(a)^2 y^2+q'(a)P(a)y+P(a)^2/2=0\) has distinct roots. This follows by substitution, division by \(t^4\) and the implicit function theorem. There are ten simple roots at nearby nonzero \(t\), so the homogenized plane curve is reduced. Project from \([z:w:t]=[1:0:0]\), outside the curve by monicity, to \([w:t]\). On the smooth projective normalization of each irreducible component let \(\pi\) denote the finite map of degree \(d\). Choose a line bundle \(D_0\) of degree \(g-1\) without sections (the effective locus is contained in the image of \(\operatorname{Sym}^{g-1}\) of dimension \(<g\); for genus zero use \(\mathcal O(-1)\)). Put \(E=\pi_*(D_0\otimes\pi^*\mathcal O(1))\). This vector bundle of rank \(d\) has degree zero by Riemann--Roch and \(H^0(E(-1))=0\) by the projection formula. Splitting on \(\mathbb P^1\) makes \(E\) trivial. Multiplication by \(z\) is \(E\to E(1)\), hence a linear pencil; on a general fibre its eigenvalues are the \(z\)-coordinates. Taking the direct sum over components yields the monic polynomial (12). At \(t=0\) the normalized branches are distinct unramified sheets, so give analytic local eigenframes. All eigenvalue slopes are zero. After a constant change of basis fixing the pencil value to \(A\), differentiating the eigenframe contributes only a commutator with \(A\), hence every internal block of its derivative is zero. This proves actual complex off-block realization; no complex PDE evolution or Hermitian realization of (12) is required. Compare the spectral line-bundle construction in Beauville, \emph{Determinantal hypersurfaces}, \S{}3, \href{https://arxiv.org/abs/math/9910030}{arXiv:math/9910030}.
+
+\subsection{Contradictory requirements on the tenth trace}
+Divide by \(q^2\); write \(x=P/q,\ u=(1/q)',\ v=-P'/(2q^2)\). The only nonzero coefficients are \(f_2=x,f_4=x^2/2,f_6=\mu u,f_8=\mu v,f_{10}=c/q^2\). Odd traces and splitting coefficients vanish by the unique block-factor expansion (11); \(S_4=0\). Neither \(S_6\) nor \(S_8\) depends on \(\mu\): the relevant terms are \(u\) and \(v-xu=-(P/(2q^2))'\). The possible \(\mu\)-dependence of \(B_6\) costs four, leaving only \(S_4=0\) as a weight-four multiplier within budget. Higher even \(B\)'s already cost more than five. Thus all \(\mu\)-dependence of an allowable weight-ten polynomial occurs through a fixed linear functional of \(S_{10}\); the same is true of its \(c\)-dependence. But
+\[
+ \partial_\mu R[t^{10}]\log F
+ = R\left(\tfrac12x^2u-xv\right)
+ =R\left(\frac{(P^2)'}{12q^3}\right),\qquad
+ \partial_c R[t^{10}]\log F=R(1/q^2).
+\]
+The discarded rational derivative is \((P^2/q^3)'/6\). The polynomials \((P^2)'\) span every polynomial of degree at most five by polarization of monomials; excluding zeros at the widths does not change the span because the remaining coefficients form an open set. In particular they span \(q\). A linear functional cancelling \(\mu\) therefore also cancels \(c\), contrary to the calibrated value \([t^{10}]D(0,t)=c\). The obstruction holds at every five distinct positive widths.
+
+\pg{12. Classification of the possible local letters}
+A letter is an autonomous differential-polynomial density. Its mean is considered modulo total derivatives, with constants treated separately. Give \(\partial_x^j H\) weight \(j+1\). Evolution induces a derivation \(D\) raising weight by one. Write \(D=T+N\) for transport and quadratic interaction. The space of real conserved scalar means at positive weight \(r\) has dimensions
+\[
+ 0\ (r=1),\qquad 19\ (r=2),\qquad 4\ (r\ge3).
+\]
+At weight two the matrix means are
+\[
+ Q_\alpha=\left\langle\sum_{\beta\ne\alpha}
+          H_{\alpha\beta}H_{\beta\alpha}/(\alpha-\beta)\right\rangle;
+ \qquad \sum_\alpha\tr Q_\alpha=0.
+\]
+Differentiating the density by (1) gives the spatial derivative of the same sum with an extra factor \(\alpha+\beta\); the cubic terms cancel in pairs. At every higher weight the only means are the five \(S_{\alpha,r}\) with their trace sum zero.
+
+\textbf{Necessity.} Complexify the polarized differential-polynomial identity in independent directed matrix entries \(h_{ij}\), with \(a_i\ne a_j\). The \(p\)-linear symbol of a mean is a polynomial on \(\sum k_j=0\). A symbol vanishes there exactly when its density is a total derivative (divisibility by the sum of momenta). Integer Fourier tests extend polynomially to real momenta. On directed edge \(ij\), velocity is \(v_{ij}=a_i+a_j\); \(T\) multiplies by \(\ii\sum v_e k_e\). The polarized \(N\) contracts a composable pair to its shortcut of momentum the sum, with factor \(\ii(a_i-a_j)\) for shortcut \(ij\). Arity equations are \(T L_p+N L_{p-1}=0\).
+
+If the first nonzero arity is \(p\ge3\), only equal-speed edge tuples can have nonzero symbol, by the transport multiplier. Split one edge \(ij\) through a third width; the new speeds \(v_1,v_2\) are distinct from each other and from the old common speed \(v\). For each original momentum \(k\), solve \(l+m=k,\ (v_1-v)l+(v_2-v)m=0\). Transport at arity \(p+1\) now vanishes. Every contraction except that of the two new edges leaves two unequal speeds: in a mixed contraction at least one old speed is untouched. Thus the original symbol times \(\ii(a_i-a_j)\) vanishes, a contradiction. At weight one the same split on constant fields eliminates every undifferentiated linear mean. At higher weight a linear derivative integrates to zero. The quadratic symbol therefore determines the entire law.
+
+Write \(s=r-2\). A surviving quadratic symbol is a multiple of \((\ii k)^s\) on opposite momenta and requires equal edge speeds. For a noncomposable edge pair split one edge at a fresh width outside its four endpoints. In the corresponding resonant three-wave test only the original contraction is possible; its coefficient is zero. Composable equal-speed pairs have the form \(ik,kj\) with \(a_i=a_j=\alpha\). In the nonneutral torus character \(i\ne j\), the candidate is \(\sum_k l_k\av{h_{ik}\partial^s h_{kj}}\). Choose distinct outside widths \(a_k=\beta,a_l=\gamma\). In the four-wave test
+\[
+ ik(p),\quad ki(-p),\quad il(-u),\quad lj(u)
+\]
+transport is zero and the only nonzero shortcut is \(ki,il\to kl\). Thus the cubic symbol on \(ik(p),kl(-p-u),lj(u)\) is identically zero. Its arity-three equation gives
+\[
+ (\alpha-\gamma)l_l(\ii u)^s+(\beta-\alpha)l_k(-\ii p)^s=0 .
+\]
+For \(s>0\), independent \(p,u\) kill both coefficients. For \(s=0\) one obtains precisely a multiple of the corresponding entry of \(Q_\alpha\).
+
+The remaining neutral quadratic is \(\tfrac12\sum c_{ij}\av{h_{ij}\partial^s h_{ji}}\), with \(c_{ji}=(-1)^s c_{ij}\). On a triangle of three widths take momenta \((a_j-a_i,a_k-a_j,a_i-a_k)\). Both the momentum and transport sums vanish. The arity-three equation says the antisymmetric cochain \(c_{ij}(a_i-a_j)^{s+1}\) sums to zero on every such triangle. For \(r=2\) it is exact on the complete multipartite graph of physical vertices: split cycles with chords; remaining four-cycles using two parts are coned off at a third part. Its potentials give the diagonal entries of \(Q\); off-diagonal entries above supply the other directions. The one trace relation leaves \(5\cdot4-1=19\). For \(r\ge3\) all nonzero maximal-torus characters have vanished by quadratic injectivity. The space of laws is stable under \(U(2)^5\), hence every conjugate torus fixes each law. Consequently \(c_{ij}\) depends only on widths. The same cochain is a potential difference \(u_\alpha-u_\beta\) on the five widths. The one-edge quadratic shift has detuning \(\varepsilon^2 |h|^2/(\alpha-\beta\pm\varepsilon k)\) to second order in amplitude, by the two-mode pencil. Thus the quadratic symbol is that of \(\sum u_\alpha S_{\alpha,r}\), up to a common nonzero normalization. Injection proves equality. Its only zero potential is constant modulo this difference.
+
+\pg{13. Separated pulses determine the top ordered symbol}
+A positive letter here means a polynomial with zero constant term, not a nonnegative density. For an ordered polynomial of maximal length \(d\), take its top tensor \(T_d\) in \(V^{\otimes d}\), where \(V\) is the space of polynomial local means with vacuum value zero. Mixed differences on \(d\) disjoint, ordered interior test pulses isolate it: each slot must meet a different pulse. Tests in one arbitrarily short open interval separate the means, since a polynomial density zero on all compactly supported fields there has identically vanishing Euler derivative. Integrating the first variation along \(tH,0\le t\le1\), and integrating by parts gives a differential-polynomial primitive for that density. Thus separated evaluations distinguish finite tensor spans.
+
+\textbf{No generalized zero modes.} Conservation implies \(\sum_j D_jT_d=0\) by the same mixed differences. Contracting other slots shows the minimal finite-dimensional support in each slot is \(D\)-invariant: after projection modulo that support only its own differentiated term survives. On a finite-dimensional space of polynomial means the weight-raising operator is nilpotent. In fact \(\ker D^n=\ker D\). To see this, all Sobolev norms of a smooth compact-real periodic orbit of (1) stay bounded. Mass \(\int\tr H^2\) is conserved by cyclicity and integration by parts. For \(j\ge1\) use the real conserved \(E_j=\sum_\alpha a_\alpha S_{\alpha,2j+2}\), with a fixed convention-dependent overall sign/normalization. Its quadratic part is positive definite in \(\partial^j H\), with pair coefficients proportional to \(|\alpha-\beta|^{-2j}\) by the one-edge calculation. A monomial of arity \(m\ge3\) has \(2j+2-m\) derivatives. Integration by parts reduces each order to at most \(j\) (if some order exceeds \(j\), all other orders combined are less than \(j\)). Use two \(L^2\) factors including any order-\(j\) factors, and the others in \(L^\infty\). The one-dimensional periodic Gagliardo--Nirenberg estimate and the mass bound give growth in the top norm of at most \(2+(1-m/2)/j<2\). The subquadratic terms are absorbed. Local semilinear transport existence and continuation hence give a global smooth orbit, bounded at every order. A local mean with \(D^n L=0\) is a polynomial in time along this orbit; boundedness forces it constant. This proves the assertion for each real field, and by polarization for its complexification. Thus \(T_d\) uses only genuine conserved letters of \S{}12.
+
+In the finite set of weights involved let \(Z_r\) denote the four-dimensional trace-difference evaluation space, and \(V_i\) the three-dimensional traceless quadratic spin at width \(i\). A rank-one edge pulse on \(ij\) has off-block field \(s e^{\ii mx}f(x)vw^*\) and its adjoint; \(f\) is real and compactly supported in an interior interval, \(v,w\) unit spinors. In its coefficient of \(s^2\), the grade-\(r\) trace vector is proportional to \(z_{ij}=e_i-e_j\) times \((a_i-a_j)^{1-r}\) and a polynomial in the integer \(m\) of degree \(r-2\) with nonzero leading coefficient proportional to \(\int f^2\). This follows by applying the Fourier quadratic symbol to the envelope. Fixed-spin carrier evaluations therefore separate all the grades. At weight two after fixed rescaling the vector is \(z_{ij}+x_i-y_j\), with independently variable Bloch directions. Real linear combinations of measurements isolate any higher grade or the quadratic letter; the field need not have signed physical energy.
+
+\textbf{Exchange.} Two rank-one pulses at different velocities on orthogonal physical subspaces pass through one another by exact free transport: all cross products vanish, and each single-edge square is block diagonal. Arrange the other pulses far from the crossing. The mixed endpoint evaluations show that the adjacent skew difference of \(T_d\) annihilates their wedge, independently of surrounding slots. Below \(u\wedge v=0\) denotes precisely this annihilation, not exterior-algebra equality. For disjoint edge pairs, differences of independent spins give \(V_i\wedge V_j=0\); averaging and differencing gives \(V_i\wedge z_{kl}=0\) when \(i\notin\{k,l\}\), by choosing a partner of \(i\) avoiding the other endpoints and their speed. For two edges sharing \(i\), choose orthogonal spinors there. Averaging other spins yields \((z_{ik}+x)\wedge(z_{il}-x)=0\) and its sign reversal, hence \(z_{ik}\wedge z_{il}=0\) and \(x\wedge(z_{ik}+z_{il})=0\). Shared-edge wedges span all center wedges (use the basis of edges from one vertex); the latter sum supplies the missing \(i\) coordinate. Thus centers commute with all quadratic letters and distinct spin blocks commute. For a higher-grade center, separate its carrier at unchanged spin. All edge differences with speed different from a fixed edge span \(Z_r\): edges of any one speed form a matching, and deleting that matching leaves the width graph connected. For spin versus higher center choose the spin pulse partner so the speeds differ, choosing orthogonal shared-end spinors before carrier extraction. These tests prove adjacent exchange except inside a single spin block.
+
+\pg{14. Filling the top symbol and descending to the cut}
+Every velocity is positive. Arrange one edge pulse to pass across the cut, with no other overlap during that short time. Initial and final mixed differences rotate the ordered slots cyclically, preserving their profiles. This applies as well after subtraction of shorter surrogates which agree at flat-cut endpoints. Haar-average over \(U(2)^5\) to preserve calibration. Spin actions are independent \(SO(3)\) rotations; all foreign slots commute, so the order within each spin block is independently cyclic. For one spin block the cyclic invariants in lengths 0 through 5 are spanned respectively by
+\[
+ 1;\quad \varnothing;\quad I_2;\quad I_3;\quad I_4,\ I_2\shuffle I_2;
+ \quad I_5,\ I_2\shuffle I_3,
+\]
+where \(I_j=\tr(X_j\cdots X_1)\) for traceless Pauli matrices and \(\shuffle\) denotes the sum over order-preserving interleavings. At lengths two and three these are the inner product and the oriented volume. At length four the three pair contractions fall in two rotation orbits; the crossed contraction distinguishes the trace word from the symmetric shuffle. At length five the full invariant dimension is six by the spin-one tensor recurrence. A nonidentity cyclic permutation has trace \(\int_{SO(3)}\chi(g^5)\,dg=1\) there: \(\chi(g^5)=1+2\cos(5\theta)\) and the rotation-angle Haar density is proportional to \(1-\cos\theta\). Averaging the five traces gives cyclic dimension two. On orthogonal Pauli axes the ordered words \(XXXYZ,XXYXZ\) have opposite trace, whereas their pair--triple shuffle evaluations are in the same ratio \(3:1\). Thus these span. Tensor products and shuffles with symmetric center factors span the full top-symbol space.
+
+Each linear center is filled by one local trace \(S_{\alpha,r}\). For \(I_l\) use the \(\varepsilon^l\) coefficient of \(\tr\exp\Omega^0\), where \(\Omega^0\) is the traceless log of one central-phase-removed block holonomy. Its ordered generator begins with the traceless quadratic block density at order one, so \(l\) separate patches pick out exactly the chronological Pauli trace up to a fixed nonzero scalar. This fill is a conserved scalar polynomial of cost at most \(l\), since
+\[
+ \det\Omega^0=(L/\ii)^2\varepsilon^{-2}(B-S^2/4),\qquad
+ \tr e^{\Omega^0}=2\sum_{h\ge0}(-\det\Omega^0)^h/(2h)! .
+\]
+A degree-\(h\) term of the determinant uses \(B_{h+2}\) (cost \(h\)) or two traces (cost \(2\le h\)). Products fill shuffles additively.
+
+Subtract the fills. When the length-\(d\) tensor of local means is zero, the remaining length-\(d\) density words are sums with at least one letter in the kernel of the density-to-mean map (the tensor product of quotient maps has precisely this kernel). Such a letter is a total derivative, with primitive zero at vacuum by the variational argument above. Integrate by parts at that slot: simplex faces multiply neighboring letters, decreasing length, and cut-face terms vanish on fields flat near the cut. The shorter surrogate agrees on such fields with the globally conserved residual. Interior infinitesimal identities and crossing endpoint comparisons therefore still apply. Iterate. The final polynomial residual vanishes on all fields flat near the cut. Its first nonzero homogeneous polarized distribution would be supported in the union of the cut hyperplanes, by testing fields supported away from the cut. Conservation at that lowest arity makes its support invariant under joint linear transport in the chosen edge directions. No orbit stays in this finite union, since every coordinate has nonzero velocity. Thus the residual is zero everywhere, including on nonzero constant fields.
+
+\subsection{From polynomials to smooth joint kernels}
+Use the periodic covariance \(H_n(x)=nH(nx)\), with time likewise accelerated by \(n\). The pullback of a word of weight \(w\) and length \(k\) is \(n^{w-k}\) times its integral on \(n\) concatenated copies of the period. For each split into \(j\) nonempty contiguous subwords there are \(\binom nj\) choices of occupied copies; their integrals multiply and shuffle back to length \(k\). The exponents range from \(w-k+1\) through \(w\). Anchoring requires that every vacuum Taylor monomial use every slot. Hence for \(k\le5\) only \(10\le w\le14\) can contribute to \([n^{10}]\); their field arity is at most 14. Their finite sum \(P_{10}\) is polynomial and has constant calibration \(\det(-H)\). At each arity through 15 take \([n^{10}]\) in the conservation identity for the pulled-back smooth functional; arity 15 of the functional itself cannot contribute, as \(w\ge15\). Since \(D\) raises field arity by at most one, these identities prove full conservation of \(P_{10}\). No convergent Taylor series is assumed. The just-proved descent would give a scalar polynomial of additive cost at most five, contradicting \S{}11. The upper bound of \S{}10 attains six.
+
+\section{15. Scope and verification of the anchored argument}
+The scalar-charge argument uses polynomial identities on constants, the local-law classification uses autonomous differential-polynomial means, and the final lower bound on smooth joint kernels uses only their finite vacuum jets. These are different reductions; none by itself excludes general kernels depending on positions or gaps. The subsequent sections remove the anchoring assumption in specified classes. A single constant spectator can create precisely such a dependence. In particular six is not claimed minimal over every conceivable nonlocal readout. The companion note treats finitely many fixed-cut raw spectral matrices in its specified smooth readout model. The exact script \texttt{five\_doublets.py} checks finite algebraic and combinatorial steps; it is not a numerical certificate of the global analytic arguments. Independent mathematical review is pending.
+
+\pg{16. Five doublets without anchoring: the statement}
+Keep the hypotheses of \S{}10: five pairwise distinct positive widths \(a_1,\ldots,a_5\), each of multiplicity two; a smooth periodic off-block Hermitian field, period \(L\), and evolution (1). Fix the cut \(0=L\). On \(\Delta_k=\{0<x_1<\cdots<x_k<L\}\) let \(J_i=j^sH(x_i)\) for some finite jet order. Count \emph{all} integration positions, including positions with no field insertion. Different summands may have different arities and orders. A polynomial in jets here means an ordinary finite polynomial in the real field entries and their derivatives, not a formal infinite jet expansion. Smooth up to the faces means on the entire closed simplex, without requiring matching across an ordering wall or at the cut.
+
+\textbf{Theorem.} The least maximum number of positions in a finite sum of conserved ordered integrals, calibrated by \(\det(A-H)\) on constants, is six in each of these two classes:
+\begin{enumerate}\tightlist
+\item kernels polynomial in the joint jets with arbitrary smooth coefficients on the closed position simplex;
+\item kernels polynomial of bounded degree in positions, with arbitrary smooth joint finite-jet coefficients.
+\end{enumerate}
+No hypothesis demands vanishing if a slot is zero. Class 2 includes arbitrary autonomous smooth joint finite-jet kernels as its position-degree-zero case. In class 1 there is a stronger classification: a conserved block-gauge-invariant polynomial functional on at most five slots is a polynomial in the scalar canonical charges of \S\S{}10--14, with each product of additive cost at most five (up to an additive constant). The lower bound in class 2 is a calibration result, not an exhaustion of all smooth conservation laws. The complementary hypotheses in this intermediate theorem are both removed by the uniform Taylor-symbol argument in \S{}20.
+
+\textbf{Reduction.} Constant calibration is unchanged by Haar averaging over \(U(2)^5\), which commutes with the equation. We may therefore work with an invariant functional. A spectator in gap \((u,v)\) integrates to \(v-u\); \(b\) consecutive unit spectators give \((v-u)^b/b!\). More generally, integrating a polynomial coefficient over spectator slots still gives polynomial coefficients on the remaining active slots; for a smooth coefficient it gives smooth coefficients up to their faces by affinely parametrizing each gap. A term without active letters is a number. An \emph{active letter} is an autonomous differential polynomial with zero vacuum value. Expand every finite jet polynomial into products of such letters, one per active slot. In the next two sections we first take all remaining position coefficients polynomial.
+
+\pg{17. A moving pulse detects the leading position dependence}
+Work temporarily on fields which vanish in a neighborhood of the fixed cut. At every stage the representative on these fields equals the original conserved functional minus canonical conserved fills. Among its active words take the largest length \(r\le5\), and there the largest total position degree \(p\). Translate arbitrary narrow bumps independently to disjoint centers \(y_1,\ldots,y_r\) inside a fixed order chamber. Take the alternating sum of the functional on all subsets of these bumps. Shorter words vanish; each surviving length-\(r\) term must use precisely one bump per slot. The mixed evaluation \(P(y)\) is a polynomial. Its homogeneous component of degree \(p\) is a tensor \(T(y)\) evaluated on the ordinary, unweighted means of the bumps: any nonconstant bump-offset moment lowers positional degree. This statement remains valid after polarization or amplitude coefficient extraction.
+
+For short times with a vacuum buffer the bumps evolve independently by finite propagation; evaluate using the conserved original remainder. Comparing the degree-\(p\) coefficients at time zero gives \((\sum_j D_j)T_\nu=0\) for every tensor coefficient, where \(D\) is the evolution derivation on densities modulo total derivatives. Local bump evaluations separate these quotients by the variational argument of \S{}13. Projecting a slot modulo its minimal supporting space gives finite-dimensional \(D\)-invariance of each factor. By the weight-raising and smooth-orbit boundedness argument in \S{}13 these factors are conserved local means. Accordingly \(T\) is a multilinear form on the finite evaluation alphabet \(W=\bigoplus_{g\ge2} Z_g\oplus\bigoplus_h V_h\), where only the occurring grades are retained. Each \(Z_g=\{z\in\mathbb R^5:\sum z_h=0\}\) is a center space, and \(V_h\) is the traceless spin space at width \(h\), occurring only at grade two.
+
+\textbf{The marked derivative.} For \(p>0\) put \(B_i=\partial_{y_i}T\). Place a rank-one chirped pulse of \S{}13 in each slot, on edge \(e=jk\) of speed \(v_e=a_j+a_k\). Locally separated pulses translate, up to the common sign convention, at these speeds. Thus \(\sum_i v_{e_i}\partial_{y_i}P=0\). Extract degree \(p-1\) and the square of each independent pulse amplitude. Holding the other evaluations fixed, this reads \(v_e b(X_e)+c(X_e)=0\), where \(b\) is the marked derivative with its other arguments fixed, and \(c\) collects the other derivatives. At fixed spins the distinct carrier degrees separate the higher-grade \(z_{jk}=e_j-e_k\); at grade two the test, up to a nonzero common factor, is \(z_{jk}+s_j-s_k\) for independent unit Bloch spins. Vary a spin at \(h\) on two incident edges with different partners: their speeds differ, forcing \(b|_{V_h}=c|_{V_h}=0\). At each center grade we have
+\[
+ (a_j+a_k)(b_j-b_k)+(c_j-c_k)=0.
+\]
+Summing on a triangle gives collinearity of \((a_j,b_j)\) for every triple, so \(b_j=u+v a_j\). Since the other evaluations span independently,
+\[
+ B_i=\sum_g (a\cdot z_g)_i\otimes U_{i,g},
+\]
+where \(U_{i,g}\) is invariant in the other slots. The marked covector is nonzero on \emph{every} edge; pair velocities need not be mutually distinct.
+
+\textbf{Winding.} Choose a marked pulse on \(e\). Every unmarked pulse must have a different speed from this pulse and an orthogonal physical two-mode plane; at a shared width take the orthogonal spinor. There are no compatibility constraints between unmarked pulses. For each order \(\sigma\), \(P_\sigma\) is polynomial in the same labelled coordinates, and \(\sum v_j\partial_jP_\sigma=0\) holds identically by its validity on an open set. Arrange a short evolution exchanging only the marked pulse and one adjacent allowed pulse, with the rest distant. All subsets evolve by exact translation during that exchange: the crossing pair has no cross products. At the two disjoint cut-flat endpoints conservation gives \(P_\sigma(y)=P_{\sigma'}(y-tv)=P_{\sigma'}(y)\). This is a polynomial identity on the labelled coordinate space. Reverse it when the speed ordering is reversed. Similarly a short crossing of the cut by the marked pulse alone gives the cyclic identity with \(y_i\) shifted by \(\pm L\); the cut need only be flat at the endpoints. Composing the adjacent identities with the cut identity returns to the same order with \(P_\sigma(y+Le_i)=P_\sigma(y)\). This composition is algebraic, not an assumption that all unmarked pulses can propagate freely for one whole loop. Periodicity of a polynomial forces it constant in that coordinate. Hence the amplitude-square leading tensor \(B_i\) vanishes on all of these tests.
+
+\textbf{Separating the unmarked inputs.} Varying the marked carrier at fixed spins separates every \(U_{i,g}\), since the marked factor sees only its drift and is nonzero on \(e\). Equal-speed edges form a matching; deleting them leaves a connected graph on the five widths. Its incidence differences span every center space. Higher centers are available purely by carrier separation. At grade two, averaging unconstrained spins supplies each edge difference modulo contamination by spins at the two marked endpoints only. Each pure spin at an unmarked width is available by varying its spinor alone on an allowed incident edge, subtracting two evaluations. Multilinearity permits independent choices in all unmarked slots.
+
+In an invariant component with \(s\) spin inputs, no spin block can occur exactly once: it has an independent \(SO(3)\) action and no fixed covector. As \(r-1\le4\), a nonzero component uses at most two spin blocks. Choose the marked edge outside those blocks (five widths suffice). Descend from \(s=r-1\) to zero. Insert the prescribed pure spins, span the higher centers exactly and the grade-two centers modulo the marked spins. Every contamination introduces strictly more spins, already annihilated by induction; singletons vanish by invariance. The winding identity therefore kills that component on arbitrary inputs. This proves \(U_{i,g}=0\) for all \(i,g\). For homogeneous \(p>0\), vanishing of every derivative gives \(T=0\).
+
+\subsection{Descent to the cut}
+Coefficientwise, the kernel of the tensor product of density-to-mean quotient maps is spanned by words having some total-derivative letter. Its primitive may be normalized zero at vacuum. Integration by parts gives either the same length with position degree reduced by one, or a collision face merging two slots; a cut face vanishes on cut-flat inputs. At degree zero the exchange, cyclicity and conserved-fill argument of \S{}14 applies unchanged to the top symbol: lower lengths disappear in the complete mixed difference. Subtract those conserved fills, of cost at most \(r\), then descend in length. The lexicographic descent terminates. The residual, after removing its numerical constant, is zero on all cut-flat fields. Its first nonzero homogeneous field coefficient would have a distributional kernel supported on the union of cut hyperplanes. By conservation at this first arity its support is invariant under joint edgewise linear transport. No orbit lies in that union, since all speeds are positive. Thus the residual vanishes globally. This proves canonical exhaustion for polynomial position weights, including spectator weights.
+\pg{18. Smooth position weights with polynomial jet dependence}
+We now allow arbitrary smooth positional coefficients up to the faces, retaining finite polynomial jet dependence. A finite-type argument reduces each top occupied length to \S{}17, without extending the coefficients through a wall, expanding them in Fourier modes, or assuming analyticity.
+
+\textbf{Interior normal form.} In a chamber of \(r\) disjoint narrow bump supports take the same complete mixed difference and polarize independently at each support. A word of field arities \(p_j\ge1\) gives a partial-diagonal distribution at \(y_j\): its coefficients are smooth in the tangential coordinates, with finite order in normal derivatives. For the \(p_j\) arguments at slot \(j\) record their directed matrix entries and formal derivative variables \(\xi_{j\ell}\). Split these into their sum \(k_j\) and relative variables \(\eta_{j\ell}=\xi_{j\ell}-k_j/p_j\), whose sum vanishes. A factor of the sum is a tangential total derivative; move it onto its coefficient by integration by parts. Use an independent relative-variable basis and symmetrize identical labels. The resulting vector \(f(y)\) of coefficient functions is unique in the interior: tests with arbitrary tangential factor and prescribed finite normal Taylor jets distinguish the coefficients of a partial-diagonal distribution; finite sums of products of input test functions determine that distribution.
+
+The occupation number is unchanged by the evolution derivation in the interior. Its transport multiplier is \(\sum v_e\xi_e\); its quadratic substitution contracts a directed composable pair to its shortcut, replacing the shortcut momentum by the sum of the pair. Both have constant coefficients. Re-expanding in totals and relatives, and integrating total derivatives onto coefficients, gives a system \(M(\partial_y)f=0\) with a finite matrix of polynomial operators. Use all field arities and derivative orders of the input and resulting output, \emph{including} the next field arity of the output. Finiteness follows from polynomial jet dependence. At an exponential parameter, the specialized system is the evolution equation \((\sum D_j)T=0\) modulo the relation that total differentiation in slot \(j\) equals a prescribed scalar \(k_j\). The uniform sign from integrating by parts may be absorbed into \(k\). This is an algebraic symbol identity and imposes no exponential ansatz on \(f\).
+
+\textbf{No finite twisted eigenletter away from zero.} At one slot work in positive autonomous differential-polynomial densities modulo \((\partial-k)\) densities. After polarization the symbol of each arity is a polynomial on the affine hyperplane \(\sum\xi=k\); \(D\) is well-defined since it commutes with \(\partial\). Suppose \(k\ne0\) and \(Du=\lambda u\) for nonzero finite \(u\), with least nonzero field arity \(p\). On every directed tuple with nonzero degree-\(p\) symbol, the multiplier \(\sum v_e\xi_e-\lambda\) annihilates that polynomial. The coordinate ring is an integral domain, so the multiplier vanishes identically there. All speeds on the tuple equal \(v\), with \(\lambda=vk\); for a single edge the latter relation suffices. Since \(k\ne0\), the same \(v\) works for every supported tuple of this arity.
+
+Split any directed entry \(i\to j\) in that tuple as \(i\to h\to j\) at a third width. The two new speeds \(v_1,v_2\) are distinct and differ from \(v=a_i+a_j\). For any original momentum \(\xi\), solve \(\xi_1+\xi_2=\xi\), \(v_1\xi_1+v_2\xi_2=v\xi\). The split tuple retains the same total momentum and places the linear multiplier at arity \(p+1\) on resonance. In the quadratic source from \(u_p\), a shortcut other than that of the two new entries leaves a new speed and hence a tuple on which the symbol of \(u_p\) is identically zero. The prescribed shortcut contributes a nonzero multiple of the original symbol: aligned physical matrix units multiply to the original one, the reverse product is zero, and the coefficient is \(\ii(a_i-a_j)\ne0\). Polarization contributes a common nonzero combinatorial factor. Since the original momenta were arbitrary, this contradicts the nonzero symbol. Thus no nonzero finite eigenletter exists in the twisted space at \(k\ne0\).
+
+For a nonzero finite tensor killed by \(\sum D_j\), projection of one slot modulo its minimal supporting space implies that finite-dimensional space is invariant under \(D\). Over \(\mathbb C\) it contains an eigenvector. If any \(k_j\ne0\), this contradicts the one-slot result. Therefore the interior matrix \(M(k)\) has full column rank at every nonzero \emph{complex} tuple. The independent normal basis is essential; redundant columns could hide this property.
+
+\textbf{Finite type.} The maximal column minors have common zero set contained in the origin. By the Hilbert Nullstellensatz their ideal contains some power \(k_j^{N_j}\) for each \(j\). For each square maximal submatrix its adjugate shows that its determinant, applied as a differential operator, annihilates every component of \(f\). Constant-coefficient operators commute, so \(\partial_{y_j}^{N_j}f=0\) for all \(j\). Taylor's formula on boxes gives local polynomiality; overlap and connectedness give a single polynomial on the chamber. If the ideal has no common zero then \(f=0\) already. The finite integrations by parts in the normal form produce lower-length collision terms with coefficients smooth up to their faces. Cut terms vanish on cut-flat fields because the active slot still has positive arity. Apply \S{}17 to remove the polynomial top length, then repeat the normal-form argument for each shorter length with its possibly smooth coefficients. The cut-support argument completes global exhaustion. The grade-ten obstruction of \S{}11 now excludes calibration at cost five; the six-position construction of \S{}10 belongs to this class.
+
+\pg{19. Smooth jet kernels with polynomial position dependence}
+For the other class write each summand as an integral of \(x^\alpha\Phi_\alpha(J_1,\ldots,J_k)\), \(k\le5\), \(d=|\alpha|\le D\), with finite \(D\) and no anchoring. Consider the vacuum Taylor coefficients in the field amplitude; each coefficient is a finite polynomial in jet entries. A monomial of field arity \(p\) has local weight \(w\ge p\), where each \(\partial^jH\) has weight \(1+j\). Under the periodic evolution covariance \(H\mapsto nH(nx)\), with the corresponding time rescaling, a word pulls back with factor \(n^{w-k-d}\) to its integral on \(n\) periods. The \(k\) slots include spectators of field weight zero. Assign the slots to \(s\) distinct occupied periods with strictly increasing indices \(0\le m_1<\cdots<m_s<n\); equal indices form contiguous subwords. Within each period put \(x=mL+u\). Expand the position powers. Each nested strict sum of a polynomial of degree \(b\le d\) in these indices is polynomial in \(n\) of degree at most \(b+s\), vanishing at zero for \(s\ge1\). This follows by repeated discrete antidifferentiation (or the binomial basis). Products of the remaining within-period integrals shuffle back into words with total length \(k\). The resulting Laurent powers lie between
+\[
+                w-k-d+1\quad\text{and}\quad w .
+\]
+In particular \([n^{10}]\) uses only \(10\le w\le 9+k+d\le14+D\), and hence field arity at most \(14+D\). No vacuum Taylor convergence is required. Take this coefficient in the amplitude-wise conservation identity for each integer \(n\): finite Laurent polynomials agreeing there agree coefficientwise. Taylor through arity \(15+D\) suffices, since \(D_{\!t}\) raises field arity by at most one, and arity \(15+D\) of the functional itself cannot enter the selected power. We obtain an exactly conserved finite polynomial \(P_{10}\), of position-polynomial words of length at most five. Integrating out spectators preserves polynomial position weights. On constants the replicated calibration is \(\det(A-nH)\); its \(n^{10}\) coefficient is \(\det(-H)\). By \S{}17, \(P_{10}\) is a scalar-charge polynomial of additive cost at most five after gauge averaging, in contradiction to \S{}11. The canonical six-position upper bound is itself polynomial and autonomous. This proves the second assertion, including \(D=0\) with arbitrary spectators.
+
+\subsection{Scope and reproducibility}
+Section 18 uses polynomial jet dependence to obtain a finite symbol system; Section 19 uses bounded polynomial position degree to obtain a finite replication projection. The two arguments alone do not imply the full jointly smooth case; \S{}20 supplies the missing uniform Taylor bound. Singular positional kernels, moving cuts and general nonlocal readouts are also not classified. The script \texttt{winding.py} checks the elementary incidence, split-resonance and replication identities used here on specified rational examples; the infinite-dimensional analytic arguments are in the text, not certified by the computations. The extensions have been checked internally, not independently peer reviewed.
+
+\pg{20. The full regular jointly smooth kernel class}
+The two complementary polynomial assumptions above can be removed, but doing so requires a bound uniform in field-amplitude Taylor order. We prove that bound here.
+
+\textbf{Main five-doublet theorem.} With the periodic equation and five-doublet hypotheses of \S{}10, consider finite sums of constants and integrals
+\[
+ \int_{0<x_1<\cdots<x_k<L}
+ K\bigl(x_1,\ldots,x_k;j^sH(x_1),\ldots,j^sH(x_k)\bigr)\,d^kx.
+\]
+Each \(K\) is jointly smooth in positions and finitely many jets, including vacuum, and smooth up to every face of the closed based simplex. No anchoring is required; all integration slots, including constant spectators, count toward \(k\). Among such conserved functionals calibrated by \(\det(A-H)\) on constant fields, the minimum of the maximum \(k\) is six. Conservation and calibration on sufficiently small fields suffice. The statement does not include singular or distributional position kernels, moving integration domains, infinite jet order, or unrestricted nonlocal conservation laws.
+
+Assume for contradiction \(k\le5\). Haar averaging over constant block unitaries preserves conservation and calibration. In addition, average the functional on all translates of a periodic input, with normalized circle measure. The resulting functional is conserved, translation invariant, and has the same calibration. On a specified cyclic order of the active slots, its coefficients are obtained by integrating the original coefficient over the possible cuts in the circular gaps, using the distances from the cut as the original position arguments. The original spectators can first be integrated out as in \S{}16. These integrations have smoothly varying endpoints; hence the coefficients are smooth up to collision faces. The chart values agree under cyclic reparametrization. No new field insertion or extra active position arises from this averaging. It removes the artificial cut boundary: the lifted cyclic chambers have only collision boundaries, with contributions at the two faces of a chosen chart cancelling by periodic gluing.
+
+\subsection{Canonical Taylor strata}
+Take the field-amplitude Taylor coefficients of the actual averaged functional, one degree \(p\) at a time. Polarize independently and complexify the real Hermitian fields. Once spectators have been integrated out, a term belongs to a stratum of \(r\le5\) distinct occupied positions. Let \(n_j\ge1\) be the number of its input factors at position \(j\), so \(p=\sum n_j\). Label each factor by a directed matrix entry and let \(\xi_{j\ell}\) be its formal derivative momentum. Put
+\[
+ K_j=\sum_{\ell=1}^{n_j}\xi_{j\ell},\qquad
+ \eta_{j\ell}=\xi_{j\ell}-K_j/n_j .
+\]
+Here the uppercase \(K_j\) denotes the total momentum operator, not a kernel. Use \(n_j-1\) independent relative momenta at each slot; the last is determined by the zero relative sum. Transfer total derivatives onto the smooth position coefficient (the sign may be absorbed uniformly in the notation \(K_j\)). The normal form is a finite polynomial in the relative variables with smooth coefficients in the occupied positions \(y\). It is unique on the interior of a stratum, by the independent normal Taylor jets of test functions to the partial diagonal and arbitrary tangential tests, just as in \S{}18. Polarized products separate these distributions. All labels for each fixed \(p\) are finite, even though the field-amplitude series itself is not assumed convergent.
+
+The normal form is obtained by finite integration by parts. Collision faces merge occupied slots and are assigned to the shorter strata, which are normalized in decreasing order. There are no residual cut-face distributions after translation averaging. Contributions of higher occupied ranks to a lower-rank conservation identity involve restrictions to linear collision diagonals and derivatives. For polynomial position coefficients these operations never increase their total degree. Since all coefficients are smooth up to faces, their boundary limits are the limits of their interior representatives; they are not independent boundary data.
+
+\subsection{A differential module for the coefficient equation}
+Fix a chamber with \(r\) occupied positions. Work in the vector-space quotient
+\[
+ \mathcal M_d=C^\infty(\text{chamber})/\operatorname{Poly}_{\le d}
+\]
+where \(\operatorname{Poly}_{\le d}\) consists of restrictions of ordinary polynomials in its \(r\) coordinates of total degree at most \(d\). This is a module for constant-coefficient differential operators in the commuting \(K_j\), not a quotient ring for pointwise multiplication of smooth functions. Polynomial relative-symbol identities over this module use only scalar coefficients, formal relative variables, and commuting \(K_j\).
+
+Proceed by decreasing occupied rank, and at each rank by increasing total field arity \(p\). Suppose higher-rank normalized coefficients of all arities and the current rank's coefficients at the preceding arity are polynomials of degree at most \(d\). Their contributions to the current arity interior equation vanish in \(\mathcal M_d\). Write \(f_p\) for a canonical relative-symbol component for a labelled edge tuple. Since the quadratic part of the equation increases field arity by one and merges a pair only within the same slot, the remaining degree-\(p\) conservation equation in the module is
+\[
+ \Bigl(\sum_{j,\ell}v_{j\ell}\xi_{j\ell}\Bigr)f_p=0,
+ \qquad v_{j\ell}=a_{\mathrm{source}}+a_{\mathrm{target}} .
+\]
+If some slot contains distinct velocities, its transport multiplier has nonzero scalar leading coefficient in an independent relative variable, so multiplication by it is injective on the finite relative-symbol polynomial module (compare highest powers). Thus that component vanishes in \(\mathcal M_d\). All remaining components have one common speed \(v_j\) in each occupied slot; these obey
+\[
+                  \Theta f_p=0,\qquad \Theta=\sum_{j=1}^r v_j K_j.
+\]
+
+\subsection{A split identity with no unknown higher-arity term}
+In a same-speed tuple, pick one directed edge \(i\to h\) at slot \(j\), and split it using a physical matrix index of a third width into \(i\to m\to h\). Their speeds \(v_1,v_2\) are distinct from each other and from the slot speed \(v_j\). In the order-\(p+1\) symbol equation, leave other momenta unchanged and substitute
+\[
+ \xi_1=\frac{(v_j-v_2)\xi-\Theta}{v_1-v_2},
+ \qquad \xi_2=\xi-\xi_1
+\]
+for the marked momentum \(\xi\). The new total linear multiplier is identically zero:
+\[
+ \Theta+(v_1-v_j)\xi_1+(v_2-v_j)\xi_2=0.
+\]
+This is a polynomial identity in the old relative variables and commuting total differential operators, not a resonance assumption about a field. Slot totals remain \(K_j\); express the new relative variables using their new slot means. Substitution is legitimate because the coefficients commute with those constant operators. It cancels the unknown linear term on \(f_{p+1}\) even if that symbol has nonpolynomial position coefficients.
+
+In the remaining quadratic source, the contraction of the two new edges returns exactly the old component, multiplied by a nonzero scalar: the original off-block matrix entry is recovered by the product of the aligned matrix units, the reverse product is zero, and the commutator factor is \(\ii(a_i-a_h)\ne0\). In the labelled polarized equation there is just one such pair, with nonzero symmetrization factor. Any contraction away from the new pair in another slot or of two old edges in the marked slot leaves both new edges of different speed. These terms vanish in the module by the order-\(p\) equation. Any contraction of one new and one old edge leaves the other new speed and, if \(n_j\ge3\), at least one untouched old speed. It also vanishes. For \(n_j=1\) there is no other old edge at that slot. Whenever any slot has \(n_j=1\) or \(n_j\ge3\), mark it and infer \(f_p=0\) in \(\mathcal M_d\). This argument does not increase the positional degree budget at nonexceptional multiplicities, however large \(p\) becomes.
+
+\subsection{The sole exceptional arity}
+Only \(n_1=\cdots=n_r=2\) remains, at field arity \(p=2r\). At a marked slot there are three edges after splitting and at most two alternate pairs. A surviving alternate contraction must leave the two output speeds in the marked slot both equal to a speed \(v'\ne v_j\) of an uncontracted new edge. The other slot speeds are unchanged. Its order-\(p\) symbol is therefore killed by
+\[
+                   \Theta'=\Theta+(v'-v_j)K_j
+\]
+in the module. Any substituted momenta still commute with \(\Theta'\). Apply the product of the at most two such \(\Theta'\) operators to the split equation. They kill all alternate terms, and on the desired old component, annihilated by \(\Theta\), their product reduces to a nonzero scalar times \(1\), \(K_j\), or \(K_j^2\), depending on the number of alternates. Thus \(\partial_{y_j}^2 f_p\) is a polynomial of degree at most \(d\) for each \(j\), componentwise.
+
+A smooth coefficient whose pure second derivatives are such polynomials has total degree at most \(\max(d+2,r)\). Indeed every \(\partial_{y_j}^{d+3}\) vanishes; Taylor's formula on boxes and connectedness give a polynomial. A monomial of total degree larger than \(d+2\) could then have no exponent at least two, since its pure second derivative would have excessive degree. The remaining square-free monomials have total degree at most \(r\). Thus the degree budget changes only once at a given occupied rank, from \(d\) to \(\max(d+2,r)\) at \(p=2r\). Terms with \(p<r\) are absent; terms of every other arity preserve the budget by the split argument.
+
+Start with degree zero at occupied rank five and descend to one. The normalized coefficient degree budgets, valid at \emph{all} Taylor arities at each rank, are
+\[
+ \begin{array}{c|rrrrr}
+ r&5&4&3&2&1\\\hline
+ d_r&5&7&9&11&13 .
+ \end{array}
+\]
+An empty rank can be assigned the same bound. At each arity there are finitely many Taylor monomials, and the induction at each rank establishes its bound for every arity before proceeding to the next rank. Restrictions of the higher-rank polynomials and derivatives on collision faces stay within those bounds. Splitting each cyclic chamber into finitely many based-order pieces only permutes or shifts the coordinates by the period \(L\). This proves that \emph{every} vacuum Taylor coefficient has a representative with at most five positions, polynomial position coefficients of total degree at most thirteen, and finite polynomial jet dependence. It does not assert convergence to the initial smooth kernel.
+
+\subsection{Finite extraction settles the calibration}
+Use these representatives through field-amplitude order 28 and apply period replication as in \S{}19. The exponent of interest \(n^{10}\) can occur only from Taylor monomials of weight
+\[
+ 10\le w\le9+k+d\le9+5+13=27 .
+\]
+The field arity is at most \(w\). Thus the order-28 coefficient cannot itself contribute to the functional, but is enough to test its conservation because the derivation raises field arity by at most one. For each positive integer \(n\) the amplitude-wise conservation identities through order 28 hold exactly for the actual replicated smooth functional. Each representative yields a finite Laurent polynomial in \(n\) by the ordered-copy summation of \S{}19. Equality at all positive integers implies equality of these coefficients; no uniform-in-\(n\) Taylor remainder estimate is needed. Taking the \(n^{10}\) coefficient produces a genuinely conserved polynomial-jet, polynomial-position functional with maximum five slots, of field degree at most 27, calibrated by \(\det(-H)\) on constants. Section 17 exhausts this class by canonical scalar charges of additive cost at most five; the grade-ten obstruction of \S{}11 contradicts its calibration. The construction of \S{}10 proves the matching upper bound.
+
+\textbf{Conclusion.} The six-position minimum is now sharp in the full regular ordered finite-jet class with smooth kernels as defined above. The earlier anchored and complementary polynomial results are special cases; singular spatial kernels and unrestricted types of observables remain outside the theorem. The additional finite checks in \texttt{winding.py} verify the split multiplier including its total-position derivative term, the exceptional degree-budget recurrence and the extraction cutoff. These are checks of algebraic steps, not a substitute for the proof or independent human peer review.
+
+\pg{21. A sharp intrinsic spatial-support theorem}
+The preceding proof actually extends beyond regular ordered integrals: the relevant locality condition can be stated directly on the vacuum derivatives of an observable. This covers singular positional kernels whenever the resulting functional and its derivatives are well defined.
+
+\textbf{Theorem (five-site Taylor-support obstruction).} Retain the five-doublet periodic N-wave system. Let \(F\) be a scalar observable smooth near zero on the Fr\'echet space of smooth periodic Hermitian off-block fields and conserved along all sufficiently small smooth solutions. Denote its continuous polarized vacuum derivatives' distribution kernels, after complexification and separately for each directed color tuple, by \(T_p\) on \((S^1)^p\). Suppose
+\[
+ \operatorname{supp}T_p\subseteq\Delta_{\le5}^{(p)}
+ :=\{(x_1,\ldots,x_p):\#\{x_1,\ldots,x_p\}\le5\}.
+\]
+Then \(F\) cannot agree with \(\det(A-H)\) for every sufficiently small constant field. It suffices to assume compatible distributional Taylor derivatives and the homogeneous conservation identities through field arity 33, with this support condition through arity 33. By \S{}10 the bound is sharp: the canonical six-position construction has Taylor derivatives supported on at most six sites.
+
+This is a spatial-support condition, not a claim about the minimum number of arbitrary measurements or an algorithmic complexity statement. In particular, products of quantities with small individual support need not satisfy it; one must check the support of the resulting observable. The theorem does not cover nonsmooth vacuum readouts, ill-defined distribution products, or functionals whose Taylor kernels use six or more sites. It does cover a fixed singular positional distribution paired continuously with a smooth jet expression at five positions: its polarized derivatives are tested by field factors at those positions, and vanish on disjoint tests around six distinct locations.
+
+\subsection{The distribution kernels and their geometric normalization}
+A continuous polarized \(p\)-linear form on smooth periodic test functions gives a distribution on the compact product torus. This is the Schwartz kernel theorem; alternatively, continuity bounds the form by a constant times a product of finitely many \(C^m\) seminorms. Its values on Fourier modes therefore grow at most polynomially in the \(p\) mode numbers and are the Fourier coefficients of a distribution, uniquely by Fourier expansion. The finite color dimension is harmless. Every individual \(T_p\) has finite distribution order, which need not be bounded uniformly in \(p\).
+
+For a fixed \(p\), the set \(\Delta_{\le r}^{(p)}\) is a finite union of partial diagonals determined by partitions of the \(p\) labelled inputs into at most \(r\) nonempty blocks. Outside \(\Delta_{\le r-1}^{(p)}\), a distribution supported on \(\Delta_{\le r}^{(p)}\) is supported on the disjoint smooth pieces indexed by partitions into exactly \(r\) blocks. Fix one partition and one cyclic order of its distinct positions. In affine local coordinates let \(y_j\) be the mean position of labels in block \(j\) and let \(t\) collect their relative offsets, of zero sum within each block. A distribution of order \(m\) supported on \(t=0\) has a unique finite transverse representation
+\[
+                   \sum_{|\alpha|\le m} u_\alpha(y)\,\partial_t^\alpha\delta(t),
+\]
+where the \(u_\alpha\) are now tangential distributions, not presumed to have point values. To see this, a smooth compactly supported test whose normal Taylor jet through order \(m\) vanishes is killed: multiply it by a cutoff equal to one near the support, with normal width \(\epsilon\). Every derivative through order \(m\) is \(O(\epsilon)\) on the shrinking tube, including derivatives of the scaled cutoff, by Taylor's formula and the vanished jets. The bound for an order-\(m\) distribution then tends to zero. Extending independent normal jets of tests by finite Taylor polynomials times cutoffs proves existence and uniqueness of the indicated coefficient distributions. The argument localizes in compact tangential boxes; the compact product torus supplies a finite order bound for each arity and each subsequent finite-order residual. The relative coordinates and normal basis can be chosen consistently under changes of lift (translations by periods).
+
+The chamber's connected lifted domain may be written \(y_1<\cdots<y_r<y_1+L\), with deck translation by \(L\) of all positions simultaneously; for \(r=1\) it is the real line. The coefficients in a finite normal-symbol polynomial in the independent relative momenta are distributions throughout this open chamber, including any point chosen as an artificial based cut. The partial diagonal's tangential total derivatives are the operators \(K_j\) of \S{}20, with the transpose sign convention. No restriction of these unknown coefficient distributions to collision faces has been made.
+
+\subsection{The uniform degree lemma in distribution coefficients}
+On a lifted chamber replace the smooth coefficient module of \S{}20 by
+\[
+             \mathcal N_d=\mathcal D'(\text{chamber})/
+                              \operatorname{Poly}_{\le d}.
+\]
+Ordinary polynomials are included as regular distributions with the coordinate Lebesgue measure. The quotient is a module over commuting constant-coefficient differential operators. No product of two distributions, pointwise value or unknown boundary trace is necessary. The linear conservation term is transposed transport. The quadratic term pushes a coefficient distribution forward by duplicating a field argument: it pairs against a smooth test restricted to the duplication diagonal, and sends the momentum of the contracted pair to the sum of its two momenta. This is always defined and not a product of distributions. Duplication within a label block does not increase its occupied rank. Therefore, on the interior of a rank-\(r\) stratum, the same relative-symbol equations used in \S{}20 hold literally over \(\mathcal N_d\), with forcing only from the known higher-rank terms to be specified below.
+
+For clarity, the key operations are these. If the preceding-arity symbols and higher-rank forcing have degree at most \(d\), the order-\(p\) transport equation is source-free in \(\mathcal N_d\). Mixed velocities in a slot annihilate its symbol by the nonzero scalar leading coefficient in a relative variable. For a common-speed tuple the symbol obeys \(\Theta f_p=0\). Split one edge at a third width and substitute the exact commuting-operator identity of \S{}20, which eliminates the whole order-\(p+1\) transport term, irrespective of the higher symbol's distributional coefficients. The original new--new shortcut has nonzero scalar coefficient. Other pairs leave mixed velocities if the chosen slot has multiplicity one or at least three. If every multiplicity is two, the at most two surviving alternate contractions obey \(\Theta'f=0\), where \(\Theta'=\Theta+(v'-v_j)K_j\) and \(v'\ne v_j\). Multiplication by their commuting annihilators gives \(K_j^2 f_p=0\) modulo polynomials for every marked \(j\). All these operations are linear, using only polynomial substitutions of formal variables by scalar and commuting derivative expressions; they are valid for a distribution coefficient module exactly as for the earlier smooth module.
+
+To infer polynomiality from the pure second derivatives, convolve locally on smaller compact boxes with mollifiers and apply the smooth pure derivative bound \(\partial_{y_j}^{d+3}=0\). The convolutions are polynomials of coordinatewise degree at most \(d+2\). The space of these polynomials is finite dimensional and closed in distributions, so their distributional limit is polynomial locally. Overlaps and connectedness give a polynomial on the chamber. Since each pure second derivative has total degree at most \(d\), the same monomial argument as in \S{}20 gives total degree at most \(\max(d+2,r)\).
+
+\subsection{Descent with chosen extensions, not boundary traces}
+At the highest occupied rank five, apply the preceding degree argument at increasing field arities independently of the unknown lower-rank residual; such a residual is supported away from the open stratum. As above, only the exceptional arity \(p=2r\) increases the degree budget. Higher Taylor symbols used in the split can be distributions of arbitrary finite order, as their linear multiplier is eliminated identically.
+
+After proving polynomiality at rank \(r\) for the required Taylor arities, construct a \emph{chosen extension} \(E_{p,r}\): for each label partition, cyclic order and normal coefficient, integrate the obtained polynomial against the designated normal derivatives of the test over the entire open chamber with Lebesgue density. Do not add any boundary delta mass. The polynomial is equivariant under the deck translation because the original coefficient was a distribution on the torus; the finite-volume fundamental chamber has bounded gaps and the polynomial is bounded there. This defines a finite-order distribution on the compact product torus. Sum over the finitely many normal coefficients and labelled partitions, with polarization symmetry. This extension agrees with the original residual on the rank-\(r\) open stratum and is a polynomial-position finite-jet ordered word. Consequently
+\[
+                  T_p-\sum_{s\ge r}E_{p,s}
+\]
+is supported on \(\Delta_{\le r-1}^{(p)}\). This conclusion uses solely equality on the complement; it does not assert anything about the unknown boundary mass of the original distribution.
+
+For the next rank, apply the conservation operators to the \emph{known chosen extensions} of higher ranks. Place these expressions in normal order by finite integration by parts, collecting all collision faces. Each collision identifies two coordinates (possibly with a period shift); derivatives of their polynomial coefficients and the constant Jacobians preserve the degree bound. The cut-chart contributions cancel under deck gluing. Higher-rank interior symbols cancel by the original conservation identities off the lower-rank support; in collecting the lower-rank source always subtract these cancelling interior parts before reading the face terms. Every source on the next rank is thus represented by finite normal-jet coefficients polynomial of degree no greater than the previous bound. None of these operations takes a boundary restriction of the unknown original distribution. The next-rank residual is genuinely distributional until its own interior symbols are analyzed. This supplies the precise higher-rank forcing hypothesis for the preceding module argument, which can now be iterated.
+
+The resulting uniform degree bounds by descending rank are again \(5,7,9,11,13\), and all vacuum Taylor coefficients have ordinary polynomial-position word representatives, after splitting each cyclic chamber into the finitely many based order pieces. Local field jet order may increase, but is finite for each Taylor arity. No convergence of the Taylor series is used.
+
+\subsection{Only finitely many derivatives are needed}
+A finite induction suffices for the ultimate contradiction. At rank \(r\) prove polynomial representative bounds only through field arity \(P_r=27+r\) (32 at rank five and 28 at rank one). The split equation for an arity at most \(P_r\) uses at most arity \(P_r+1\); previously handled higher ranks have representatives through at least that order, since \(P_{r+1}=P_r+1\). At the top rank, raw Taylor distributions and homogeneous conservation identities through arity 33 suffice. Thus the normal forms through arity 28 exist with the same uniform degree bound 13. No support hypothesis at arities above 33 is necessary.
+
+Apply period replication and the order-28 extraction of \S{}20 to these finite polynomial word representatives of the vacuum Taylor distributions. The conserved \(n^{10}\) coefficient has field degree at most 27, at most five sites and constant calibration \(\det(-H)\). It is an ordinary polynomial-position functional, so the winding exhaustion of \S{}17 and the canonical grade-ten obstruction of \S{}11 yield a contradiction. Smoothness only near the vacuum suffices: for each fixed replication number use the amplitude germ. Even a flat correction invisible to every vacuum derivative cannot change the calibration's degree-ten term.
+
+\textbf{Final scope.} This is an intrinsic minimum of six distinct spatial sites in the continuous Taylor kernels of smooth conserved observables with determinant calibration, for the specified five positive doublet widths. It includes all regular jointly smooth finite-position kernels of \S{}20 and well-defined singular distributional variants satisfying the support condition. It does not establish a universal measurement-count bound for nonlocal observables without that condition. The distribution-theoretic operations above are standard (see Lars H\"ormander, \emph{The Analysis of Linear Partial Differential Operators I}, Springer, \href{https://doi.org/10.1007/978-3-642-61497-2}{doi:10.1007/978-3-642-61497-2}); the argument here gives explicitly the transverse decomposition, polynomial reduction and treatment of collision residuals used in the proof. The manuscript is an internally checked research draft; independent mathematical review is welcome.
+
+
+\pg{22. Positive arithmetic seam lifts at one finite level}
+A seam has one real profile, not a separately assignable matrix for each spectral ordinate. To transfer the lower bound of \S{}21 one therefore needs actual profiles whose \emph{same} evolution realizes the N-wave equation at every sampled ordinate, while allowing free initial data in the packet used by the observable. The two requirements are compatible for short times.
+
+\subsection{Arithmetic data, signed evolution and result}
+Fix a totally imaginary finite Galois extension of $\mathbb Q$, its finite group $G$ with probability Haar measure, and a finite list of axes with fixed real adjusted widths $a_i$. One upper edge is present for each pair of unequal widths; equal-width blocks are absent. For each upper edge prescribe two strictly positive masses $\mu_{ij},\nu_{ij}$. Write $x\in\mathbb R/L\mathbb Z$ for physical position, $\tau$ for evolution time, $s\in\mathbb R$ for the internal seam coordinate and $z$ for its Fourier variable. The balanced profile is $f=e^{s/2}p$, where $p$ is real; effectivity means $p\ge0$. Admissibility asks that $f$ and all its $s$ derivatives decay as $O(e^{-a|s|})$ for some $a>1/2$. With integrals over $\mathbb R\times G$, set
+\[
+ \mu=\int e^{-s/2}f,\qquad \nu=\int e^{s/2}f,\qquad
+ (H_\pi(z))_{ij}=\int f_{ij}(s,g)e^{\ii zs}\pi(g)^{-1}\,ds\,dg .
+\]
+Set $f_{ji}(s,g)=f_{ij}(-s,g^{-1})$ and the inactive blocks to zero. In this upper-edge convention reversing exchanges the two masses. Once the incident masses and poles are fixed, the widths are fixed: signed seams add their masses; imposing an effective vanishing condition on a rectangle subtracts them from its pole bounds. In particular the pole widths can be chosen for prescribed adjusted widths.
+
+The source is \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex\#L626-L713}{\emph{Synthetic arithmetic cohomology I}, 25 December 2026, lines 626--713}; see also lines 1852--1860 for the ordinate count and 1928--1953 for reversal and refinement. The source counts a zero repeatedly according to its order; it does not require Fourier derivative observations. Its conclusions identifying all zeros with real ordinates use analytic premises that are \emph{not} proved here. Mathematically we need only this hypothesis on the finitely many lists used at this fixed level: the union of their real nodes, with reflections and the maximum required positive multiplicity $m_\gamma$, is locally finite and
+\[
+                 \sum_\gamma m_\gamma e^{-\epsilon|\gamma|}<\infty
+                        \qquad(\epsilon>0).
+\]
+The source's fixed-level weighted count on unit windows, logarithmic in the height under its analytic premises, suffices. No lower bound on gaps at large height is required.
+
+\textbf{Theorem.} Fix any positive sampled ordinate $\gamma_0$ of the trivial representation. For every sufficiently $C^0$-small smooth periodic Hermitian matrix $H^0(x)$ with zero equal-width blocks there are real smooth upper profiles, strictly positive on all active edges, and $T>0$ with the following properties for $|\tau|<T$. The two prescribed edge masses are fixed at every $x,\tau$. The trivial packet at $\gamma_0$ starts \emph{exactly} at $H^0(x)$. For each actual pair $(\pi,\gamma)$ with $\gamma$ in the list of $\pi$, simultaneously,
+\[
+ \partial_\tau H_\pi(\gamma)
+   =\{A,\partial_xH_\pi(\gamma)\}+\ii\,\operatorname{sgn}(\gamma)
+                     [A,H_\pi(\gamma)^2],\qquad \operatorname{sgn}(0)=0 .
+ \tag{22.1}
+\]
+Here $A=\operatorname{diag}(a_i)\otimes I_{\dim\pi}$. The small amplitude threshold depends on the masses, model and selected ordinate; smooth data need no derivative smallness. The time interval is local and the other packets are not specified independently.
+
+\subsection{Interpolating the two signs without a separation hypothesis}
+Write $U_D=\{|\operatorname{Im}z|<D\}$. The map $w=\tanh(\pi z/(4D))$ sends $U_D$ to the disk; on real nodes $1-|w(\gamma)|=O(e^{-\pi|\gamma|/(2D)})$. For $D=3$ the summability hypothesis therefore gives a disk Blaschke product, pulled back to a bounded holomorphic $P$ on $U_3$. Its zeros are exactly the real nodes with their orders, the two simple nodes $\pm\ii/2$, and the two nodes $\pm\ii$ of order two. If needed, include $0$ with its demanded multiplicity. A finite union of the added nodes does not affect convergence.
+
+Choose $\delta>0$ below the first positive node. A smooth odd real cutoff $q(\operatorname{Re}z)$ is zero for $|\operatorname{Re}z|\le\delta/3$ and equals $\operatorname{sgn}(\operatorname{Re}z)$ for $|\operatorname{Re}z|\ge\delta$. Choose a smooth cutoff $\eta(\operatorname{Im}z)$ supported compactly in $(-3,3)$ and identically one on $[-2,2]$. On the support of $\eta\,\bar\partial q$, the denominator $P$ has no zeros. Thus the extension by zero of $k=\eta\,\bar\partial q/P$ is smooth, bounded and compactly supported in the plane. Its Cauchy transform
+\[
+ u(z)=\frac1\pi\int_{\mathbb C}\frac{k(\zeta)}{z-\zeta}\,dA(\zeta)
+\]
+is bounded by local integrability of $|z|^{-1}$ and compactness of the support; $\bar\partial u=k$. Hence $r_0=q-Pu$ is bounded and holomorphic on $U_2$. Near every prescribed node $q$ is constant and $u$ holomorphic, so $r_0$ has the target constant jet through order one less than the multiplicity there. First project to reality by averaging $r_0(z)$ with $\overline{r_0(\bar z)}$, then to oddness by taking half the difference at $z$ and $-z$. Reflection and conjugation preserve the node set and the target jets with these parities. The resulting bounded strip-holomorphic $r$ equals the requested real sign at every nonzero node, vanishes at $\pm\ii/2$, and has double zeros at $\pm\ii$. At zero it has a zero jet to the requested order if sampled. This is analytic interpolation, not convolution by a finite signed measure. Nothing requires a multiplier common to infinitely many Galois levels.
+
+\subsection{Solve in a strip and protect the positive tails}
+Let $h(s)=\operatorname{sech}s$. Its Fourier transform on the real axis is $F(z)=\pi\operatorname{sech}(\pi z/2)$, meromorphic and nonvanishing in $U_2$ with simple poles at $\pm\ii$. Initially take real upper profiles with $f^0\ge c_0e^{-|s|}$ on each active edge, all profile derivatives $O(e^{-|s|})$, and $Y_\pi^0=H_\pi^0/F$ bounded holomorphic on $U_2$ with all $x$ derivatives bounded there (meromorphic continuation is understood). We construct such profiles below. Set $(S_\tau V)_{ij}(x)=V_{ij}(x+(a_i+a_j)\tau)$ and solve
+\[
+ Y_\pi=S_\tau Y_\pi^0+\ii rF\int_0^\tau
+                   S_{\tau-v}[A,Y_\pi(v)^2]\,dv,\qquad H_\pi=F Y_\pi .
+ \tag{22.2}
+\]
+The multiplier $rF$ is bounded holomorphic on $U_2$: its possible poles are removable and, uniformly in imaginary part, $F$ decays exponentially as $|\operatorname{Re}z|\to\infty$. On continuous periodic $x$ with values in the bounded strip-holomorphic algebra, use the maximum entry norm over the finitely many representations. Translations are strongly continuous isometries entrywise, and the quadratic map is Lipschitz on each bounded ball. The integral operator is thus a contraction on a ball of continuous trajectories for sufficiently short time in either direction. Its limit is holomorphic in $z$ and unique on the common interval. Differentiating the integral equation in $x$ gives a bounded linear equation for the highest derivative, forced by derivatives of lower order; difference quotients and Gronwall, successively in the order, propagate smoothness on every smaller interval. Equation (22.2) then gives the time derivatives. Evaluating $H=FY$ at a real node gives (22.1). At nonzero nodes the order-$m_\gamma$ interpolation also gives the differentiated constant-sign law through order $m_\gamma-1$, if such jets are requested separately.
+
+Real upper profiles and reversal initially give $H_\pi(\bar z)^*=H_\pi(z)$ as full block matrices and $H_{\bar\pi}(-\bar z)=\overline{H_\pi(z)}$ in conjugate bases. The identities persist by uniqueness: adjunction negates the commutator and conjugates $\ii$; conjugation relates the two opposite signs of $r$. Equivalent bases are related by fixed unitary conjugation; this argument includes self-conjugate irreps without requiring a real basis. Equal-width blocks remain zero because the coefficient of the commutator at $(i,j)$ is $a_i-a_j$.
+
+The nonlinear part has more decay in $s$ than the positive baseline. In fact
+\[
+ H_\pi(\tau)-S_\tau H_\pi^0
+  =\ii r F^2\int_0^\tau S_{\tau-v}[A,Y_\pi(v)^2]\,dv .              \tag{22.3}
+\]
+Here both poles of $F^2$ are removed by the \emph{double} zeros of $r$. On $|\operatorname{Im}z|\le b=3/2$ the right hand side is bounded by $C|\tau|\exp(-\pi|\operatorname{Re}z|)$. Invert Fourier transform in the real coordinate with $e^{-\ii zs}/(2\pi)$ and in the finite group by summing $d_\pi\tr(\pi(g)\,\cdot)$, $d_\pi=\dim\pi$. For $s\ne0$ shift the contour to $\operatorname{Im}z=-b\,\operatorname{sgn}s$; the vertical ends tend to zero by the exponential estimate. The same bound remains integrable after multiplying by any fixed power of $z$, so for every $j\ge0$,
+\[
+ |\partial_s^j(f-S_\tau f^0)(x,s,g)|
+            \le C_j|\tau|e^{-3|s|/2}.
+\]
+The estimate also holds after any fixed number of $x$ derivatives on a smaller time interval. The two Fourier symmetries give real reconstructed profiles with the required reversal. Shrink $T$ until $C_0T<c_0/2$. Each active upper profile then stays above $(c_0/2)e^{-|s|}$, in both time directions. The admissibility exponent for the balanced profile is $a=1$. Inversion identifies $H$ with the actual profile transform throughout $|\operatorname{Im}z|<1$ by holomorphic uniqueness from the real axis. At $\pm\ii/2$ the nonlinear remainder vanishes, so the masses, initially constant in $x$, remain constant. This proof is not positivity preservation for arbitrary positive underlying data: a lower tail envelope and a strictly faster remainder are used.
+
+\subsection{Exact coverage of one packet}
+On each active upper edge, suppress indices, set $c=\log(\nu/\mu)$, $M=\sqrt{\mu\nu}$, $d=\pi/(2\gamma_0)$, and choose the group-independent baseline
+\[
+ f_b(s)=\frac{M}{F(\ii/2)\cosh(d/2)}
+              \frac{h(s-c-d)+h(s-c+d)}{2}.
+\]
+It dominates a positive multiple of $e^{-|s|}$. Put $K=M/(F(\ii/2)\cosh(d/2))$. The trivial transform $K F(z)e^{\ii cz}\cos(dz)$ vanishes at $\gamma_0$. At $+\ii/2$ and $-\ii/2$ its values are $M e^{-c/2}=\mu$ and $M e^{c/2}=\nu$. To fit the selected packet take
+\[
+ \psi(s)=(\partial_s^2-\tfrac14)e^{-s^2},\qquad
+ W(z)=-(z^2+\tfrac14)\sqrt{\pi}\,e^{-z^2/4}.
+\]
+The transforms of $\psi,\psi'$ are $W(z),-\ii z W(z)$. Both templates have zero moments at both mass points; $W(\gamma_0)\ne0$ is real. To attain an upper target $U(x)+\ii V(x)$ add
+\[
+       \frac{U(x)}{W(\gamma_0)}\,\psi(s)
+       -\frac{V(x)}{\gamma_0 W(\gamma_0)}\,\psi'(s)
+\]
+to $f_b$. Gaussian decay lets small $\|U\|_\infty,\|V\|_\infty$ preserve the positive lower envelope. Both transformed templates divided by $F$ are bounded holomorphic on $U_2$ because the Gaussian dominates the growth of $1/F$. The baseline quotient and its $x$ derivatives have the same boundedness property; take the minimum permissible amplitude over the finitely many edges. Reversal fills the lower triangle. This proves the theorem for arbitrary smooth small data in the selected packet. For example, at three distinct widths take $H_{12}^0=H_{23}^0=\epsilon$, the other upper entries zero. Then $(\partial_\tau H_{13})(\gamma_0)=\ii(a_1-a_3)\epsilon^2$ at time zero; a positive seam of fixed mass can have zero selected packet initially. Spatially varying both incident entries gives nonconstant examples.
+
+Dependence on group labels is optional but not excluded. Multiplying each baseline by $\kappa(g)>0$ of Haar average one preserves the two masses. Real mean-zero label weights on the Gaussian templates change nontrivial blocks without changing the trivial target. For a nontrivial irrep, weights proportional to $\mathbf1_{g=h}-1/|G|$ give a nonzero scalar multiple of $\pi(h)^{-1}$; two choices can fail to commute in an irrep of dimension greater than one. These profiles are still admissible for sufficiently small amplitudes. No cross-frequency surjectivity is claimed.
+
+\subsection{The six-site transfer and its boundary}
+In the five-doublet model fix the positive trivial ordinate above. Suppose a smooth observable factors entirely through that packet, is conserved along the constructed positive fixed-mass seam flows, and agrees with $\det(A-H)$ on all sufficiently small constant target matrices there. Every sufficiently small smooth periodic initial packet is available. Thus the packet observable satisfies the N-wave vector-field conservation identity at each such field and its differentiated identities at the vacuum. If its Taylor kernels through arity 33 have at most five distinct spatial sites, \S{}21 now contradicts the calibration. Conversely the six-site invariant of \S{}10 evaluated on this packet is conserved and calibrated. The minimum is six \emph{in exactly that packet-only support model}. A measurement of other packets or of the full divisor need not factor through this one and is not excluded.
+
+Two interpolants agreeing on the signed nodes give identical packet paths from identical initial packets by uniqueness of the periodic matrix transport equation at each node, not identical off-spectrum profiles. If the profiles are inflated along a higher finite Galois quotient, averaging over its kernel makes each nonfactoring irrep block zero; the factoring ones are unchanged by probability Haar and have the same Artin functions and hence the same own ordinates. Thus the inflated family solves (22.1) for each \emph{actual pair} at the higher level. A factoring block is not asserted to have a prescribed multiplier at new frequencies belonging to unrelated representations. There is no infinite-level interpolation theorem, long-time positivity theorem, or proof that the arithmetic section category chooses this law or a unique determinant. The finite tests in \texttt{verification/seams.py} check ingredients of this construction, not analytic existence or peer review.
+
+
+\subsection{Reading an integral witness by sampling}
+For clarity, a six-site integral is \emph{not} a deterministic algorithm that reads six points. Here is one operational corollary of \S{}21. For a fixed random seed let a protocol read finite jets at at most $k$ points of one snapshot. Each successive point depends only on earlier replies, continuously at the vacuum transcript. Assume fixed length or locally fixed stopping and the required continuous derivatives of the output at the vacuum. Denote the finite set of points queried there by $S$. Each polarized derivative kernel of this fixed-seed output is supported in $S^p$ at arity $p$: choose a variation vanishing on neighborhoods of $S$. For sufficiently small coefficients of this and any other finitely many test variations, the points remain in those neighborhoods, inductively by continuity of the query locations and of evaluation of the other smooth tests. At each step the replies are unchanged by the chosen variation, so every corresponding mixed derivative vanishes. Tests supported away from $S$ in a single coordinate and the kernel characterization give the asserted product support.
+
+If the distribution of seeds is field-independent and expectation commutes with differentiation through order 33 (for instance by integrable bounds on the needed conditional derivatives), averaging preserves support in the closed set $\Delta_{\le k}^{(p)}$. Hence no such protocol using at most five points per sample has an exactly conserved determinant-calibrated expectation. Conversely sample one summand of the finite ordered witness with positive probability and then its ordered tuple uniformly on its simplex. Weight the observed finite-jet integrand by its coefficient times the simplex volume divided by the summand probability. The expectation is exactly the six-site invariant, with at most six queries in each realization. No variance bound or pathwise conservation is asserted.
+
+For any one stable deterministic protocol, or any finite mixture, no finite $k$ can give an exactly conserved calibration. Otherwise take the first nonzero homogeneous derivative of positive arity; one occurs through arity ten by restriction to constant fields and the nonconstant degree-ten determinant polynomial. The conservation equation at this first arity has only its linear transport term. For each nonzero directed color tuple the corresponding distribution kernel must be invariant under the simultaneous translations with coordinate speeds $a_i+a_j$. Its support is contained in a finite product of the vacuum query sites (a finite union suffices for a finite mixture). Every speed is strictly positive, so the continuous orbit of any point leaves that finite set, a contradiction. These are consequences for locally stable single-snapshot point queries, not bounds on discontinuous decisions, precomputed global summaries, or queries of evolved trajectories.
+
+\pg{23. Exact lifts for a finite product of selected packets}
+The single-packet restriction in \S{}22 extends to arbitrary finite products, including independent upper blocks in nonabelian irreducible representations. This gives a corresponding site bound for finite-packet observables with a specified invariant-slice calibration.
+
+\subsection{The finite-product theorem}
+Retain the fixed finite Galois level, masses, spectral summability and width model of \S{}22. Let $\gamma_1,\ldots,\gamma_k$ be distinct positive frequencies. Choose any nonempty finite collection of pairs $(r,\pi)$, with one chosen orthonormal basis per equivalence class of irreducible representations. If these pairs denote actual arithmetic observations, $\gamma_r$ must belong to the ordinate list of the selected $\pi$. In addition to actual ordinates, any finitely many positive test frequencies can be included by adding them and their negatives to the interpolation list. A repeated observation of the same pair is a single coordinate.
+
+\textbf{Theorem.} Every collection of smooth periodic Hermitian target block fields $H^0_{\pi,r}(x)$ at the selected positive pairs, with zero equal-width blocks and sufficiently small joint uniform norm, is exactly the initial packet vector of strictly positive profiles with the given masses. Here the packet width matrix is $A_\pi=\operatorname{diag}(a_i I_{\dim\pi})$; in particular, each active upper block is an independent arbitrary complex matrix of its representation dimension. On a common nonzero open interval of evolution time the profiles remain positive with both masses on each edge fixed, each selected packet follows its own unmodified positive-sign N-wave equation, and every other actual arithmetic pair follows (22.1). The smallness threshold is for the fixed finite family; no uniform radius as frequencies coalesce or their number grows is claimed, and no restriction on spatial derivatives beyond smoothness is necessary.
+
+\subsection{A baseline at the simultaneous packet vacuum}
+With the transform convention and $\operatorname{sech}$ profile of \S{}22, set $d_r=\pi/(2\gamma_r)$, let $\eta_r=(\delta_{d_r}+\delta_{-d_r})/2$, and form their convolution $m=\eta_1*\cdots*\eta_k$, a probability measure of finite support. For an active upper edge $e$ set
+\[
+ c_e=\log(\nu_e/\mu_e),\quad M_e=\sqrt{\mu_e\nu_e},\quad
+ K_e=\frac{M_e}{F(\ii/2)\prod_r\cosh(d_r/2)},\quad
+ b_e(s)=K_e(h*m)(s-c_e).
+\]
+Use this baseline on every group label. Its transform in the trivial representation is
+\[
+                \widehat b_e(z)=K_e F(z)e^{\ii c_ez}\prod_r\cos(d_rz).
+\]
+At the two mass points its values are $\mu_e,\nu_e$, respectively; at every $\gamma_r$ a cosine factor is zero. By orthogonality the nontrivial group transforms vanish identically. Since $h(s-v)\ge e^{-|s|-|v|}$, the finitely many positive-mass shifts give a uniform lower bound $b_e(s)\ge b_{e,*}e^{-|s|}$ with $b_{e,*}>0$. All $s$ derivatives have $O(e^{-|s|})$ decay. The ratio $\widehat b_e/F$ is bounded and holomorphic throughout $U_2$, since all shifts are real and of bounded magnitude.
+
+\subsection{Cardinal mass-neutral profiles}
+Keep $\psi$ and $W=\widehat\psi$ from \S{}22. For each frequency define
+\[
+ \begin{split}
+  L_r(w)&=\prod_{\ell\ne r}\frac{w-\gamma_\ell^2}{\gamma_r^2-\gamma_\ell^2},\\
+  u_r(s)&=\frac{L_r(-\partial_s^2)\psi(s)}{W(\gamma_r)},\qquad
+  v_r(s)=-\frac{\partial_su_r(s)}{\gamma_r}.
+ \end{split}
+\]
+The denominators are nonzero because the frequencies are strictly positive and distinct and $W$ has no zeros on the real axis. These profiles are real Gaussian-polynomial functions. Integration by parts gives
+\[
+ \widehat u_r(z)=\frac{L_r(z^2)W(z)}{W(\gamma_r)},\qquad
+ \widehat v_r(z)=\frac{\ii z}{\gamma_r}\widehat u_r(z).
+\]
+At positive frequencies $(\widehat u_r(\gamma_\ell),\widehat v_r(\gamma_\ell))
+=(\delta_{r\ell},\ii\delta_{r\ell})$. In addition both transforms vanish at $\pm\ii/2$ by the factor $z^2+1/4$ of $W$. Thus each template is mass-neutral even before averaging over $G$. The inverse profile derivatives satisfy $O(e^{-|s|})$ bounds of all orders; the normalized transforms divided by $F$ are bounded holomorphic on $U_2$ because the Gaussian dominates every polynomial and the exponential growth of $1/F$. These elementary identities give arbitrarily complex interpolation values at the positive nodes with real profiles; the negative values are automatically conjugate.
+
+\subsection{Independent complex matrices from real thicknesses}
+Write $Z_{e,\pi,r}(x)$ for the upper-block target on edge $e$ at a selected pair; put it equal to zero for the irreps not selected at a frequency. At each frequency let
+\[
+ a_{e,r}(x,g)=\sum_{\pi\in\widehat G}d_\pi
+                      \tr\!\big(\pi(g)Z_{e,\pi,r}(x)\big),
+               \qquad d_\pi=\dim V_\pi .
+\]
+Then $|G|^{-1}\sum_g a_{e,r}(x,g)\pi(g)^{-1}=Z_{e,\pi,r}(x)$ by the unitary matrix-coefficient orthogonality relations. The inverse uses ordinary, not dimension-normalized, traces with the displayed factor $d_\pi$. The map from complex functions of $g$ onto all the matrix blocks is a linear isomorphism; this statement would not hold for arbitrary matrices if class functions were imposed, but that restriction is not present in the seam definitions used here.
+
+Define the real balanced upper profile
+\[
+ f_e^0(x,s,g)=b_e(s)+\sum_{r=1}^k\big(
+         \operatorname{Re}a_{e,r}(x,g)\,u_r(s)+
+         \operatorname{Im}a_{e,r}(x,g)\,v_r(s)\big).
+\]
+Its ordinary $s$ transform at $\gamma_\ell$ is $a_{e,\ell}(x,g)$, and its group transform at the same frequency is the prescribed $Z_{e,\pi,\ell}(x)$. In particular its mass moments have their fixed baseline values even at each label. Set the lower profile by the same reversal as in \S{}22. Fourier reality implies
+$(H_{\bar\pi})_{ij}(-\gamma)=\overline{(H_\pi)_{ij}(\gamma)}$ in conjugate bases, and lower-edge reversal gives $(H_\pi)_{ji}(\gamma)=(H_\pi)_{ij}(\gamma)^*$. Even for real or quaternionic irreps the first identity pairs opposite frequencies, not two copies of one positive sample. For equivalent irreps change bases by the corresponding intertwiner. We do not assert independence if both signs, or zero, are treated as separate free coordinates.
+
+The coefficients $a_{e,r}$ are bounded by a fixed multiple of the joint norm of the targets. Since the list of Gaussian templates is finite and each has $O(e^{-|s|})$ decay, taking this joint norm sufficiently small gives $f_e^0\ge (b_{e,*}/2)e^{-|s|}$ simultaneously on every active edge, for every $x,s,g$. Smooth target fields have bounded $x$ derivatives on the circle, and so do all the corresponding strip-holomorphic ratios $H_\pi^0/F$. The construction now satisfies all the sufficient hypotheses of (22.2). Enlarge the sign list by the selected test pairs if necessary, keeping all actual nodes; the finite additions preserve its summability. Section 22 gives the positive solution for a common interval. Restricting to the selected positive pairs gives their ordinary positive-sign N-wave systems from the exact assigned initial values, by uniqueness. Thus all independently assigned selected packets evolve independently as a finite product of trajectories. In particular, a packet initially zero stays zero. Other actual pairs share the same evolving profile but have whatever initial values that profile supplies. This proves reachability on a finite product, not a product decomposition of the full profile space. The time interval is local, and infinitely many prescribed independent targets, canonical off-spectrum profiles and preservation of the whole positive cone remain outside this theorem.
+
+\subsection{A sharp restriction for finite-packet observables}
+In the five distinct positive doublet width model let one selected pair be a positive trivial ordinate, with corresponding field $U$. Let $\mathcal J(U,V_2,\ldots,V_m)$ be a smooth functional of only the finite collection of observed fields near their joint vacuum. Suppose $\mathcal J$ is conserved on the positive fixed-mass lifts above and obeys
+\[
+                \mathcal J(U,0,\ldots,0)=\det(A-U)
+\]
+for every sufficiently small spatially constant admissible $U$. Suppose also that the continuous polarized vacuum derivative kernels, including the finite packet and directed color labels, have support on $\Delta_{\le5}^{(p)}$ as in \S{}21 through arity 33. Put $\mathcal J_0(U)=\mathcal J(U,0,\ldots,0)$. The multilinear chain rule is simply restriction to the inputs $(h_1,0,\ldots,0),\ldots,(h_p,0,\ldots,0)$; this removes packet labels and cannot enlarge the kernel's spatial support. The theorem just proved supplies lifts with arbitrary small smooth initial $U$ and every other selected initial field zero. Those zero fields remain zero on the whole common time interval. Conservation of $\mathcal J$ along the resulting lifts therefore gives conservation of $\mathcal J_0$ for the ordinary unrestricted N-wave system on the small-field neighborhood. Section 21 contradicts its calibration and five-site support hypothesis. The canonical invariant using only $U$ supplies the six-site upper bound.
+
+Thus adding any finite number of independent positive observations cannot reduce the six-site minimum under this particular invariant-slice calibration and Taylor support definition. Other calibrations, full-profile or full-divisor dependencies, and observables of infinitely many packets are not ruled out. A different invariant slice would require its own calibration and dynamics verification; the source's synthetic arithmetic axioms do not impose the calibration used here.
+
+\end{document}
+

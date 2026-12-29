@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.3 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.4 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.3.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.3.tex) · [Exact checks](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.4.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.4.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -11,6 +11,8 @@ Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$
 **Five doublets, an intrinsic minimum of six sites.** The new result applies to smooth conserved observables near the vacuum, including those with distributional Taylor kernels. If every continuous polarized vacuum derivative is supported on tuples of input positions with at most five distinct spatial sites, the observable cannot agree with the determinant on all sufficiently small constant fields. The canonical construction attains six. The support and homogeneous conservation identities through arity 33 alone suffice.
 
 This includes arbitrary jointly smooth position and finite-jet ordered kernels (smooth up to all simplex faces, including at vacuum), as well as well-defined singular distributional kernels with that Taylor support. Constant spectator slots count in the ordered integral model. No polynomial dependence, analyticity, or vanishing when one slot is zero is required. The theorem is not a bound on arbitrary measurements or algorithms: it does not apply to nonsmooth vacuum readouts or nonlocal observables lacking the stated Taylor support.
+
+**Positive arithmetic seams at one finite level (§§22–23).** Fix the two positive masses of every unequal-width edge. Strictly positive profiles realize arbitrary sufficiently small smooth initial fields independently at any finite selection of positive representation/ordinate pairs, while every actual arithmetic pair evolves for a common short interval by the signed N-wave law. For the five-doublet model, the six-site minimum also holds for observables of those finitely many fields if calibration reduces to the determinant on the invariant slice where only one distinguished positive trivial packet is nonzero. Other calibrations, infinitely many packets and full-divisor or profile observables are outside this statement.
 
 ## What the proof tests
 
@@ -29,6 +31,14 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.4
+
+- §22 constructs a bounded analytic sign interpolant on one finite level. Its zeros protect both edge masses and cancel the first two pole orders in the nonlinear remainder. This yields positive profiles, not merely prescribed matrices at isolated frequencies.
+- The arithmetic hypotheses and [pinned SAC I definitions](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L626-L713) are explicit. No global-in-time positivity, critical-line theorem, or universal all-level multiplier is claimed.
+- §23 extends initial-data coverage to any finite selection of distinct positive pairs, with complex matrix blocks synthesized independently even in nonabelian irreps. It transfers the six-site bound to finite-packet observables of the joint vacuum with the specified invariant-slice calibration. No claim of independence of both frequency signs, of infinitely many targets, or of a uniform radius as nodes coalesce is made.
+- A separate observation interprets §21 for stable finite-jet point queries: six queries per realization suffice for a conserved calibrated **expectation**, not for deterministic finite point reconstruction. It is not a new locality theorem.
+- [Finite ingredient checks](verification/seams.py) and [reference output](verification/seams-reference.log), together with [finite-product checks](verification/finite_packets.py) and [their reference output](verification/finite-packets-reference.log), accompany the proof.
 
 ## Revision v0.1.3
 
@@ -69,6 +79,8 @@ The initial [immutable v0.1.0 release](https://github.com/sw212/n-wave-determina
 | What permits spectators and nonconstant position coefficients? | §§16–19 |
 | Why do arbitrary regular jointly smooth kernels also require six positions? | §20 |
 | How does a distributional Taylor-support condition imply an intrinsic minimum of six distinct sites? | §21 |
+| Can actual positive fixed-mass arithmetic profiles realize an open set of one N-wave packet? | §22 |
+| How can finitely many positive packets be made independent, and when does six-site minimality transfer? | §23 |
 
 ## Reproduce the checks
 
@@ -81,12 +93,14 @@ bash verification/check.sh
 
 [residues.py](verification/residues.py) checks all 16 rational residue entries in §5 and computes the determinant coefficients separately. [characters.py](verification/characters.py) enumerates four spaces of monomials and checks ranks 2, 4, 5 and 24 using exact arithmetic. The [reference output](verification/verification.log) distinguishes rows with nonzero entries from full target dimensions. These calculations check the example. The proof for arbitrary widths is in the paper. [velocities.py](verification/velocities.py) independently verifies the eight-cycle parity and width-pair count, and tests exact contractions on 495 integer width quadruples. See [velocity reference](verification/velocity-reference.log). The runner compares these and the [five-doublet reference output](verification/five-doublets-reference.log) byte-for-byte. The runner also compares the winding and replication results. These are finite checks of stated identities, not computational substitutes for the analytic proofs.
 
+[seams.py](verification/seams.py) checks a finite rational Hermite fixture, group reversal and signed interaction exactly, and the selected packet and mass moments by independent numerical quadrature. [finite_packets.py](verification/finite_packets.py) checks the exact cardinal polynomials, Fourier block synthesis on all irreps of a finite nonabelian group, and numerical profiles, including preservation of both masses. Neither script certifies the infinite interpolation theorem or the analytic evolution.
+
 To rebuild the PDF with a full TeX Live installation, run the following from the repository root.
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.3.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.3.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.4.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.4.tex
 ```
 
 ## Contributions and review
@@ -95,4 +109,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.3, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.3).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.4, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.4).

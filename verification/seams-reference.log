@@ -1,0 +1,5 @@
+PASS exact signed Hermite model: 14 reflected real jet conditions; mass zeros and double pole zeros
+PASS exact finite nonabelian fixture: signed conjugation, reversed block adjunction, noncommuting labels
+PASS numerical profile quadrature: three asymmetric mass pairs, 12 transform tests (<1e-10), positive sampled tails
+PASS exact three-width interaction: selected zero 13 packet has nonzero signed nonlinear velocity
+Scope: finite ingredients only; no zero computation, infinite interpolation, nonlinear existence or six-site proof by test.

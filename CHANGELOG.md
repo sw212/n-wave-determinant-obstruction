@@ -1,5 +1,12 @@
 # Revision history
 
+## v0.1.4 — 29 December 2026
+
+- Added §22: local positive two-mass seam lifts at a fixed finite Galois level, realizing every small initial field at a selected positive trivial ordinate while jointly evolving every actual arithmetic pair. Specified the source’s analytic premises, sign reversal, finite-level inflation, and the limits of the resulting packet-only six-site transfer.
+- Added §23: exact independent finite-packet data via positive translated-sech baselines, mass-neutral cardinal Gaussian profiles and unitary group synthesis. The six-site conclusion extends under invariant-slice calibration to observables depending on finitely many selected positive packets; the full profile and infinitely many packets remain outside that restriction. Added exact and numerical finite-product checks, including quaternionic and conjugate irreducible blocks.
+- Distinguished the six-site integral from deterministic finite point reads and recorded a stable randomized expectation interpretation with its differentiation assumptions.
+- Added rational sign-jet and finite-group checks, exact nonzero interaction, and independent numerical mass/packet quadratures. Retained all previous proofs, scripts and reference logs.
+
 ## v0.1.3 — 29 December 2026
 
 - Remove the no-spectator assumption in the five-doublet minimum-six theorem. Prove scalar canonical-charge exhaustion through five positions for polynomial jets with smooth coefficients on the fixed closed ordering simplex.

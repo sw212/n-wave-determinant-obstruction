@@ -1,0 +1,4 @@
+PASS exact cardinal polynomials: 9 real-node constraints and 3 protected mass factors
+PASS exact group synthesis: 96 complex coordinates over 3 frequencies, all 20 Q8 x C4 irreps including quaternionic and conjugate pairs
+PASS numerical finite-product profiles: 256 label/moment samples and 96 complex blocks/entries (<1e-10), positive sampled tails
+Scope: exact finite interpolation/synthesis and numerical ingredient tests; no infinite-level interpolation, uniform amplitude bound or nonlinear existence certification.
