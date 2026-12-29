@@ -1,0 +1,4 @@
+Euler tour: (0, 1, 2, 3, 0, 1, 3, 2) ; pair multiplicities: [((0, 1), 2), ((0, 2), 1), ((0, 3), 1), ((1, 2), 1), ((1, 3), 1), ((2, 3), 2)]
+Eightfold symmetric determinant coefficient: -2
+Exact integer width samples: 495 ; generic: 400 ; resonant: 95
+Minimum distinct speeds after one nonzero generic contraction: 5

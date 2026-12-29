@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.0 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.1 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.0.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.0.tex) · [Exact checks](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.1.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.1.tex) · [Exact checks](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -16,7 +16,7 @@ Take $A=\mathrm{diag}(a,a,b,b,c,c,d,d)$ and a smooth periodic Hermitian field $H
 H_t = AH_x + H_xA + i[A,H^2].
 ```
 
-A local average integrates a smooth density depending on position, the field and finitely many of its spatial derivatives. The proposed obstruction covers any smooth function of finitely many such averages near the zero field, including finite sums of products. It leaves open more general nonlocal kernels and nonsmooth functions.
+A local average integrates a smooth density depending on position, the field and finitely many of its spatial derivatives. The proposed obstruction covers any smooth function of finitely many such averages near the zero field, including finite sums of products. Section 9 extends the impossibility to **arbitrary smooth joint spatial kernels** with finite field-jet order, even without finite separation rank. It also proves a separate velocity-count obstruction for value-only ordered kernels: at least five positions at all four-width tuples, and six generically. The derivative-bearing ordered four-point construction is unaffected.
 
 The proof selects four directed five-cycles. Each cycle visits all four widths and repeats a different one. Conservation forces the sum of their four coefficients in the constant-field Taylor expansion to vanish. For widths 1, 2, 4 and 8, the determinant gives the following values.
 
@@ -25,6 +25,15 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.1
+
+- Extends finite separability to smooth joint spatial and finite-jet kernels at any finite spatial arity by Fourier homogenization.
+- Uses an eight-edge Euler tour to force derivative-free spatial arity at least equal to the number of distinct pair velocities (five or six). The bound also holds for uniformly continuous value-only kernels with finite-difference locality.
+- Quantifies vacuum-jet growth for four-position derivative-bearing candidates, without claiming their impossibility. The related five-doublet problem remains separate.
+- Preserves the original proof and exact checks; adds a finite cycle-cover verification script and reference output.
+
+The initial [immutable v0.1.0 release](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.0) is preserved. The revised manuscript accompanies [v0.1.1](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.1).
 
 ## Guide to the argument
 
@@ -35,6 +44,7 @@ For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
 | How do transport and the local block traces force the zero sum? | §§4–5 |
 | How does spatial ordering recover the determinant, and why are four points minimal? | §§6–7 |
 | Which exact calculations can be reproduced? | §8 |
+| What changes for arbitrary joint smooth or value-only ordered kernels? | §9 |
 
 ## Reproduce the checks
 
@@ -43,16 +53,17 @@ From the repository root, run the following commands with Bash, Python 3 and GNU
 ```bash
 sha256sum --check SHA256SUMS
 bash verification/check.sh
+python3 verification/velocities.py
 ```
 
-[residues.py](verification/residues.py) checks all 16 rational residue entries in §5 and computes the determinant coefficients separately. [characters.py](verification/characters.py) enumerates four spaces of monomials and checks ranks 2, 4, 5 and 24 using exact arithmetic. The [reference output](verification/verification.log) distinguishes rows with nonzero entries from full target dimensions. These calculations check the example. The proof for arbitrary widths is in the paper.
+[residues.py](verification/residues.py) checks all 16 rational residue entries in §5 and computes the determinant coefficients separately. [characters.py](verification/characters.py) enumerates four spaces of monomials and checks ranks 2, 4, 5 and 24 using exact arithmetic. The [reference output](verification/verification.log) distinguishes rows with nonzero entries from full target dimensions. These calculations check the example. The proof for arbitrary widths is in the paper. [velocities.py](verification/velocities.py) independently verifies the eight-cycle parity and width-pair count, and tests exact contractions on 495 integer width quadruples. See [velocity reference](verification/velocity-reference.log).
 
 To rebuild the PDF with a full TeX Live installation, run the following from the repository root.
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.0.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.0.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.1.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.1.tex
 ```
 
 ## Contributions and review
@@ -61,4 +72,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.0, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.0).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.1, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.1).
