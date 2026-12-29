@@ -1,0 +1,7 @@
+squared nodes 1/4 (order 2), 4/9 (order 1), 9/16 (order 3)
+Q0 = 81/16384 ; L = 1865/144
+positive and negative residues, orders 0..4: 30 exact checks
+s-derivatives of resolvent / divided difference: 45 exact coefficients
+one-node central extremal vs residue: exact orders 1,3,5,7,9,11
+confluent Hardy Gram: 7 and 11 exact constraints; projection identity verified
+No arithmetic zero enumeration, GRH verification or numeric conditioning certificate.

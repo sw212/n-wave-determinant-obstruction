@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.5 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.6 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.5.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.5.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.6.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.6.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -13,6 +13,8 @@ Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$
 This includes arbitrary jointly smooth position and finite-jet ordered kernels (smooth up to all simplex faces, including at vacuum), as well as well-defined singular distributional kernels with that Taylor support. Constant spectator slots count in the ordered integral model. No polynomial dependence, analyticity, or vanishing when one slot is zero is required. The theorem is not a bound on arbitrary measurements or algorithms: it does not apply to nonsmooth vacuum readouts or nonlocal observables lacking the stated Taylor support.
 
 **Positive arithmetic seams at one finite level (§§22–23).** Fix the two positive masses of every unequal-width edge. Strictly positive profiles realize arbitrary sufficiently small smooth initial fields independently at any finite selection of positive representation/ordinate pairs, while every actual arithmetic pair evolves for a common short interval by the signed N-wave law. For the five-doublet model, the six-site minimum also holds for observables of those finitely many fields if calibration reduces to the determinant on the invariant slice where only one distinguished positive trivial packet is nonzero. That finite-selection statement does not cover full-divisor or raw-profile observables; the weighted full-spectrum extension is below.
+
+**Sharp two-sided cost of the sign law (§§28–30).** For distinct positive disk nodes βⱼ with symmetric constant Hermite jets of order mⱼ, set aⱼ=βⱼ², Q₀=∏aⱼᵐʲ and L=Σmⱼ(aⱼ⁻¹−aⱼ). With a fixed central zero of order 2h+1 and fixed protected mass/pole jets, the optimal bounded norm plus one is comparable to Q₀⁻¹(1+L)^{h−1/2}. No mutual node separation is assumed. The physical multiplier rF has the same cost scale on U₂. Conditional on GRH, the two signs double the full-spectrum Hermite conductor lower exponent from B/4 to B/2; the compact-window exponent is exact. Multiplicity-weighted counts do not imply this power for value-only data. A different disk Hardy norm selects a unique off-spectrum extension and yields convergent finite Gram approximations and local tower evolutions; its choice is not forced by SAC.
 
 ## What the proof tests
 
@@ -92,6 +94,8 @@ The initial [immutable v0.1.0 release](https://github.com/sw212/n-wave-determina
 | What if all positive packets are sampled on all levels? | §§24–25 |
 | Why must the analytic sign symbols have conductor-dependent costs? | §26 |
 | Can a common random shift make a rigid stencil sufficient? | §27 |
+| What is the true cost of interpolating both signs, including central jets and the physical multiplier? | §§28–29 |
+| Can one choose and approximate the off-spectrum law reproducibly? | §30 |
 
 ## Reproduce the checks
 
@@ -106,12 +110,14 @@ bash verification/check.sh
 
 [seams.py](verification/seams.py) checks a finite rational Hermite fixture, group reversal and signed interaction exactly, and the selected packet and mass moments by independent numerical quadrature. [finite_packets.py](verification/finite_packets.py) checks the exact cardinal polynomials, Fourier block synthesis on all irreps of a finite nonabelian group, and numerical profiles, including preservation of both masses. Neither script certifies the infinite interpolation theorem or the analytic evolution.
 
+[sign_costs.py](verification/sign_costs.py) checks exact repeated-node residues, signed Stieltjes divided differences, single-node central extremals and nested confluent Hardy Gram projections on rational synthetic input. It does not certify actual zero locations, conditioning or GRH. [Reference output](verification/sign-costs-reference.log).
+
 To rebuild the PDF with a full TeX Live installation, run the following from the repository root.
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.5.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.5.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.6.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.6.tex
 ```
 
 ## Contributions and review
@@ -120,4 +126,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.5, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.5).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.6, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.6).

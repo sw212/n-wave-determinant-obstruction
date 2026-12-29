@@ -1,7 +1,7 @@
 cff-version: "1.2.0"
 message: "Please cite the versioned research draft when referring to the proposed result or its verification code."
 title: "A finite-separability obstruction for the N-wave determinant"
-version: "0.1.5"
+version: "0.1.6"
 authors:
   - family-names: "Welsh"
     given-names: "Stefan"
@@ -13,6 +13,6 @@ preferred-citation:
     - family-names: "Welsh"
       given-names: "Stefan"
   year: 2026
-  version: "0.1.5"
-  notes: "Research draft dated 29 December 2026. Revision proves the sharp six-position minimum for five doublets for smooth conserved observables whose continuous polarized vacuum derivatives have the stated spatial-support property, including distributional kernels. The support and conservation identities through order 33 suffice. Revision v0.1.4 constructs local positive fixed-mass N-wave seam lifts at one finite Galois level with independent initial data on any finite positive packet selection. It transfers the six-site bound to smooth observables of such finite selections under the invariant-slice calibration in Section 23, not to unrestricted arithmetic divisors. Revision v0.1.5 constructs a positive kernel-average-consistent tower and exact weighted interpolation on its complete positive value spectrum. It proves a conditional conductor obstruction for analytic sign laws and excludes rigid randomly shifted sampling stencils. It is not an unrestricted measurement-count theorem. Proposed proof awaiting independent review. The manuscript describes human and AI contributions."
-  url: "https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.5"
+  version: "0.1.6"
+  notes: "Research draft dated 29 December 2026. Revision proves the sharp six-position minimum for five doublets for smooth conserved observables whose continuous polarized vacuum derivatives have the stated spatial-support property, including distributional kernels. The support and conservation identities through order 33 suffice. Revision v0.1.4 constructs local positive fixed-mass N-wave seam lifts at one finite Galois level with independent initial data on any finite positive packet selection. It transfers the six-site bound to smooth observables of such finite selections under the invariant-slice calibration in Section 23, not to unrestricted arithmetic divisors. Revision v0.1.5 constructs a positive kernel-average-consistent tower and exact weighted interpolation on its complete positive value spectrum. It proves a conditional conductor obstruction for analytic sign laws and excludes rigid randomly shifted sampling stencils. Revision v0.1.6 gives a sharp two-sided Hermite sign interpolation cost and a regulator-dependent Hardy selection with convergent local tower evolution. It is not an unrestricted measurement-count theorem. Proposed proof awaiting independent review. The manuscript describes human and AI contributions."
+  url: "https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.6"

@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.6 — 29 December 2026
+
+- Added §§28–29: a sharp two-sided minimax law, uniform over positive symmetric disk spectra for each fixed central order and fixed noncentral protected jets. The actual physical multiplier on the working strip has the same scale. Proved the exact compact-window Hermite conductor exponent and improved the conditional all-spectrum lower exponent from B/4 to B/2, without asserting an unrestricted matching conductor upper bound or a power bound for value-only data.
+- Added §30: exact confluent Hardy Gram projections, strong multiplier convergence and weighted tower solution convergence on a common local interval; this is a regulator-dependent selection, not an intrinsic arithmetic uniqueness theorem. Added exact rational fixtures and kept prior versions intact.
+
 ## v0.1.5 — 29 December 2026
 
 - Added §§24–25: local positive two-mass lifts on projectively compatible Galois quotients via type-dependent symbols, plus countable interpolation on the full positive value spectrum in an explicitly weighted ℓ¹ neighborhood. Distinguishes weighted synthesis, value-only determinant transfer, original strict pullback and unrestricted raw profiles.
