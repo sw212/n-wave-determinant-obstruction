@@ -1,0 +1,4 @@
+Actual Legendre / reciprocal prime-power coefficients: 11280 checks; 94 odd prime conductors in the two mod-eight classes.
+Exact synthetic spectral/microscopic cutoffs: 840 ; central and paired multiplicity fixtures: 6720
+Exact capped-kernel partial-summation and endpoint checks: 1260
+Finite checks only; no numerical certification of GRH, a one-level limit, or the density of polynomially small first positive zeros.

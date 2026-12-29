@@ -1,5 +1,12 @@
 # Revision history
 
+## v0.1.8 — 29 December 2026
+
+- Added §§34–36: a multiplicity budget and a single subfamily of dyadic relative lower density at least 3/4 in each odd prime class with subpower nonzero central values and the matching full-spectrum Hermite sign-cost exponent (under the stated GRH). The underlying 75% nonvanishing phenomenon is credited to Andrade and Baluyot.
+- Related the excess exponent in mean absolute error to log-depths of the tiny positive zeros. A density-one matching exponent is equivalent to zero density of polynomially small first positive zeros, not proved here. Adjacent central-order cost increments detect the lowest positive ordinate up to additive O(log log q) in the log cost.
+- On every conductor, not just in density, a wider cutoff 1/log log q gives the excess exponent with a uniform error O(log log log q / log log q), under the original quadratic family’s GRH alone. The resulting finite positive-zero product gives a single-window criterion, not a full-family upper bound.
+- Added reproducible finite reciprocity, multiplicity and capped-kernel checks. Earlier releases remain unchanged.
+
 ## v0.1.7 — 29 December 2026
 
 - Added §§31–33: the explicit distinct-value polylogarithmic lower exponent, strip Poisson identities relating the Hermite cost to the leading central Dirichlet derivative, and a necessary and sufficient criterion for the full matching exponent. Proved the relative cost law for any fixed admissible widths.
