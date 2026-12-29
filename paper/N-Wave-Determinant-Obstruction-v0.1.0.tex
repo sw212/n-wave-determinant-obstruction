@@ -1,0 +1,668 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,xcolor,sectsty}
+\usepackage[bookmarksopen=true,hidelinks]{hyperref}
+\hypersetup{pdftitle={A finite-separability obstruction for the N-wave determinant},
+  pdfauthor={Stefan Welsh},pdfsubject={Research draft v0.1.0, four repeated widths},
+  pdfkeywords={N-wave equation, conservation laws, repeated eigenvalues, spatial ordering, local functionals}}
+\definecolor{ink}{HTML}{123D4B}
+\definecolor{accent}{HTML}{0C726F}
+\sectionfont{\sffamily\large\bfseries\color{ink}}
+\subsectionfont{\sffamily\normalsize\bfseries\color{accent}}
+\subsubsectionfont{\sffamily\normalsize\bfseries\color{ink}}
+\usepackage{fancyhdr}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{13pt}
+\setlength{\footskip}{29pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{ink}N-WAVE EQUATION\quad /\quad CONSERVATION LAWS}
+\fancyhead[R]{\sffamily\footnotesize\color{accent}RESEARCH DRAFT\quad /\quad v0.1.0}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Stefan Welsh\qquad /\qquad 29 December 2026}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\definecolor{muted}{HTML}{A5C3C0}
+\let\oldheadrule\headrule
+\let\oldfootrule\footrule
+\renewcommand{\headrule}{{\color{muted}\oldheadrule}}
+\renewcommand{\footrule}{{\color{muted}\oldfootrule}}
+\setcounter{secnumdepth}{-1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{2pt}}
+\raggedbottom
+\tolerance=1500
+\emergencystretch=2.5em
+\widowpenalty=9000
+\clubpenalty=9000
+\newcommand{\av}[1]{\left\langle #1\right\rangle}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\calW}{\mathcal W}
+\newcommand{\pg}[1]{\clearpage\section{#1}}
+\begin{document}
+{\sffamily\bfseries\fontsize{23}{26}\selectfont\color{ink}
+A finite-separability obstruction\\for the N-wave determinant\par}
+\vspace{5pt}
+{\sffamily\large\color{accent}Four distinct widths, each occurring twice\par}
+\vspace{7pt}
+{\sffamily\bfseries Stefan Welsh}\quad
+{\sffamily\small Research direction and problem selection}\par
+{\sffamily\small 29 December 2026\quad / \quad Research draft awaiting independent review}\par
+
+\section{Can finitely many local averages recover the determinant?}
+
+Let \(\calW=\{a,b,c,d\}\) consist of distinct positive numbers. Set
+\(A=\mathrm{diag}(a,a,b,b,c,c,d,d)\). On the circle of length \(L\),
+consider smooth Hermitian fields satisfying
+\[
+  H_t=\{A,H_x\}+\ii[A,H^2],\qquad H_{\alpha\alpha}=0
+  \quad(\alpha\in\calW).
+  \tag{1}
+\]
+Here \(\{A,B\}=AB+BA\), and \(H_{\alpha\alpha}\) is the entire
+two-by-two diagonal block. We seek a time-independent conserved
+functional \(\mathcal F\) with \(\mathcal F[H]=\det(A-H)\) on spatially
+constant fields. We call this requirement \emph{constant-field calibration}.
+
+\textbf{Theorem.} No such functional can be written near \(H=0\) as
+\[
+  \mathcal F[H]=\Phi(M_1[H],\ldots,M_s[H]),\qquad
+  M_j[H]=\frac1L\int_0^L
+  f_j(x,H,H_x,\ldots,\partial_x^{k_j}H)\,dx
+  \tag{2}
+\]
+with \(s,k_j\) finite, the densities smooth and periodic in \(x\), and
+\(\Phi\) smooth near the vacuum values. This includes every finite sum of
+finite products of such averages. Calibration on small constant fields
+already gives the contradiction.
+
+\subsection{The four coefficients that detect the obstruction}
+
+For each width \(\alpha\), choose a directed simple five-cycle
+that visits both copies of \(\alpha\) and one copy of each other width. For any
+conserved functional of the form (2), the four coefficients in its
+constant-field Taylor polynomial must sum to zero. The determinant
+instead gives
+\[
+ \boxed{\displaystyle -abcd\sum_{\alpha\in\calW}\frac1\alpha<0.}
+\]
+For \(1,2,4,8\), the mismatch is \(0\) versus \(-120\).
+
+The distinction matters because an ordered four-point integral
+construction does achieve calibration. Four spatial variables are
+minimal in the integral class defined in §6. The theorem leaves open
+other types of nonlocal kernels and nonsmooth readouts.
+
+\subsection{Contributions and review status}
+
+Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex
+agents contributed to the mathematical arguments, prepared this
+manuscript from the research notes, and wrote and ran the exact checks.
+The internal checks were performed by AI agents. Independent human
+review is pending.
+
+\pg{1. Reduction to a graded conservation law}
+
+Write \(a_i\) for the width of physical vertex \(i\), and
+\(h_{ij}=H_{ij}\). Indices \(i,j\) refer to individual vertices, while
+Greek indices refer to blocks. Only edges with \(a_i\ne a_j\) are
+allowed. In these coordinates the evolutionary derivation \(D=T+N\)
+acts by
+\[
+ T h_{ij}=(a_i+a_j)\partial_x h_{ij},\qquad
+ N h_{ij}=\ii(a_i-a_j)\sum_k h_{ik}h_{kj}.
+ \tag{3}
+\]
+Both derivations commute with \(\partial_x\). Any smooth initial field
+can be used in the infinitesimal conservation identity. Indeed,
+translation along each characteristic turns (3) into an integral
+equation with a locally Lipschitz quadratic nonlinearity. Local
+existence follows by contraction in the uniform norm, and differentiated
+equations propagate smoothness on a common short interval. The
+Hermitian and zero-block constraints are preserved.
+
+\subsection{Separating weights in the presence of explicit spatial dependence}
+
+Give \(\partial_x^k H\) weight \(1+k\). Both parts of (3) raise weight
+by one. Taylor-expand \(D\mathcal F=0\) at the vacuum through field
+degree six. Only finitely many Taylor terms are needed since the vector
+field vanishes at zero. Expanding \(\Phi\) as well as the densities
+expresses each coefficient as a polynomial in local polynomial means
+with smooth periodic coefficient functions.
+
+Evaluate at \(H(x)=s h(nx)\) for positive integers \(n\). A term of
+total derivative order \(j\) gains \(n^j\). With
+\(\av{g}=L^{-1}\int_0^L g(x)\,dx\), Fourier expansion gives
+\[
+ \av{w(x)g(nx)}
+ =\av{w}\av{g}+\sum_{\ell\ne 0}\widehat w_{-n\ell}\widehat g_\ell
+ =\av{w}\av{g}+O(n^{-M})
+\]
+for every \(M\), by smoothness. Thus each amplitude coefficient is a
+polynomial in \(n\) up to a remainder smaller than any inverse power.
+Since the identity holds for every \(n\), each polynomial coefficient
+vanishes. This operation replaces each coefficient function by its mean.
+It commutes with evolutionary differentiation, which acts on field jets
+and leaves the prescribed coefficients alone.
+
+At ordinary field degree \(m\), extract the output of derivative order
+\(6-m\). Collecting these identities gives \(DP=0\) for the autonomous
+weight-five input \(P\). The restriction of \(P\) to constant fields is
+the homogeneous quintic part of \(\det(A-H)\). Indeed only derivative
+order zero survives there, and averaging the explicit coefficients
+does not alter that restriction.
+
+\subsection{Symmetry}
+
+Average \(P\) over \(U(2)^4\) acting by constant block conjugation.
+Its orbit lies in a finite-dimensional polynomial space. This preserves
+both conservation and calibration. Complexify the oriented variables
+\(h_{ij}\) and \(h_{ji}\) as independent entries. Polynomial identities
+on the Hermitian real form determine their complexifications, as one
+can see by writing each pair as \(u+\ii v,u-\ii v\).
+
+\pg{2. Why products cannot supply the selected coefficients}
+
+\subsection{Freeness of products of means}
+
+Let \(V\) be the space of autonomous polynomial single means with zero
+vacuum value, taken modulo equality as functionals. We claim the natural
+map from the symmetric algebra \(\mathrm{Sym}(V)\) to polynomial
+functionals is injective.
+
+Take any relation with maximum product length \(r\) and work in a finite
+subspace \(V_0\) containing its factors. Choose \(r\) disjoint small
+intervals. Evaluation on bumps supported in any one interval spans
+\(V_0^*\). To see this, suppose a mean vanishes for all those bumps.
+Its first variation against compactly supported tests vanishes, hence
+its Euler derivatives vanish at every jet attained in that interval.
+A polynomial jet times an interior cutoff realizes any prescribed
+finite jet at an interior point. Autonomy makes the Euler derivatives
+identically zero everywhere. The mean is then constant on the space of
+periodic fields and is zero at the vacuum.
+
+A zero-vacuum mean is additive on disjointly supported bumps. Take one
+bump in each interval and the mixed finite difference in all \(r\)
+bumps at zero. All lower products vanish, leaving \(r!\) times the
+polar form of the top tensor on the \(r\) evaluation vectors. These
+vectors span independently, so the top tensor vanishes. Descending in
+\(r\) proves the claim.
+
+\subsection{The factors on constant fields}
+
+Since \(D\) maps \(V\) to \(V\), it preserves product length on the
+symmetric algebra. Freeness makes each length component of \(P\)
+separately conserved. For a component \(S\in\mathrm{Sym}^r V\), let
+\(W\) be the span of its contractions with \(r-1\) covectors. It is the
+smallest subspace with \(S\in\mathrm{Sym}^r W\).
+
+Regard \(S\) as a symmetric tensor. Apply the projection \(V\to V/W\)
+in the first slot of \(DS=0\). All terms with differentiation in
+another slot disappear. Contracting those other slots shows
+\(DW\subset W\). The weight grading on \(V\) is direct, by the same
+amplitude and frequency test as in §1. The finite space \(W\) has a
+bounded weight range, so \(D|_W\) is nilpotent.
+
+On constants the evolution reduces to \(\dot H=\ii[A,H^2]\). Along
+each such orbit, every member of \(W\) therefore evolves as a polynomial
+in time. Hermitian orbits are global and bounded because
+\[
+ \frac{d}{dt}\tr H^2=2\ii\,\tr(H[A,H^2])=0.
+\]
+A bounded polynomial is constant. Each supporting factor thus restricts
+to an invariant of the constant ODE, even when it fails to be conserved
+by the full PDE on its own.
+
+The constant ODE is homogeneous quadratic and equivariant under
+diagonal unitary conjugation. Consequently homogeneous field-degree
+components and diagonal-torus character components of its polynomial
+invariants are again invariants.
+
+\pg{3. Excluding products by directed edge contractions}
+
+Let \(C_\alpha\) denote a directed cycle on five distinct physical
+vertices with width order
+\[
+  \alpha\ \longrightarrow\ \beta\ \longrightarrow\ \alpha\
+  \longrightarrow\ \gamma\ \longrightarrow\ \delta\
+  \longrightarrow\ \alpha ,
+\]
+where the final arrow returns to the starting vertex. The two
+occurrences of \(\alpha\) in the five vertices use different copies.
+Write \(m_\alpha=\prod_{(i,j)\in C_\alpha} h_{ij}\).
+Under the diagonal torus an edge \(i\to j\) has character \(e_i-e_j\).
+
+The constant ODE differentiates an edge by splitting it into a
+two-edge path. Conversely, to enumerate all contributions to a target
+monomial one contracts adjacent directed edges, retaining only
+contractions to an allowed edge. An allowed edge \(i\to j\) can be
+split through a vertex at a third width. The resulting path has a
+unique contraction, with nonzero multiplier \(\ii(a_i-a_j)\).
+There are therefore no nonzero linear invariants.
+
+All factors in §2 vanish at the vacuum. A product of length at least
+two can contribute to degree five only as a quadratic times a cubic.
+The two edges taken by the quadratic have three possible forms.
+
+\subsection{Disjoint edges}
+
+For \(i\to j\) and \(k\to l\) disjoint, split \(i\to j\) through a
+fresh physical vertex \(m\) of a width other than \(a_i,a_j\). The two
+other widths have four copies between them, of which at most two are
+already used. The monomial \(h_{im}h_{mj}h_{kl}\) has a unique
+contraction. Thus the original quadratic coefficient is zero.
+
+\subsection{A path between different widths}
+
+For \(i\to k\to j\) with \(a_i\ne a_j\), all quadratic monomials of
+character \(e_i-e_j\) are paths of length two. Split \(k\to j\)
+through \(i\). The resulting \(h_{ik}h_{ki}h_{ij}\) can only contract
+to the original path, since the two opposite edges would contract to
+a loop. The multiplier \(\ii(a_k-a_j)\) is nonzero. This quadratic
+coefficient also vanishes.
+
+\subsection{A path between distinct copies of the same width}
+
+Now \(a_i=a_j\), \(i\ne j\). The complementary cubic has character
+\(e_j-e_i\). It must consist of a path \(j\to u\to v\to i\). A
+disconnected cycle would leave the forbidden edge \(j\to i\).
+The four vertices are distinct, since \(u,v\) are both outside the
+endpoint block and their connecting edge is allowed.
+
+Split \(u\to v\) through \(j\). In \(h_{ju}h_{uj}h_{jv}h_{vi}\)
+the only admissible contraction is \(u\to j\to v\). The alternatives
+give a loop or \(j\to i\). Its multiplier \(\ii(a_u-a_v)\) is
+nonzero. Thus these cubic invariants vanish, even though a quadratic
+invariant with same-width endpoints can survive.
+
+It follows that the four coefficients \([m_\alpha]P\) on constant
+fields come entirely from the length-one component of \(P\).
+
+\pg{4. The single-mean constraint}
+
+Write that component as \(L_2+L_3+L_4+L_5\), with subscripts denoting
+field degree. There is no linear contribution, since a single
+fourth derivative averages to zero. Each \(L_j\) has weight five.
+Block-unitary invariance and integration by parts give
+\[
+ L_2=\tfrac12\sum_{i,j}c_{ij}
+       \av{h_{ij}\,\partial_x^3 h_{ji}},\qquad c_{ji}=-c_{ij}.
+ \tag{4}
+\]
+Indeed torus invariance pairs reversed edges, permutations within each
+block identify their coefficients, and moving three derivatives
+across the pairing changes sign. Write \(c_{\alpha\beta}\) for the
+common coefficient on an oriented width pair.
+
+\subsection{A resonant triangle fixes the quadratic part}
+
+The degree-three equation is \(TL_3+NL_2=0\). On a directed triangle
+\(i\to j\to k\to i\) let the three Fourier momenta be \(p,q,r\)
+with \(p+q+r=0\). Transport multiplies the symbol by
+\[
+ \ii\big((a_i+a_j)p+(a_j+a_k)q+(a_k+a_i)r\big).
+\]
+In \(NL_2\), move all three derivatives to the unsplit edge in each
+term. The two halves of (4) agree, and the resulting symbol is
+\(\sum_{\rm cyc} c_{ij}(a_i-a_j)p^3\), with cyclically assigned
+momenta. The identities hold on the full frequency lattice in the
+zero-sum plane and hence, by polynomiality, throughout that plane.
+Set \((p,q,r)=(a_j-a_i,a_k-a_j,a_i-a_k)\). Transport vanishes, giving
+\[
+ \sum_{\rm cyc} c_{ij}(a_i-a_j)^4=0,\qquad
+ c_{\alpha\beta}=\frac{u_\alpha-u_\beta}{(\alpha-\beta)^4}.
+ \tag{5}
+\]
+The second statement follows by fixing a reference width and applying
+the triangle relation to each pair with that reference.
+
+\subsection{Removing the quadratic part}
+
+The conserved block traces \(B_{\alpha,5}\) constructed on the next
+page have precisely the span (5). Subtract a linear combination so
+that \(L_2=0\), referring below to the residual terms by the same names.
+
+For an autonomous polynomial mean killed by \(T\), a nonzero monomial
+symbol requires all its edge speeds to coincide. On the zero-total-momentum
+hyperplane its polynomial symbol, symmetrized over identical fields,
+is multiplied by a linear form. The polynomial ring there has no zero
+divisors. That form vanishes identically exactly for equal speeds.
+
+Now \(TL_3=0\), and every invariant cubic is a triangle of three
+distinct widths, so \(L_3=0\). Hence \(TL_4=0\). Any term of \(NL_4\)
+producing \(m_\alpha\) must contract the five-cycle to a four-cycle on
+at least three widths, or produce a forbidden edge. A walk at fixed
+speed alternates between at most two widths. Thus \(NL_4\) has no such
+term. By \(TL_5+NL_4=0\), the residual five-cycle symbol vanishes too.
+This works even if two disjoint width pairs have equal sums.
+
+\pg{4.1. The local block traces}
+
+Here is a derivation including the sign conventions. All series below
+are formal. Put
+\[
+ X=A-\varepsilon H,\quad Y=A^2-\varepsilon\{A,H\},\qquad
+ \ii\varepsilon\Psi_x=X\Psi,\quad\ii\varepsilon\Psi_t=Y\Psi .
+\]
+Then \(\ii\varepsilon(X_t-Y_x)+[X,Y]=0\) is (1), since
+\([X,Y]=-\varepsilon^2[A,H^2]\).
+
+\subsection{Periodic formal gauge}
+
+Let \(\pi\) project onto the diagonal blocks. Seek
+\(F=I+\sum_{n\ge1}\varepsilon^n F_n\), \(\pi F_n=0\), and
+\(D'=A+\sum_{n\ge1}\varepsilon^n D_n\), \(\pi D_n=D_n\),
+such that \(XF-\ii\varepsilon F_x=FD'\). Writing \(F_0=I\) gives
+\[
+ \begin{aligned}
+ D_n&=-\pi(HF_{n-1}),\\
+ [A,F_n]&=(1-\pi)\left(HF_{n-1}+\ii\partial_xF_{n-1}
+                     +\sum_{k=1}^{n-1}F_{n-k}D_k\right).
+ \end{aligned}
+ \tag{6}
+\]
+The off-block equation divides only by distinct width differences.
+All coefficients are periodic differential polynomials of weight \(n\),
+and \(D_1=0\). The gauge is equivariant under constant block unitaries.
+
+Set \(E=F^{-1}YF-\ii\varepsilon F^{-1}F_t\).
+The transformed equation is
+\(\ii\varepsilon(D'_t-E_x)+[D',E]=0\). In each diagonal block the
+commutator has trace zero. Thus
+\[
+ B_{\alpha,n}=\av{\tr (D_n)_{\alpha\alpha}}
+\]
+is conserved. Also \(E\) is block diagonal. Its leading coefficient
+is \(A^2\), and the first nonzero off-block coefficient would have
+to commute with \(A\), which is impossible.
+
+\subsection{Quadratic coefficients and constant fields}
+
+For \(a_i=\alpha\), \(a_j=\beta\ne\alpha\), the linear term in
+\((F_n)_{ji}\) is
+\((\ii\partial_x)^{n-1}h_{ji}/(\beta-\alpha)^n\). Hence
+\[
+ B_{\alpha,5}^{(2)}
+ =-\sum_{i\in\alpha,\ j\notin\alpha}
+     \frac{\av{h_{ij}(\ii\partial_x)^3h_{ji}}}{(a_j-\alpha)^4}.
+\]
+The contribution at \(\beta\) is opposite after integration by parts.
+Consequently \(\sum_\alpha (u_\alpha/\ii) B_{\alpha,5}\) realizes (5).
+
+On constants \(X=FD'F^{-1}\). With
+\(S_\tau=D'_{\tau\tau}-\tau I\), factorization gives
+\[
+ \log\frac{\det(zI-A+\varepsilon H)}{\det(zI-A)}
+ =-\sum_{\tau\in\calW}\sum_{m\ge1}
+    \frac{\tr S_\tau^m}{m(z-\tau)^m}.
+ \tag{7}
+\]
+The negative simple residue at \(\tau\) of the order-\(n\) coefficient
+is exactly \(B_{\tau,n}\). No analytic convergence is required.
+
+\pg{5. The zero-sum test for four directed five-cycles}
+
+Write \(q(z)=\prod_{\tau\in\calW}(z-\tau)\), so
+\(P_0(z)=\det(zI-A)=q(z)^2\). Choose one cycle \(C_\alpha\)
+as in §3 for each repeated width \(\alpha\). For any polynomial
+functional \(J\), let \(\ell_\alpha(J)\) be the coefficient of
+\(m_\alpha\) after restriction to spatial constants.
+
+In the normalized determinant of (7), the coefficient of
+\(\varepsilon^5 m_\alpha\) is
+\[
+  R_\alpha(z)=\frac{1}{(z-\alpha)q(z)}.
+\]
+Indeed, the permutation is a five-cycle of positive sign, and the
+unused vertices contribute the three remaining diagonal factors.
+The formal logarithm has the same coefficient. Any product correction
+would require a proper nonempty subset of the directed cycle edges
+to be closed, which is impossible.
+
+It follows from (7) that
+\(\ell_\alpha(B_{\tau,5})=-\Res_{z=\tau}R_\alpha(z)\). Now
+\[
+ \sum_{\alpha\in\calW}R_\alpha(z)=\frac{q'(z)}{q(z)^2}
+      =-\left(\frac1{q(z)}\right)' .
+\]
+A rational derivative has zero simple residues at every pole. Thus
+each charge, and by §§2--4 every possible \(P\), satisfies
+\[
+ \sum_{\alpha\in\calW}\ell_\alpha(P)=0.
+\]
+In \(\det(A-H)\) all five off-diagonal entries change sign, and the
+unused diagonal product is \(abcd/\alpha\). The required sum is
+\(-abcd\sum_\alpha\alpha^{-1}<0\). This contradicts calibration
+and proves the theorem. \hfill\(\square\)
+
+\subsection{An exact example}
+
+For widths \(1,2,4,8\), the columns below correspond to the repeated
+width of each selected five-cycle. The entries are rational numbers.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Charge & \(1\) & \(2\) & \(4\) & \(8\) & Sum\\
+\midrule
+\(B_{1,5}\) & \(31/441\) & \(-1/21\) & \(-1/63\) & \(-1/147\) & \(0\)\\
+\(B_{2,5}\) & \(-1/12\) & \(1/36\) & \(1/24\) & \(1/72\) & \(0\)\\
+\(B_{4,5}\) & \(1/72\) & \(1/48\) & \(-7/288\) & \(-1/96\) & \(0\)\\
+\(B_{8,5}\) & \(-1/1176\) & \(-1/1008\) & \(-1/672\) & \(47/14112\) & \(0\)\\
+\midrule
+\(\det(A-H)\) & \(-64\) & \(-32\) & \(-16\) & \(-8\) & \(\mathbf{-120}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Larger width patterns}
+
+If at least four distinct positive widths each occur at least twice,
+retain two copies of each of those four widths and set all other field
+entries to zero. This subsystem is invariant. Provided the required
+cross-block edges are allowed and the spectator widths are nonzero,
+the extra diagonal factors multiply the determinant by a nonzero
+constant. The same obstruction follows by restriction and division
+by that constant. If within-width entries are permitted, their zero
+subspace is invariant as well.
+
+\pg{6. Why four ordered spatial points suffice}
+
+For comparison, count the largest number of independent spatial
+variables in any one term of a finite sum of integrals of smooth
+functions of finite jets at those variables. Allow ordered integration
+domains, for example \(0<y<x<L\). Products count by expanding them
+into multiple integrals. This comparison is separate from the
+obstruction for arbitrary smooth compositions in (2).
+
+\subsection{A conserved matrix observable}
+
+Fix one width \(\alpha\) and abbreviate \((D_j)_{\alpha\alpha}\)
+by \(D_j^\alpha\). In the block system (6), remove the scalar
+propagation \(\exp(-\ii\alpha x/\varepsilon)\) and let \(M_\alpha\)
+be the remaining spatial monodromy over one period. Its spatial
+generator is \(-\ii(\varepsilon D_2^\alpha+\varepsilon^2 D_3^\alpha
++\cdots)\). Flatness and periodicity of the time coefficient imply
+that \(M_\alpha\) evolves by conjugation. The same is true of
+\[
+ K_\alpha=\frac{\ii\varepsilon}{L}\log M_\alpha
+ =\varepsilon^2 U_\alpha+\varepsilon^3 V_\alpha+O(\varepsilon^4).
+\]
+The formal logarithm exists since \(M_\alpha=I+O(\varepsilon)\).
+Expanding the ordered exponential and subtracting half the square of
+its first-order term gives
+\[
+ U_\alpha=\av{D_2^\alpha},\qquad
+ V_\alpha=\av{D_3^\alpha}
+    -\frac{\ii}{2L}\int_{0<y<x<L}
+              [D_2^\alpha(x),D_2^\alpha(y)]\,dy\,dx .
+\]
+On constant fields \(K_\alpha=S_\alpha\). On general fields each
+coefficient of \(\det K_\alpha\) is conserved. Orders four and five are
+\[
+ E_{\alpha,4}=\det U_\alpha,\qquad
+ E_{\alpha,5}=\tr U_\alpha\,\tr V_\alpha-\tr(U_\alpha V_\alpha).
+ \tag{8}
+\]
+They use at most two and three independent spatial variables respectively.
+
+\subsection{Recovering the constant determinant}
+
+On constants write the ratio in (7) as
+\(1+\sum_{r=2}^{8}\varepsilon^r f_r(z)\).
+Each \(f_r\) decays as \(O(z^{-r})\), by the principal-minor expansion,
+and has poles of order at most two. At orders two and three only
+simple poles occur. Indeed, the factor for width \(\alpha\) is
+\[
+ 1-\frac{\tr S_\alpha}{z-\alpha}
+   +\frac{\det S_\alpha}{(z-\alpha)^2},
+ \qquad S_\alpha=O(\varepsilon^2).
+\]
+Through order five, no nonconstant term of another block can multiply
+a double pole. Hence (8) gives the double-pole coefficients at orders
+four and five.
+
+At each order \(r\), the logarithmic coefficient in (7) equals \(f_r\)
+plus a known polynomial in the preceding \(f_j\). Its simple residues
+are \(-B_{\alpha,r}\). Subtracting the known correction recovers the
+simple residues of \(f_r\). Together with (8) and decay at infinity
+this determines the functions through order five.
+
+\pg{7. Reconstruction, minimality and scope}
+
+For \(r\ge6\), the simple residues alone determine \(f_r\) in the
+specified rational class. In fact, a difference with zero simple
+residues is a sum of double poles. Its primitive vanishing at infinity
+has denominator dividing \(q\) and is \(O(z^{1-r})\). A nonzero
+rational function with denominator of degree at most four cannot
+decay that fast. Therefore the difference vanishes.
+
+Choose a linear left inverse to each injective residue map on its
+image and extend it linearly to all residue data. At orders four and
+five use the joint simple- and double-pole data. The recursion now
+defines conserved rational functions \(\widehat f_r\) for spatially
+varying fields, even if a given tuple of conserved data does not
+come from constants. On constants \(\widehat f_r=f_r\). The desired
+ordered functional is
+\[
+ \widehat{\mathcal F}
+ =P_0(0)\left(1+\sum_{r=2}^{8}\widehat f_r(0)\right).
+\]
+At \(z=0\) the matrix in the determinant is \(-A+H\), and dimension
+eight is even. This gives exactly \(\det(A-H)\). Taking the real part
+is permissible if a real-valued representative is desired.
+
+The recursion is homogeneous in the formal grade. Every single-mean
+input has grade at least two. The grade-four determinant in (8) uses
+two points, and the grade-five term uses at most three. Through grade
+eight, that grade-five term can occur with at most one more input of
+grade two or three. All other products use at most half their total
+grade in points. Thus four points suffice.
+
+\subsection{Why fewer than four points cannot work}
+
+Relabel so \(a<b<c<d\). Use a matching with width pairs \(ab,ac,bd,cd\),
+assigning each physical vertex to exactly one pair. Its four speeds
+satisfy \(a+b<a+c<b+d<c+d\). Restrict to real amplitudes \(h_e\)
+on the matched edges and their reverses. Then \(H^2\) is diagonal,
+so each amplitude translates independently at its speed.
+
+At a constant background with every \(h_e\ne0\), take one variation
+in each amplitude. For a functional using fewer than four points, the
+mixed derivative vanishes on four variations with pairwise disjoint
+supports. In every term, two variations must be evaluated at the same
+point, and differentiation cannot enlarge support.
+
+For arbitrary four support centres on the circle, a common translation
+time separates their translated positions. For each pair the collision
+times form a discrete set because the speeds differ. Sufficiently small
+neighbourhoods of these centres are therefore also separated at that
+time. Conservation fixes the mixed derivative under the translations,
+since the background is constant. By compactness, take a finite cover
+of the product circle by such product neighbourhoods. Subdivide each
+circle by a smooth partition of unity fine enough that every product
+of supports lies in one of them. Multilinearity now forces the mixed
+derivative to vanish on all variations.
+
+On four constant unit variations the required derivative of
+\(\prod_{e=(i,j)}(a_i a_j-h_e^2)\) is
+\(16\prod_e h_e\ne0\). Hence four is minimal. \hfill\(\square\)
+
+\pg{8. Exact checks and review guide}
+
+The proof of nonexistence uses symbolic identities for arbitrary
+distinct positive widths. The scripts provide reproducible checks
+of the example \(1,2,4,8\). Both use only the Python standard library.
+Run \texttt{bash verification/check.sh} from the repository root.
+
+\subsection{Residues and signs}
+
+\texttt{residues.py} constructs the four directed cycles using
+zero-based vertices with widths \((1,1,2,2,4,4,8,8)\). It computes
+negative simple residues by evaluating the regular factor at a simple
+pole or differentiating it at a double pole. It obtains the determinant
+coefficients separately from permutation parity and the unused
+diagonal entries. The script checks every entry in the table in §5.
+
+\subsection{The four character spaces}
+
+\texttt{characters.py} lists commutative monomials in oriented allowed
+edges, selects a diagonal-torus character, and applies the constant
+part of (3) without its common factor \(\ii\). Rational elimination
+gives the following dimensions.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Degree & Character & Domain & Active rows & Full target & Rank\\
+\midrule
+2 & \(e_0-e_2+e_4-e_6\) & 2 & 12 & 12 & 2\\
+2 & \(e_0-e_2\) & 4 & 24 & 41 & 4\\
+2 & \(e_0-e_1\) & 6 & 24 & 24 & 5\\
+3 & \(e_0-e_1\) & 24 & 144 & 216 & 24\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+An active row is a target monomial occurring in the derivative of at
+least one domain monomial. The full target also includes zero rows.
+The same-width quadratic has a one-dimensional kernel. The script
+checks the corresponding path coefficients \(1/(a_0-a_k)\) directly.
+
+\subsection{Scope of the result}
+
+The two conclusions concern different classes. Four is the minimum
+for the multiple integrals of §6. No finite smooth composition of
+local averages can satisfy the same conservation and calibration
+requirements. This leaves arbitrary nonlocal kernels, singular
+readouts and extra spectral data outside the exclusion. No claim
+of historical priority is made.
+
+\subsection{Selected background}
+
+The proof gives its own reductions. For context on formal gauges,
+ordered exponentials and locality of functionals, see the following.
+
+{\small
+\begin{enumerate}
+\item F. Delduc, L. Fehér and L. Gallot.
+\emph{Nonstandard Drinfeld--Sokolov reduction} (1997).
+\href{https://arxiv.org/abs/solv-int/9708002}{\textcolor{accent}{arXiv:solv-int/9708002}}.
+\item W. Magnus. \emph{On the exponential solution of differential equations
+for a linear operator}. Communications on Pure and Applied Mathematics
+\textbf{7} (1954), 649--673.
+\href{https://doi.org/10.1002/cpa.3160070404}{\textcolor{accent}{doi:10.1002/cpa.3160070404}}.
+\item C. Brouder, N. V. Dang, C. Laurent-Gengoux and K. Rejzner.
+\emph{Properties of field functionals and characterization of local
+functionals} (2017).
+\href{https://arxiv.org/abs/1705.01937}{\textcolor{accent}{arXiv:1705.01937}}.
+\end{enumerate}
+}
+\end{document}
