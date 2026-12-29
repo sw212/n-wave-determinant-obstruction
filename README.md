@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.13 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.14 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.13.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.13.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.14.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.14.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -29,6 +29,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Narrow synchronized seams (§§48–52).** With fixed masses, one real value packet has a sharp quadratic lifetime, and every fixed list of m packets allows a compact positive lift for time at least c ε^(2m). Certain lacunary true-ordinate lists attain that power, while the first two true zeta packets allow Θ(ε²), not Θ(ε⁴). All positive simple critical-line nodes together force lifetime O_m(ε^(2m)) for every fixed m as ε tends to zero; this does not establish zero lifetime at fixed ε. A separate endpoint theorem excludes compact real (even signed) endpoints at nonzero time if the initial transform has finitely many nonreal zeros, or if only finitely many nonreal zero multiplicities change. The actual signed law is an added assumption, not an arithmetic selector.
 
 **Universal synchronized compact nonreturn (§§53–54).** For every nonzero even compact smooth synchronized initial density, each active edge must have noncompact support at every nonzero time of any full-node lift. Even real signed compact measures with changed masses cannot fit the phase modulo π at more than O(T) distinct positive nodes up to T (constant depends on the competing transform), whereas the simple critical-line ordinates have order T log T. The proof uses parity, Rolle and finite-exponential-type zero counting, not phase retrieval, a gap assumption or equidistribution. This is an endpoint theorem, not a proof of positive noncompact lifetime for every narrow input, or a new determinant site count.
+
+**Necessary tails and a positive-lift criterion (§§55–58).** For any positive endpoint at a fixed nonzero time, either bilateral exponential moments fail at a finite exponent or the normalized log Laplace product has lower growth coefficient 0.33625 on the scale r log r. Compact finite-cutoff fits with bounded endpoint masses and times away from zero require diameter at least (0.33625−o(1)) log T. A strict cosine-moment mass saving is equivalent to a robust strictly positive baseline mechanism. For relatively dense sampled frequencies, all sufficiently narrow cores admit no nearby positive endpoints, with a linear lower bound on inconsistent data. The simple critical-line subset is not assumed relatively dense. These are statements about the chosen signed packet evolution, not intrinsic SAC or additional spatial-site counts.
 
 ## What the proof tests
 
@@ -155,6 +157,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[tail_and_mass_slack.py](verification/tail_and_mass_slack.py) checks the Laplace-bound constants, finite cutoff and moment fixtures, and narrow-core repairs; see [reference output](verification/tail-and-mass-slack-reference.log). The sample checks do not prove the general analytic results.
+
 [compact_return_times.py](verification/compact_return_times.py) checks the rational power/divisor identities, affine rational grids, phase Wronskian identity and parity. [Reference output](verification/compact-return-times-reference.log).
 
 [compact_effective_seams.py](verification/compact_effective_seams.py) checks interpolation, Wronskians, sampled invisible buffers, Hermitian time derivatives and convolution moments. [Reference output](verification/compact-effective-seams-reference.log).
@@ -169,8 +173,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.13.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.13.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.14.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.14.tex
 ```
 
 ## Contributions and review
@@ -179,4 +183,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.13, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.13).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.14, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.14).

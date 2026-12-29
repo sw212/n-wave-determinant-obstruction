@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.14 — 29 December 2026
+
+- Added §§55–58. Quantified tails, a positive mass-slack criterion, and a nonexistence theorem for sufficiently narrow cores on relatively dense spectra. No bounded-gap assertion for the simple critical-line subset, no unrestricted fixed-width positive lifetime theorem, and no additional determinant site-count claim.
+- New deterministic verification and updated cumulative manuscript. Earlier immutable releases remain unchanged.
+
 ## v0.1.13 — 29 December 2026
 
 - Added §§53–54: compact return-time constraints, then the stronger phase-only linear counting theorem. Every nonzero synchronized even compact smooth initial datum excludes a compact endpoint on every active edge at each nonzero time, even for real signed measures and arbitrary changed masses.
