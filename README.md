@@ -1,14 +1,16 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.2 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.3 · 29 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.2.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.2.tex) · [Exact checks](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.3.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.3.tex) · [Exact checks](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
 **The proposed answer is no for four distinct positive widths, each occurring twice.** The paper also constructs a conserved quantity that uses spatial ordering. Four spatial points suffice, and the draft proves that fewer cannot work in the multiple-integral class defined in §6. Independent human review is pending.
 
-**New for five distinct doublets:** Six ordered spatial positions are necessary and sufficient for a conserved functional with the same determinant calibration in the following class: finite sums of ordered integrals with smooth autonomous kernels of finitely many field jets, each kernel vanishing if **any** slot is the zero jet. Five cannot work even with joint (not necessarily separable) kernels. The argument also classifies the autonomous polynomial single-mean conservation laws. It does **not** settle five versus six for unrestricted position-dependent, spectator or distributional kernels.
+**Five doublets, an intrinsic minimum of six sites.** The new result applies to smooth conserved observables near the vacuum, including those with distributional Taylor kernels. If every continuous polarized vacuum derivative is supported on tuples of input positions with at most five distinct spatial sites, the observable cannot agree with the determinant on all sufficiently small constant fields. The canonical construction attains six. The support and homogeneous conservation identities through arity 33 alone suffice.
+
+This includes arbitrary jointly smooth position and finite-jet ordered kernels (smooth up to all simplex faces, including at vacuum), as well as well-defined singular distributional kernels with that Taylor support. Constant spectator slots count in the ordered integral model. No polynomial dependence, analyticity, or vanishing when one slot is zero is required. The theorem is not a bound on arbitrary measurements or algorithms: it does not apply to nonsmooth vacuum readouts or nonlocal observables lacking the stated Taylor support.
 
 ## What the proof tests
 
@@ -27,6 +29,14 @@ The proof selects four directed five-cycles. Each cycle visits all four widths a
 | Determinant coefficient | −64 | −32 | −16 | −8 | **−120** |
 
 For general widths the sum is $-(abc+abd+acd+bcd)$, which is strictly negative.
+
+## Revision v0.1.3
+
+- §§16–17 account for spectator positions, including the gap weights they produce. A labelled pulse crossing and winding argument rules out nonconstant leading polynomial position weights. For polynomial jet words with at most five occupied positions it yields a classification by canonical conserved scalar charges, under block-gauge invariance.
+- §18 proves that smooth position coefficients multiplying finite jet polynomials have polynomial representatives at the top occupied length. The key step is ruling out a finite twisted eigenletter at every nonzero complex total momentum. §19 gives a different argument for smooth jet dependence with bounded polynomial position degree. The latter proves the calibration obstruction, not a classification of all smooth conservation laws.
+- §20 removes both polynomial hypotheses: every field Taylor coefficient admits a position-polynomial representative, uniformly of degree at most 13. A split-symbol argument restricts growth of this degree to one exceptional arity per occupied rank. Extracting the grade-ten period-replication coefficient from Taylor orders through 28 settles the full regular jointly smooth class.
+- §21 proves the intrinsic Taylor-support version, without presuming smooth coefficients or boundary traces on collision strata. After proving polynomiality in a distribution coefficient module, the proof subtracts chosen finite-order extensions of the interior coefficients, containing no additional boundary mass. It handles the remaining singular distribution as a lower-rank residual. Homogeneous conservation identities and the site-support hypothesis through arity 33 suffice.
+- [Exact winding, resonance and replication checks](verification/winding.py) · [Reference output](verification/winding-reference.log) · [Release v0.1.3](https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.3).
 
 ## Revision v0.1.2
 
@@ -56,6 +66,9 @@ The initial [immutable v0.1.0 release](https://github.com/sw212/n-wave-determina
 | What changes for arbitrary joint smooth or value-only ordered kernels? | §9 |
 | What five-doublet kernel class has minimum six, and where does the scalar contradiction come from? | §§10–11 |
 | Why do the local-law classification and separated-pulse tests imply the lower bound for ordered, smooth joint kernels? | §§12–14 |
+| What permits spectators and nonconstant position coefficients? | §§16–19 |
+| Why do arbitrary regular jointly smooth kernels also require six positions? | §20 |
+| How does a distributional Taylor-support condition imply an intrinsic minimum of six distinct sites? | §21 |
 
 ## Reproduce the checks
 
@@ -66,14 +79,14 @@ sha256sum --check SHA256SUMS
 bash verification/check.sh
 ```
 
-[residues.py](verification/residues.py) checks all 16 rational residue entries in §5 and computes the determinant coefficients separately. [characters.py](verification/characters.py) enumerates four spaces of monomials and checks ranks 2, 4, 5 and 24 using exact arithmetic. The [reference output](verification/verification.log) distinguishes rows with nonzero entries from full target dimensions. These calculations check the example. The proof for arbitrary widths is in the paper. [velocities.py](verification/velocities.py) independently verifies the eight-cycle parity and width-pair count, and tests exact contractions on 495 integer width quadruples. See [velocity reference](verification/velocity-reference.log). The runner compares these and the [five-doublet reference output](verification/five-doublets-reference.log) byte-for-byte. These are finite checks of stated identities, not computational substitutes for the analytic proofs.
+[residues.py](verification/residues.py) checks all 16 rational residue entries in §5 and computes the determinant coefficients separately. [characters.py](verification/characters.py) enumerates four spaces of monomials and checks ranks 2, 4, 5 and 24 using exact arithmetic. The [reference output](verification/verification.log) distinguishes rows with nonzero entries from full target dimensions. These calculations check the example. The proof for arbitrary widths is in the paper. [velocities.py](verification/velocities.py) independently verifies the eight-cycle parity and width-pair count, and tests exact contractions on 495 integer width quadruples. See [velocity reference](verification/velocity-reference.log). The runner compares these and the [five-doublet reference output](verification/five-doublets-reference.log) byte-for-byte. The runner also compares the winding and replication results. These are finite checks of stated identities, not computational substitutes for the analytic proofs.
 
 To rebuild the PDF with a full TeX Live installation, run the following from the repository root.
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.2.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.2.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.3.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.3.tex
 ```
 
 ## Contributions and review
@@ -82,4 +95,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.2, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.2).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.3, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.3).

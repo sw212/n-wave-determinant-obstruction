@@ -1,0 +1,9 @@
+8 rational spectator-volume identities at a 3-gap cut
+56 width tuples: affine-drift nullity 3 in 10 coordinates
+560 marked choices: equal-speed matching deletion has center rank 4
+10080 rational edge subdivisions: original momentum and transport retained
+125 ordered period-index monomials (up to 5 slots, degree 3): zero constant and exact withheld interpolation
+270 free linear-form split identities: full transport operator cancels including all total derivatives
+448 alternate-contraction checks: 2 same-speed outcomes, all at slot arity 2; all 3 annihilator-product orders pass
+descending occupied ranks: positional degrees [5, 7, 9, 11, 13]; 665 admissible (k,d,w) cases, all below Taylor order 28
+7537 labelled-partition duplication checks preserve occupied rank; finite rank cutoffs 32,31,30,29,28 need conservation identities only through 33
