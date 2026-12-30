@@ -1,0 +1,13 @@
+Independent bounds: 0.608354470 <~ d <~ 0.615434877; exact outward bounds: 0.608 < d < 0.616.
+certified lower ratio positive and above threshold: 1
+demodulation: same-scale shifts survive: 460
+diffuse boxes exactly fill both moments: 190
+edge lifts respect the true cap: 190
+integer spline Hermitian pairing: 49
+one-frequency projection with real nonnegative weights: 149
+ordinary energy: all off-band Gram entries bounded: 92
+positive exact Gram residual and upper threshold: 1
+reflected frequency has opposite imaginary overlap: 149
+selected rational points lie on circle: 25
+two-sided polar factorization spot checks: 375
+Total independent checks: 1681

@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.28 — 30 December 2026
+
+- Added §79. For the specified mixed input, ordinary untrimmed counting-weighted adaptive RMS has an exact microscopic positive-profile variational characterization. At sufficiently large fixed cap or uncapped, its leading small-time coefficient is strictly below the fixed-endpoint logarithmic-height coefficient. Precise assumptions and bounds are in section 79; no trimming, simple-only, or diagonal-limit claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.27 — 30 December 2026
 
 - Added §78. For the specified mixed input, logarithmic-height weights 1/[gamma log(gamma/(2 pi))] give an exact adaptive untrimmed RMS limit (including multiplicities), the same as a fixed positive endpoint with the original exact mass and cosh budget. The uncapped small-time coefficient is p sqrt(3/8). This does not assert the ordinary count-weighted coefficient or a simple-only/trimmed law.
