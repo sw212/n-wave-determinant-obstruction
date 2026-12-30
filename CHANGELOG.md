@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.30 — 30 December 2026
+
+- Added §81. Immediately above the one-tone plateau of the adverse half-line cone, the unique optimum has two positive tones, with the second at the cap and the first drifting inward. The exact local squared-error loss has a quadratic onset, and a continuous interval certificate covers the specified interval. This is the one-sided cone, not the combined physical coefficient.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.29 — 30 December 2026
 
 - Added §80. For the specified mixed input, a cap displaced from the second harmonic by lambda/T gives a moving-edge positive-profile law under ordinary counting. The one-sided cone has an exact one-tone plateau and a strict second-tone onset. The combined two-edge coefficient is distinct from the plateau; no trimming, simple-only or simultaneous shrinking-time/increasing-height claim.

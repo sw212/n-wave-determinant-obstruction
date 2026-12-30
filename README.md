@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.29 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.30 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.29.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.29.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.30.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.30.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -61,6 +61,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Ordinary-count adaptive profiles (§79).** For the specified mixed input, ordinary untrimmed counting-weighted adaptive RMS has an exact microscopic positive-profile variational characterization. At sufficiently large fixed cap or uncapped, its leading small-time coefficient is strictly below the fixed-endpoint logarithmic-height coefficient. Precise assumptions and bounds are in section 79; no trimming, simple-only, or diagonal-limit claim.
 
 **Moving support-cap crossover (§80).** For the specified mixed input, a cap displaced from the second harmonic by lambda/T gives a moving-edge positive-profile law under ordinary counting. The one-sided cone has an exact one-tone plateau and a strict second-tone onset. The combined two-edge coefficient is distinct from the plateau; no trimming, simple-only or simultaneous shrinking-time/increasing-height claim.
+
+**Two-tone activation (§81).** Immediately above the one-tone plateau of the adverse half-line cone, the unique optimum has two positive tones, with the second at the cap and the first drifting inward. The exact local squared-error loss has a quadratic onset, and a continuous interval certificate covers the specified interval. This is the one-sided cone, not the combined physical coefficient.
 
 ## What the proof tests
 
@@ -187,6 +189,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[two_tone.py](verification/two_tone.py) and [reference output](verification/two-tone-reference.log) give the finite diagnostics for §81.
+
 [cap_crossover.py](verification/cap_crossover.py) and [reference output](verification/cap-crossover-reference.log) give the finite diagnostics for §80.
 
 [ordinary_profiles.py](verification/ordinary_profiles.py) and [reference output](verification/ordinary-profiles-reference.log) give the finite diagnostics for §79.
@@ -233,8 +237,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.29.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.29.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.30.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.30.tex
 ```
 
 ## Contributions and review
@@ -243,4 +247,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.29, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.29).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.30, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.30).

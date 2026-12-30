@@ -1,0 +1,11 @@
+Certified differential ranges: q' = [0.0954945245, 0.1159736477] z' = [-0.1692462018, -0.1369672785] p' = [-0.0361073859, -0.0282872495]
+Certified lower bound on y times residual at y <= -16: > 0.212777
+Frequency enclosure [-16,1.4], R derivative 0, < -0.021685640
+Frequency enclosure [1.4,2.9], R derivative 2, < -0.011029690
+Frequency enclosure [2.9,4.2], R derivative 0, < -0.003967444
+Frequency enclosure [4.2,4.68], R derivative 1, > 0.018723237
+Right-hand quadratic gain: [0.0051599370, 0.0051599373]
+Number of certified frequency boxes: 20680
+Independent Simpson inner products and squared loss pass at delta 0.0001
+Independent Simpson inner products and squared loss pass at delta 0.005
+Independent Simpson inner products and squared loss pass at delta 0.01
