@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.37 — 30 December 2026
+
+- Added §89. Outside a set of starting positions of finite logarithmic measure, positive windows of length at least (1+epsilon) log x contain a positive proportional number of occupied favorable atoms; dyadic exceptional-measure bounds are quantitative. No uniform all-start result.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.36 — 30 December 2026
 
 - Added §88. Every positive window ending at T of length at least (2+epsilon) log T has a positive proportional count of occupied favorable atoms, with an additional summable exponential span budget for fixed interior occupancy. No sharpness or full local density claim.

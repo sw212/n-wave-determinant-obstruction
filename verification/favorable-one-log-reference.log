@@ -1,0 +1,4 @@
+255 finite interval families verify maximal disjoint selection and coverage, with shared endpoints treated as disjoint.
+21 entropy thresholds and dyadic exceptional powers checked.
+330 independent maximal packings with every family member covered.
+320 exact annular majorants for the pointwise maximal-function proof.
