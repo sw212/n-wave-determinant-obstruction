@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.15 · 29 December 2026**
+**Stefan Welsh · Research draft v0.1.16 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.15.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.15.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.16.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.16.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -33,6 +33,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Necessary tails and a positive-lift criterion (§§55–58).** For any positive endpoint at a fixed nonzero time, either bilateral exponential moments fail at a finite exponent or the normalized log Laplace product has lower growth coefficient 0.33625 on the scale r log r. Compact finite-cutoff fits with bounded endpoint masses and times away from zero require diameter at least (0.33625−o(1)) log T. A strict cosine-moment mass saving is equivalent to a robust strictly positive baseline mechanism. For relatively dense sampled frequencies, all sufficiently narrow cores admit no nearby positive endpoints, with a linear lower bound on inconsistent data. The simple critical-line subset is not assumed relatively dense. These are statements about the chosen signed packet evolution, not intrinsic SAC or additional spatial-site counts.
 
 **Actual simple critical-line spectrum (§§59–60).** For sufficiently narrow normalized even initial profiles the signed evolution has no positive endpoint in a punctured interval at the actual simple critical-line nodes, even allowing noncompact positive measures. The sharp local worst sample and mass error is of order normalized time; a nonzero exact return must additionally have normalized time exceeding a constant divided by the input variance. The proof uses a short-interval positive simple-zero proportion and nonharmonic interpolation; it does not claim bounded gaps or assume RH. The theorem addresses the chosen signed packet law and not intrinsic SAC dynamics.
+
+**Finite detection and inverse-variance escape (§§61–62).** A finite selected list of O(T) actual simple critical-line nodes up to height T already detects the spectral and mass inconsistency to an exponentially small residual. Moreover, for every fixed positive L, sufficiently narrow even inputs of nonzero variance admit no nonzero positive return up to normalized time L divided by the variance. Along narrowing inputs any nonzero exact return must escape every such range. This does not prove existence of later returns or require a rational independence conjecture for zero ordinates.
 
 ## What the proof tests
 
@@ -159,6 +161,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[finite_detection_escape.py](verification/finite_detection_escape.py) checks convolution tail and moment-calibration inequalities; see [reference output](verification/finite-detection-escape-reference.log). These finite checks supplement the analytic proof.
+
 [actual_simple_nodes.py](verification/actual_simple_nodes.py) checks the finite cardinal interpolation and resonance estimates; see [reference output](verification/actual-simple-nodes-reference.log). These are reproducible checks of finite algebra, not a proof of the zero-count or uniform infinite interpolation.
 
 [tail_and_mass_slack.py](verification/tail_and_mass_slack.py) checks the Laplace-bound constants, finite cutoff and moment fixtures, and narrow-core repairs; see [reference output](verification/tail-and-mass-slack-reference.log). The sample checks do not prove the general analytic results.
@@ -177,8 +181,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.15.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.15.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.16.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.16.tex
 ```
 
 ## Contributions and review
@@ -187,4 +191,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.15, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.15).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.16, 29 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.16).

@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.16 — 30 December 2026
+
+- Added §§61–62. Exponential finite-node detection and inverse-variance escape for actual simple critical-line spectra. No intrinsic SAC selector or additional determinant site-count claim.
+- New deterministic verification and updated cumulative manuscript. Earlier immutable releases remain unchanged.
+
 ## v0.1.15 — 29 December 2026
 
 - Added §§59–60. Narrow-core endpoint obstruction on the actual simple critical-line zeta spectrum without bounded gaps. No intrinsic SAC selector or additional determinant site-count claim.
