@@ -1,0 +1,9 @@
+Cell estimates: 500 positive atomic fixtures; 50 independent time-domain Gram integrals.
+Taper: 20 norm and 200 time/frequency transform comparisons, including both endpoints.
+Gap leakage: cell Cauchy bound in 700 two-tail fixtures across five scales.
+Regularized-transform differential identity: 400 signed-measure data.
+Missing-band optimum: eight direct meshes checked; r*=4.921553635, c*=0.454027247.
+Lacunary counterexample to genericity of the optimum band law: 13 finite orthogonal truncations.
+Independent audit: 35 translated partitions, with exact and bilateral boundary atoms.
+Independent audit: 15 weak-to-strong compact positive mollifications.
+Independent audit: six exact-period Fourier truncation identities with divergent harmonic mass.

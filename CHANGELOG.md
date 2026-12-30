@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.32 — 30 December 2026
+
+- Added §83. The favorable half-line projection has a unique positive locally finite discrete spectral measure, with infinite mass. The proof gives quantitative annular spectral mass, finite approximation mass and distinct-tone lower bounds, and a missing-band obstruction. These are one-sided cone results, not a combined physical RMS theorem.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.31 — 30 December 2026
 
 - Added §82. The adverse half-line cone has an exact second plateau, preceded by depinning of the cap tone and followed by a third-tone onset. Explicit continuous certificates distinguish both events. On the favorable side, the norm-closure optimum requires unbounded positive mass. These are one-sided cone results, not a combined physical RMS theorem.
