@@ -1,0 +1,9 @@
+Third-tone opening: endpoint slope [0.02195887406493, 0.02195887446328] Schur pivot [0.43765631619307, 0.43765631783407] quadratic gain [0.00110175982969, 0.00110175987380]
+Slabs: 802; polarized slabs: 802 ; initial positive-weight continuation slabs: 3
+Depinning frequency: [7.87490213119330, 7.87490213119390] interior frequency: [2.44916653108563, 2.44916653108568] masses: [0.75531095204626, 0.75531095204644] [0.23490860883013, 0.23490860883070]
+Slope derivative at depinning: [-0.08597133375653, -0.08597133375618] left second derivative of squared loss: [0.04039081282387, 0.04039081282414]
+Next activation frequency lies strictly between 10.3240686620 and 10.3240686626.
+Independent favorable-side cardinal-sum diagnostic cases: 4000
+Interval checks: [('after: concavity', 41), ('after: increasing', 17), ('after: strict', 337), ('cap concavity', 1837), ('cap increasing', 7458), ('gutter', 85621), ('interior concavity', 10967), ('left', 326009)]
+Independent raw complex-profile quadrature: 17 two-tone fits, 1513 compact residual tests, both transition locations and full Hessian response matched.
+Independent post-contact Newton check: three cap offsets match positive mass and quadratic gain.

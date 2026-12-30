@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.31 — 30 December 2026
+
+- Added §82. The adverse half-line cone has an exact second plateau, preceded by depinning of the cap tone and followed by a third-tone onset. Explicit continuous certificates distinguish both events. On the favorable side, the norm-closure optimum requires unbounded positive mass. These are one-sided cone results, not a combined physical RMS theorem.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.30 — 30 December 2026
 
 - Added §81. Immediately above the one-tone plateau of the adverse half-line cone, the unique optimum has two positive tones, with the second at the cap and the first drifting inward. The exact local squared-error loss has a quadratic onset, and a continuous interval certificate covers the specified interval. This is the one-sided cone, not the combined physical coefficient.
