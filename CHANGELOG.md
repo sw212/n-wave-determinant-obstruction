@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.23 — 30 December 2026
+
+- Added §74. Sharper constructive near-half trimming gap for mixed inputs. All-zero sampling with fixed endpoint before asymptotics; exact original mass and exponential moment; no finite-height or simple-zero claim.
+- Updated cumulative manuscript and deterministic verification; earlier immutable releases remain unchanged.
+
 ## v0.1.22 — 30 December 2026
 
 - Added §73. Constructive near-half trimming gap bounds for mixed inputs. All-zero sampling with fixed endpoint before asymptotics; exact original mass and exponential moment; no finite-height or simple-zero claim.
