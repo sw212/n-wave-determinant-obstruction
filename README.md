@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.18 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.19 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.18.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.18.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.19.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.19.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -39,6 +39,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Atomic rigidity and finite-observation lower bounds.** An even compactly supported input with an atom away from the origin has no positive finite-cosh-moment synchronized return at any nonzero time, irrespective of the support width. If all atoms are at zero, their total mass p is preserved and up must be a multiple of 2π when p>0; atomless inputs can only have atomless endpoints. The theorem does not rule out every return for atomless inputs. For fixed sufficiently narrow baselines positive on an interval, separated observations have sharp logarithmic measurement count near zero. Without separation a weaker log(1/|u|)/log log(1/|u|) lower bound applies to C² even compact baselines with frequencies bounded away from zero.
 
 **Robust atomic and compact-endpoint detection (§§66–67).** For any retained subset of positive density measured relative to all zeta zeros, atomic Fourier signatures impose robust mean-square obstructions to atomless competing positive endpoints. A symmetric displaced atom pair gives an explicit density-dependent error floor. No equidistribution of the simple critical-line subsequence is assumed. With a fixed known compact support for endpoint measures, bounded-band frequency choices attain the sharp near-zero sample count of order log(1/|u|)/log log(1/|u|), and an initial segment of actual simple ordinates excludes such endpoints at the stated larger scale. No such support restriction is imposed on the atomic theorem.
+
+**Optimized trimmed positive endpoints (§§68–69).** For a symmetric displaced atomic pair with possible atomless background, the infimum of the limiting trimmed mean-square error over positive endpoints (without common mass or moment bounds) vanishes through half retention and is positive above half for nonzero time. An explicit quantile integral gives the exact value for every retained proportion below one, with a separate positive-Fourier-coefficient projection at full retention. For a mixed input with an atomless mass reservoir, the zero infimum below half persists at sufficiently small nonzero time even with exact original mass and cosh moment and individually compact endpoints. Each fixed admissible endpoint still has positive trimmed error. No simple-only constructive bound or common compact support is asserted.
 
 ## What the proof tests
 
@@ -165,6 +167,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[trimmed_positive_endpoints.py](verification/trimmed_positive_endpoints.py) and [reference output](verification/trimmed-positive-endpoints-reference.log) check finite identities for §§68–69.
+
 [robust_atomic_compact.py](verification/robust_atomic_compact.py) and [reference output](verification/robust-atomic-compact-reference.log) verify the finite identities and diagnostics for §§66–67.
 
 [atomic_rigidity.py](verification/atomic_rigidity.py) checks finite identities and regression fixtures for the atomic and finite-data results; see [reference output](verification/atomic-rigidity-reference.log). These checks supplement the analytic proof.
@@ -189,8 +193,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.18.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.18.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.19.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.19.tex
 ```
 
 ## Contributions and review
@@ -199,4 +203,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.18, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.18).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.19, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.19).

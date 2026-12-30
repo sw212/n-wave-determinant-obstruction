@@ -1,0 +1,6 @@
+Finite Hermitian orbit optima, all cardinalities: 8
+Triangle-kernel spike: nonnegative weights and exterior approximation verified
+Strict full-sampling jump examples: 3
+Averaged spike spectral lower-bound probes: 10001; cosh completions: 3
+Independent exact trimmed lower-bound subset checks: 1023
+Exact exponential Fourier Taylor normalizations: 9
