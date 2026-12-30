@@ -1,0 +1,5 @@
+315 normalized entropy comparisons and surplus identities.
+2916 clustered-span comparisons including crossing periods, both cost regimes and r=0.
+No actual occupied frequencies evaluated. Asymptotic rate and synthetic method barrier are analytic.
+51300 independent exact cross-block span checks with strict endpoint count audit.
+12 compensated loss comparisons at a strict asymptotic margin.

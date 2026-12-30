@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.38 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.39 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.38.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.38.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.39.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.39.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -79,6 +79,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **One-log exceptional starting positions (§89).** Outside a set of starting positions of finite logarithmic measure, positive windows of length at least (1+epsilon) log x contain a positive proportional number of occupied favorable atoms; dyadic exceptional-measure bounds are quantitative. No uniform all-start result.
 
 **Critical logarithmic waiting time (§90).** At the exact logarithmic waiting-time threshold, almost all starts in logarithmic measure have an occupied contact; fixed-k span budgets yield log x+2k loglog x thresholds and a method-sharp synthetic comparison. No sharpness for the actual spectrum.
+
+**Critical-window occupancy (§91).** Quantitative occupied-contact counts just above the critical logarithm, with method-sharp clustered synthetic comparisons for fixed-order span budgets. No sharpness for the actual favorable spectrum.
 
 ## What the proof tests
 
@@ -205,6 +207,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[favorable_critical_count.py](verification/favorable_critical_count.py) and [reference output](verification/favorable-critical-count-reference.log) give the finite diagnostics for §91.
+
 [favorable_critical_log.py](verification/favorable_critical_log.py) and [reference output](verification/favorable-critical-log-reference.log) give the finite diagnostics for §90.
 
 [favorable_one_log.py](verification/favorable_one_log.py) and [reference output](verification/favorable-one-log-reference.log) give the finite diagnostics for §89.
@@ -269,8 +273,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.38.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.38.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.39.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.39.tex
 ```
 
 ## Contributions and review
@@ -279,4 +283,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.38, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.38).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.39, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.39).

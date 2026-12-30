@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.39 — 30 December 2026
+
+- Added §91. Quantitative occupied-contact counts just above the critical logarithm, with method-sharp clustered synthetic comparisons for fixed-order span budgets. No sharpness for the actual favorable spectrum.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.38 — 30 December 2026
 
 - Added §90. At the exact logarithmic waiting-time threshold, almost all starts in logarithmic measure have an occupied contact; fixed-k span budgets yield log x+2k loglog x thresholds and a method-sharp synthetic comparison. No sharpness for the actual spectrum.
