@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.34 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.35 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.34.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.34.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.35.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.35.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -71,6 +71,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Favorable spectral density (§84).** The full-line positive spectral representation is unique. The favorable occupied positive frequencies have an exact asymptotic counting density, and quantitative approximation lower bounds give an inverse-square tone requirement and a stronger spectral cutoff obstruction. These are cone results, not a combined physical RMS theorem.
 
 **Favorable contact windows (§85).** Successive sufficiently high occupied favorable spectral atoms have gaps bounded by 2 log s + 3 log log s + O(1). Local lower counts approach the full-line mean density on windows much longer than log X. No bounded-gap, local upper count or sharpness claim.
+
+**Favorable gap budget and dyadic count (§§86–87).** The occupied positive favorable gaps obey a summable exponential budget, and local lower counts have logarithmic boundary costs O(log T log(2+L)). No bounded-gap, sharpness or local upper-count claim.
 
 ## What the proof tests
 
@@ -197,6 +199,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[favorable_gap_budget.py](verification/favorable_gap_budget.py) and [reference output](verification/favorable-gap-budget-reference.log) give the finite diagnostics for §§86–87.
+
 [favorable_contact_windows.py](verification/favorable_contact_windows.py) and [reference output](verification/favorable-contact-windows-reference.log) give the finite diagnostics for §85.
 
 [favorable_contact_density.py](verification/favorable_contact_density.py) and [reference output](verification/favorable-contact-density-reference.log) give the finite diagnostics for §84.
@@ -253,8 +257,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.34.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.34.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.35.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.35.tex
 ```
 
 ## Contributions and review
@@ -263,4 +267,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.34, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.34).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.35, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.35).

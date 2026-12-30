@@ -1,0 +1,6 @@
+Cosine/sinc window: 60 differentiated sphere-transform integrals, six central e^h sqrt(h) mass bounds and 1200 exterior estimates.
+Disjoint-window maximal estimate: 450 direct integrated shrinking/widening kernel comparisons, 10 combined energy tests.
+Boundary-cell transfer: 100 rational translated cell extrema tests; endpoint masses included in the argument.
+Geometric-remainder identity and square evaluation bound: 220 exact rational binomial-kernel tests (orders 1–11).
+Exterior envelope: 392 actual angular-grid checks, plus boundary-cell integral and dyadic group counts on 28 translated intervals.
+Joint two-ended projection audit: 80 exact-kernel envelope comparisons to roundoff, with three simultaneous interior zero conditions.

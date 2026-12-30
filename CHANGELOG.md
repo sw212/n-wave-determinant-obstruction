@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.35 — 30 December 2026
+
+- Added §§86–87. The occupied positive favorable gaps obey a summable exponential budget, and local lower counts have logarithmic boundary costs O(log T log(2+L)). No bounded-gap, sharpness or local upper-count claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.34 — 30 December 2026
 
 - Added §85. Successive sufficiently high occupied favorable spectral atoms have gaps bounded by 2 log s + 3 log log s + O(1). Local lower counts approach the full-line mean density on windows much longer than log X. No bounded-gap, local upper count or sharpness claim.
