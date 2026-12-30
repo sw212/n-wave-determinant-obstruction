@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.32 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.33 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.32.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.32.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.33.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.33.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -67,6 +67,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Second plateau and third-tone onset (§82).** The adverse half-line cone has an exact second plateau, preceded by depinning of the cap tone and followed by a third-tone onset. Explicit continuous certificates distinguish both events. On the favorable side, the norm-closure optimum requires unbounded positive mass. These are one-sided cone results, not a combined physical RMS theorem.
 
 **Favorable spectral measure (§83).** The favorable half-line projection has a unique positive locally finite discrete spectral measure, with infinite mass. The proof gives quantitative annular spectral mass, finite approximation mass and distinct-tone lower bounds, and a missing-band obstruction. These are one-sided cone results, not a combined physical RMS theorem.
+
+**Favorable spectral density (§84).** The full-line positive spectral representation is unique. The favorable occupied positive frequencies have an exact asymptotic counting density, and quantitative approximation lower bounds give an inverse-square tone requirement and a stronger spectral cutoff obstruction. These are cone results, not a combined physical RMS theorem.
 
 ## What the proof tests
 
@@ -193,6 +195,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[favorable_contact_density.py](verification/favorable_contact_density.py) and [reference output](verification/favorable-contact-density-reference.log) give the finite diagnostics for §84.
+
 [favorable_spectrum.py](verification/favorable_spectrum.py) and [reference output](verification/favorable-spectrum-reference.log) give the finite diagnostics for §83.
 
 [contact_cycle.py](verification/contact_cycle.py) and [reference output](verification/contact-cycle-reference.log) give the finite diagnostics for §82.
@@ -245,8 +249,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.32.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.32.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.33.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.33.tex
 ```
 
 ## Contributions and review
@@ -255,4 +259,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.32, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.32).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.33, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.33).

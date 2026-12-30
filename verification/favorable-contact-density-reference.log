@@ -1,0 +1,6 @@
+Projected Shannon tests: nine finite spans, 18 real evaluation zeros, 63 direct time-inversion checks, 1440 far-tail bound checks.
+Full-line contact isolation: 12 exact finite-frequency recovery fixtures, including six absent tones.
+Weighted missing masks: 15 positive finite-bin dual checks on one, two or three disjoint intervals.
+Asymptotic constants: density 0.159154943, sqrt(n)-error lower 0.112539540, upper-cap lower 0.564189584.
+Independent nonlattice cardinal replay: 48 two-/four-fold spline-transform and signed mass-isolation checks (Simpson on 4,096 subintervals).
+Independent boundary-cell leakage: 45 offset/scale fixtures; far infinite tails closed by the integral test.

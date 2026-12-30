@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.33 — 30 December 2026
+
+- Added §84. The full-line positive spectral representation is unique. The favorable occupied positive frequencies have an exact asymptotic counting density, and quantitative approximation lower bounds give an inverse-square tone requirement and a stronger spectral cutoff obstruction. These are cone results, not a combined physical RMS theorem.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.32 — 30 December 2026
 
 - Added §83. The favorable half-line projection has a unique positive locally finite discrete spectral measure, with infinite mass. The proof gives quantitative annular spectral mass, finite approximation mass and distinct-tone lower bounds, and a missing-band obstruction. These are one-sided cone results, not a combined physical RMS theorem.
