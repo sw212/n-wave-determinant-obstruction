@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.21 — 30 December 2026
+
+- Added §72. Necessary phase-sensitive moment budgets for trimmed positive endpoints. All-zero sampling, fixed endpoint before asymptotics; no intrinsic SAC selector or additional determinant site-count claim.
+- Updated cumulative manuscript and deterministic verification; earlier immutable releases remain unchanged.
+
 ## v0.1.20 — 30 December 2026
 
 - Added §§70–71. Uniform budget obstructions for optimized trimmed positive endpoints. All-zero sampling, fixed endpoint before asymptotics; no intrinsic SAC selector or additional determinant site-count claim.

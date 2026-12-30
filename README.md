@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.20 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.21 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.20.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.20.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.21.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.21.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -43,6 +43,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Optimized trimmed positive endpoints (§§68–69).** For a symmetric displaced atomic pair with possible atomless background, the infimum of the limiting trimmed mean-square error over positive endpoints (without common mass or moment bounds) vanishes through half retention and is positive above half for nonzero time. An explicit quantile integral gives the exact value for every retained proportion below one, with a separate positive-Fourier-coefficient projection at full retention. For a mixed input with an atomless mass reservoir, the zero infimum below half persists at sufficiently small nonzero time even with exact original mass and cosh moment and individually compact endpoints. Each fixed admissible endpoint still has positive trimmed error. No simple-only constructive bound or common compact support is asserted.
 
 **Uniform budget obstructions (§§70–71).** For the symmetric displaced atomic-pair model, a common mass and exponential-moment budget forces necessary absolute Fourier coefficient sums whenever the optimized trimmed error vanishes. Pure pairs with original mass and cosh budget therefore have a strictly positive optimized residual at every nonzero time and every positive retained proportion. A common compact endpoint support and mass bound rules out the zero infimum also for mixed inputs. Under a mass cap alone an explicit negative-coefficient estimate forces a strictly positive error at half retention and in a cap-dependent interval below it. The unrestricted all-sample optimum jumps above its left limit at every nonzero time. No constructive simple-only sampling result is asserted.
+
+**Phase-sensitive moment budgets (§72).** For a displaced symmetric atomic pair in the all-positive-zero, fixed-endpoint-first trimming limit, reflected phase orbits force sharper moment budgets whenever the optimized error vanishes below half retention. Negative real Fourier modes pay a factor L and imaginary modes pay its square root, where L=max(1,2κ/(1−2κ)). The resulting seven-mode small-time bound excludes a budget-dependent near-half region. These are necessary conditions under a common mass and cosh cap, not a matching construction or finite-height estimate.
 
 ## What the proof tests
 
@@ -169,6 +171,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[trimmed_phase_moment_budget.py](verification/trimmed_phase_moment_budget.py) and [reference output](verification/trimmed-phase-moment-budget-reference.log) check finite identities for §72.
+
 [trimmed_budget_obstructions.py](verification/trimmed_budget_obstructions.py) and [reference output](verification/trimmed-budget-obstructions-reference.log) check finite identities for §§70–71.
 
 [trimmed_positive_endpoints.py](verification/trimmed_positive_endpoints.py) and [reference output](verification/trimmed-positive-endpoints-reference.log) check finite identities for §§68–69.
@@ -197,8 +201,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.20.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.20.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.21.tex
+pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.21.tex
 ```
 
 ## Contributions and review
@@ -207,4 +211,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.20, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.20).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.21, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.21).
