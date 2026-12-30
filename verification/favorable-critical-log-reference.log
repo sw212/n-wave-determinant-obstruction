@@ -1,0 +1,6 @@
+2400 exact excess-cell comparison inequalities.
+675 endpoint/open-window waiting-time equivalences.
+438 sparse-tile width, empty-start, and exponential budget comparisons.
+Method barrier only: these synthetic atoms are not an optimizer or a spectral representation.
+1368 rational normalized-cell integrand majorants; 17 integral normalization recurrences.
+15060 cross-period and cross-block fixed-span comparisons.

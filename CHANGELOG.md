@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.38 — 30 December 2026
+
+- Added §90. At the exact logarithmic waiting-time threshold, almost all starts in logarithmic measure have an occupied contact; fixed-k span budgets yield log x+2k loglog x thresholds and a method-sharp synthetic comparison. No sharpness for the actual spectrum.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.37 — 30 December 2026
 
 - Added §89. Outside a set of starting positions of finite logarithmic measure, positive windows of length at least (1+epsilon) log x contain a positive proportional number of occupied favorable atoms; dyadic exceptional-measure bounds are quantitative. No uniform all-start result.
