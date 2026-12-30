@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.34 — 30 December 2026
+
+- Added §85. Successive sufficiently high occupied favorable spectral atoms have gaps bounded by 2 log s + 3 log log s + O(1). Local lower counts approach the full-line mean density on windows much longer than log X. No bounded-gap, local upper count or sharpness claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.33 — 30 December 2026
 
 - Added §84. The full-line positive spectral representation is unique. The favorable occupied positive frequencies have an exact asymptotic counting density, and quantitative approximation lower bounds give an inverse-square tone requirement and a stronger spectral cutoff obstruction. These are cone results, not a combined physical RMS theorem.

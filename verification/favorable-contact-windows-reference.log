@@ -1,0 +1,8 @@
+Kaiser/sphere transform: 84 independent scalar I0 time integrals against the entire frequency window, including both sides of the removable cutoff.
+Periodized evaluation bound: 15 complex fixtures with partial sums over 3,601 exact samples and explicit analytic tails.
+Mesoscopic design: 300 cardinal values, 240 exterior leakage checks, with actual integer rounding and varying intervals.
+Gap window: 6 central-mass integrations and 1320 exterior square-envelope checks.
+Analytical targets, not fitted outputs: gap <= 2 log s + 3 log log s + O(1); local lower density 1/(2*pi) on L/log X -> infinity.
+Independent sphere transform: 272 exact mixed Taylor coefficient identities in squared frequency and width.
+Independent notched span: 30 evaluation bounds from time-domain convolution Grams, including B=1/2 and nonorthogonal translates.
+Independent alias boundary tests: 33 exact rational partition/periodizations including arbitrary translated origins.
