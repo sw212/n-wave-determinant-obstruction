@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.18 — 30 December 2026
+
+- Added §§66–67. Positive-proportion robust atomic signature and compact-endpoint finite-sample estimates. No intrinsic SAC selector or additional determinant site-count claim.
+- Updated cumulative manuscript and deterministic verification; earlier immutable releases remain unchanged.
+
 ## v0.1.17 — 30 December 2026
 
 - Added §§63–65. All-time atomic rigidity and finite-sample lower bounds on the actual simple critical-line spectrum. No intrinsic SAC selector or additional determinant site-count claim.
