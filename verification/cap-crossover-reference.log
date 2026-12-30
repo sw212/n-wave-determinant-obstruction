@@ -1,0 +1,19 @@
+alpha ≈ 2.331122370414; two-tone onset at 2 alpha ≈ 4.662244740829
+exact one-tone plateau distance ≈ 0.689157736645
+alpha enclosed by rational Taylor signs: 1
+arbitrary positive tail profile obeys the gain upper bound: 215
+breakpoint at exactly twice the universal frequency: 1
+endpoint optimum against interior positive competitors: 960
+one finite tone satisfies all sampled polar inequalities: 1600
+orthogonal odd-frequency tail gain lower certificate: 8
+physical cap lift recovers finite slow Gram: 160
+residual identity across the exact plateau: 480
+second atom strictly beats the global best one atom: 120
+tail Fejer local square mass and norm bounds: 215
+translated boundary profile respects moving physical cap: 2400
+Total: 6160
+direct quadrature residual with midpoint curvature bound: 27
+edge profile exact residual moment and support: 10
+positive two-tone reweighting verifies stronger gain: 4
+Additional audit checks: 41
+Combined checks: 6201
