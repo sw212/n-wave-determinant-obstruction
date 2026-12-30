@@ -1,0 +1,5 @@
+Atomic convolution-exponential series / evenness checks: 60
+Uniform strip suppression on rich intervals, finite fixtures: 99
+Exact finite exponential recurrences, including coinciding roots: 125
+Separated-frequency triangular Gram row tests: 30
+Clustered synthetic fits (through 1e-13 spacing), positive margin and residual < 1e-95: 6

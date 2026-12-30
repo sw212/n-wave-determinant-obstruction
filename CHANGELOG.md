@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.17 — 30 December 2026
+
+- Added §§63–65. All-time atomic rigidity and finite-sample lower bounds on the actual simple critical-line spectrum. No intrinsic SAC selector or additional determinant site-count claim.
+- New deterministic verification and updated cumulative manuscript. Earlier immutable releases remain unchanged.
+
 ## v0.1.16 — 30 December 2026
 
 - Added §§61–62. Exponential finite-node detection and inverse-variance escape for actual simple critical-line spectra. No intrinsic SAC selector or additional determinant site-count claim.
