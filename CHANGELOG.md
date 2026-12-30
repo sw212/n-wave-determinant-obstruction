@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.25 — 30 December 2026
+
+- Added §76. For the specified mixed input, sufficiently small fixed nonzero time and fixed retention between one half and one, observation-height-dependent endpoints with exact original mass and cosh moment achieve the sharp common-support radius scale. This contrasts with the positive floor for fixed endpoints when optimization follows the large-height limit. The lower bound survives adaptive refitting at every positive retained fraction and positive-density selected simple ordinates relative to all zeros; the upper works on the full upper-half-height window, not the entire prefix at full retention.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.24 — 30 December 2026
 
 - Added §75. Sharp logarithmic support-radius scale for trimmed mixed endpoints. All-zero sampling with fixed endpoint before asymptotics; exact original mass and exponential moment; no finite-height or simple-zero claim.

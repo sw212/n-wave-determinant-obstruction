@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.24 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.25 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.24.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.24.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.25.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.25.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -51,6 +51,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Independent cell and slit scales (§74).** For the specified mixed input and exact original endpoint budgets, independently choosing signed-cell and central-slit scales improves the constructive critical discarded gap upper bound to a constant times squared time times a single logarithm. The quadratic lower bound remains, and the logarithm is necessary within the specified uniformly smoothed Rudin–Shapiro signed-cell coefficientwise repair family only.
 
 **Common support radius (§75).** For fixed nonzero time and positive retained fraction, a common compact support radius R forces a limiting trimmed RMS floor exp[-C(R+1) log(e+R)]. In the strict-budget constructive range the matching exp[-c R log R] upper bound gives an optimal radius of order log(1/epsilon)/loglog(1/epsilon).
+
+**Observation-height-dependent endpoints (§76).** For the specified mixed input, sufficiently small fixed nonzero time and fixed retention between one half and one, observation-height-dependent endpoints with exact original mass and cosh moment achieve the sharp common-support radius scale. This contrasts with the positive floor for fixed endpoints when optimization follows the large-height limit. The lower bound survives adaptive refitting at every positive retained fraction and positive-density selected simple ordinates relative to all zeros; the upper works on the full upper-half-height window, not the entire prefix at full retention.
 
 ## What the proof tests
 
@@ -177,6 +179,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[trimmed_moving_endpoints.py](verification/trimmed_moving_endpoints.py) and [reference output](verification/trimmed-moving-endpoints-reference.log) give the fresh finite diagnostics for §76.
+
 [trimmed_common_radius.py](verification/trimmed_common_radius.py) and [reference output](verification/trimmed-common-radius-reference.log) check finite identities for §75.
 
 [trimmed_independent_cell_scale.py](verification/trimmed_independent_cell_scale.py) and [reference output](verification/trimmed-independent-cell-scale-reference.log) check finite identities for §74.
@@ -213,8 +217,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.24.tex
-pdflatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.24.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.25.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.25.tex
 ```
 
 ## Contributions and review
@@ -223,4 +227,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.24, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.24).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.25, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.25).
