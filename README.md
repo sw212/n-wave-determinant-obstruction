@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.26 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.27 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.26.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.26.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.27.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.27.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -55,6 +55,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Observation-height-dependent endpoints (§76).** For the specified mixed input, sufficiently small fixed nonzero time and fixed retention between one half and one, observation-height-dependent endpoints with exact original mass and cosh moment achieve the sharp common-support radius scale. This contrasts with the positive floor for fixed endpoints when optimization follows the large-height limit. The lower bound survives adaptive refitting at every positive retained fraction and positive-density selected simple ordinates relative to all zeros; the upper works on the full upper-half-height window, not the entire prefix at full retention.
 
 **Adaptive critical deletion (§77).** For the specified mixed input, sufficiently small fixed nonzero normalized time v=up, the limiting inferior and superior of full-prefix adaptive RMS have sharp order |v|, even without a common compact support cap under the exact cosh budget. Vanishing adaptive RMS as the support radius grows requires and allows a deleted proportion of order |v|. This distinguishes the adaptive critical threshold from the fixed-endpoint-before-height threshold.
+
+**Logarithmic-height full-prefix error (§78).** For the specified mixed input, logarithmic-height weights 1/[gamma log(gamma/(2 pi))] give an exact adaptive untrimmed RMS limit (including multiplicities), the same as a fixed positive endpoint with the original exact mass and cosh budget. The uncapped small-time coefficient is p sqrt(3/8). This does not assert the ordinary count-weighted coefficient or a simple-only/trimmed law.
 
 ## What the proof tests
 
@@ -181,6 +183,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[logarithmic_prefix.py](verification/logarithmic_prefix.py) and [reference output](verification/logarithmic-prefix-reference.log) give the finite diagnostics for §78.
+
 [trimmed_critical_deletion.py](verification/trimmed_critical_deletion.py) and [reference output](verification/trimmed-critical-deletion-reference.log) give the finite diagnostics for §77.
 
 [trimmed_moving_endpoints.py](verification/trimmed_moving_endpoints.py) and [reference output](verification/trimmed-moving-endpoints-reference.log) give the fresh finite diagnostics for §76.
@@ -221,8 +225,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.26.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.26.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.27.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.27.tex
 ```
 
 ## Contributions and review
@@ -231,4 +235,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.26, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.26).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.27, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.27).

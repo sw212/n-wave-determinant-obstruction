@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.27 — 30 December 2026
+
+- Added §78. For the specified mixed input, logarithmic-height weights 1/[gamma log(gamma/(2 pi))] give an exact adaptive untrimmed RMS limit (including multiplicities), the same as a fixed positive endpoint with the original exact mass and cosh budget. The uncapped small-time coefficient is p sqrt(3/8). This does not assert the ordinary count-weighted coefficient or a simple-only/trimmed law.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.26 — 30 December 2026
 
 - Added §77. For the specified mixed input, sufficiently small fixed nonzero normalized time v=up, the limiting inferior and superior of full-prefix adaptive RMS have sharp order |v|, even without a common compact support cap under the exact cosh budget. Vanishing adaptive RMS as the support radius grows requires and allows a deleted proportion of order |v|. This distinguishes the adaptive critical threshold from the fixed-endpoint-before-height threshold.
