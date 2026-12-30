@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.36 — 30 December 2026
+
+- Added §88. Every positive window ending at T of length at least (2+epsilon) log T has a positive proportional count of occupied favorable atoms, with an additional summable exponential span budget for fixed interior occupancy. No sharpness or full local density claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.35 — 30 December 2026
 
 - Added §§86–87. The occupied positive favorable gaps obey a summable exponential budget, and local lower counts have logarithmic boundary costs O(log T log(2+L)). No bounded-gap, sharpness or local upper-count claim.

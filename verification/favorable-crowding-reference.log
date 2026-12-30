@@ -1,0 +1,6 @@
+Exact extremal norm audit: 252 rational root sets (including all roots coincident).
+Localized notch tests: 81 integrated central masses and 1215 exterior envelopes.
+Entropy margin near the logarithmic threshold: 6 values, epsilon=0.0001 through 10.
+351 independent exact lower-moment identities; 27 norm and 27 leading-coefficient identities.
+171 open spans have exact interior count and disjoint color interiors, including consecutive shared endpoints.
+305 log-domain comparisons at and above h=4(k+1), k=0 through 60.
