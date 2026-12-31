@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.59 — 31 December 2026
+
+- Added §§114–116. Refined selector entropy bounds, actual reflected endpoint phase-speed control at nonzero limiting radius, and signed annular-mass estimates, within the stated filter and stationarity hypotheses. No saturation or all-scale cancellation claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.58 — 31 December 2026
 
 - Added §§112–113. For the actual favorable projection, the exceptional logarithmic length is O(1+log log S) at fixed supercritical filter and O((1+log log S)^2) uniformly for moving bounded exponents, with the stated power thresholds. The synthetic growth diagnostic is not sharpness for the actual signed phase or an all-scale cancellation claim.
