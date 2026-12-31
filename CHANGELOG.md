@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.48 — 31 December 2026
+
+- Added §101. Exact resolvent-weighted endpoint circle for the actual favorable projection, with boundary atom correction and normalized imaginary-moment bounds; no hard-cut convergence claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.47 — 31 December 2026
 
 - Added §100. A bounded-endpoint positive spectrum has logarithmic mass but fails all-height phase balance on sublinear-width bands; this is a method countermodel, not the actual optimal projection.
