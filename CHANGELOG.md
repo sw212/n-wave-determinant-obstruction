@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.46 — 31 December 2026
+
+- Added §99. For the actual favorable half-line projection, mass-weighted first phase balance holds in logarithmic density.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.45 — 31 December 2026
 
 - Added §§97–98. For the actual favorable half-line projection, phase locking is impossible and the mass-weighted first phase moment tends to zero along a sequence of cutoff heights.

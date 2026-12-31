@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.45 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.46 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.45.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.45.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.46.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.46.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -93,6 +93,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Logarithmic scale sharpness (§96).** A bounded-gap synthetic lattice shows that the logarithmic scale in the mesoscopic-window method is sharp from the stated input estimates; this need not be necessary for the actual projection.
 
 **Phase spread and balance (§§97–98).** For the actual favorable half-line projection, phase locking is impossible and the mass-weighted first phase moment tends to zero along a sequence of cutoff heights.
+
+**Logarithmic-density phase balance (§99).** For the actual favorable half-line projection, mass-weighted first phase balance holds in logarithmic density.
 
 ## What the proof tests
 
@@ -223,6 +225,8 @@ bash verification/check.sh
 
 [favorable_phase_balance.py](verification/favorable_phase_balance.py) and [reference output](verification/favorable-phase-balance-reference.log) give the finite diagnostics for §§97–98.
 
+[favorable_logdensity_phase_balance.py](verification/favorable_logdensity_phase_balance.py) and [reference output](verification/favorable-logdensity-phase-balance-reference.log) give the finite diagnostics for §99.
+
 [favorable_adaptive_windows.py](verification/favorable_adaptive_windows.py) and [reference output](verification/favorable-adaptive-windows-reference.log) give the finite diagnostics for §95.
 
 [favorable_clipped_mass.py](verification/favorable_clipped_mass.py) and [reference output](verification/favorable-clipped-mass-reference.log) give the finite diagnostics for §94.
@@ -297,8 +301,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.45.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.45.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.46.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.46.tex
 ```
 
 ## Contributions and review
@@ -307,4 +311,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.45, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.45).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.46, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.46).
