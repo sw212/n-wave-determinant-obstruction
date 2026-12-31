@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.60 — 31 December 2026
+
+- Added §§117–119. For the actual favorable projection, the endpoint radius is an aperture derivative. Contact coercivity yields a positive weighted square-cell moment and finite total forward angular variation whenever the radius is positive. Backward winding remains undecided.
+- The new derivations and checks were reconstructed independently from v0.1.59; not a replay of the missing candidate. Earlier immutable editions unchanged.
+
 ## v0.1.59 — 31 December 2026
 
 - Added §§114–116. Refined selector entropy bounds, actual reflected endpoint phase-speed control at nonzero limiting radius, and signed annular-mass estimates, within the stated filter and stationarity hypotheses. No saturation or all-scale cancellation claim.

@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.59 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.60 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.59.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.59.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -121,6 +121,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Exceptional logarithmic length (§§112–113).** For the actual favorable projection, the exceptional logarithmic length is O(1+log log S) at fixed supercritical filter and O((1+log log S)^2) uniformly for moving bounded exponents, with the stated power thresholds. The synthetic growth diagnostic is not sharpness for the actual signed phase or an all-scale cancellation claim.
 
 **Selector entropy, phase speed and annular mass (§§114–116).** Refined selector entropy bounds, actual reflected endpoint phase-speed control at nonzero limiting radius, and signed annular-mass estimates, within the stated filter and stationarity hypotheses. No saturation or all-scale cancellation claim.
+
+**Aperture derivative and one-sided winding (§§117–119).** For the actual favorable projection, the endpoint radius is an aperture derivative. Contact coercivity yields a positive weighted square-cell moment and finite total forward angular variation whenever the radius is positive. Backward winding remains undecided.
 
 ## What the proof tests
 
@@ -253,6 +255,8 @@ bash verification/check.sh
 
 [favorable_logdensity_phase_balance.py](verification/favorable_logdensity_phase_balance.py) and [reference output](verification/favorable-logdensity-phase-balance-reference.log) give the finite diagnostics for §99.
 
+[favorable_weighted_stationarity.py](verification/favorable_weighted_stationarity.py) and [reference output](verification/favorable-weighted-stationarity-reference.log) record the finite diagnostics for §§117–119.
+
 [favorable_selector_speed_annular.py](verification/favorable_selector_speed_annular.py) and [reference output](verification/favorable-selector-speed-annular-reference.log) give the finite diagnostics for §§114–116.
 
 [favorable_exceptional_length.py](verification/favorable_exceptional_length.py) and [reference output](verification/favorable-exceptional-length-reference.log) give the finite diagnostics for §§112–113.
@@ -353,8 +357,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.59.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.59.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.60.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.60.tex
 ```
 
 ## Contributions and review
@@ -363,4 +367,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.59, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.59).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.60, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.60).
