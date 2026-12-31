@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.40 — 31 December 2026
+
+- Added §92. One finite-logarithmic-measure exceptional set controls all occupied-frequency waiting orders, including growing and adaptively selected orders.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.39 — 30 December 2026
 
 - Added §91. Quantitative occupied-contact counts just above the critical logarithm, with method-sharp clustered synthetic comparisons for fixed-order span budgets. No sharpness for the actual favorable spectrum.

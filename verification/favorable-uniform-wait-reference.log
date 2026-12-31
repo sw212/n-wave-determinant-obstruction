@@ -1,0 +1,5 @@
+9090 exact normalized logarithmic-derivative lower bounds.
+9600 uniform budget and exponential cell comparisons.
+50 all-order exterior boundary comparisons; no actual atom locations simulated.
+5760 same-color disjoint spans; 69120 strict-future cell and independent transfer checks.
+140 independent monotone implicit inversions across small through super-height orders.
