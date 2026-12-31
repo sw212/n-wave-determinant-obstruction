@@ -1,0 +1,2 @@
+20 saddle and damped-layer checks; 30 dimensionless burst-radius calibrations. No actual failure sequence is asserted.
+Independent audit: 96 endpoint/atomic layer integrals, 480 rotated recovery-ray damping inequalities, 24 Abel-sine tails over varying lower endpoints.

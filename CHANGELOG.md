@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.57 — 31 December 2026
+
+- Added §111. On a sequence of nonvanishing normalized cancellation defect, the forced critical square-root tail coefficient can grow at an explicit logarithmic-mass rate under the stated parameters. This is a necessary mass-growth obstruction, not unconditional all-scale normalized cancellation.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.56 — 31 December 2026
 
 - Added §110. For each fixed supercritical power, subcritical stretched-exponential tail weights and critical square-root exponential weights with arbitrary fixed coefficient give stronger all-scale numerator bounds and necessary remote mass growth for cancellation failure. Unconditional all-scale normalized cancellation is not claimed.
