@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.52 — 31 December 2026
+
+- Added §106. A single set of scales of lower logarithmic density at least one half gives normalized cancellation uniformly on every fixed compact stretched-exponent interval starting at one half; sharpness pertains only to the positive mass comparison.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.51 — 31 December 2026
 
 - Added §105. Mass-sensitive supercritical numerator bounds, conditional fixed-exponent cancellation and a sharper unconditional near-critical window.
