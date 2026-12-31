@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.49 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.50 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.49.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.49.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.50.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.50.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -101,6 +101,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Actual projection resolvent balance (§101).** Exact resolvent-weighted endpoint circle for the actual favorable projection, with boundary atom correction and normalized imaginary-moment bounds; no hard-cut convergence claim.
 
 **Stretched and critical filter balance (§§102–103).** Stretched-exponential endpoint balance for the actual favorable projection, including the critical half-power filter; no hard-cut convergence claim.
+
+**Supercritical filter window (§104).** Every-scale normalized cancellation in the shrinking supercritical stretched-exponential window; no fixed-supercritical normalized claim.
 
 ## What the proof tests
 
@@ -233,6 +235,8 @@ bash verification/check.sh
 
 [favorable_logdensity_phase_balance.py](verification/favorable_logdensity_phase_balance.py) and [reference output](verification/favorable-logdensity-phase-balance-reference.log) give the finite diagnostics for §99.
 
+[favorable_supercritical_filter.py](verification/favorable_supercritical_filter.py) and [reference output](verification/favorable-supercritical-filter-reference.log) give the finite diagnostics for §104.
+
 [favorable_stretched_filter.py](verification/favorable_stretched_filter.py) and [reference output](verification/favorable-stretched-filter-reference.log) give the finite diagnostics for §§102–103.
 
 [favorable_resolvent_balance.py](verification/favorable_resolvent_balance.py) and [reference output](verification/favorable-resolvent-balance-reference.log) give the finite diagnostics for §101.
@@ -313,8 +317,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.49.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.49.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.50.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.50.tex
 ```
 
 ## Contributions and review
@@ -323,4 +327,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.49, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.49).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.50, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.50).

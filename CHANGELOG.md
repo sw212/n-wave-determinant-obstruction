@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.50 — 31 December 2026
+
+- Added §104. Every-scale normalized cancellation in the shrinking supercritical stretched-exponential window; no fixed-supercritical normalized claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.49 — 31 December 2026
 
 - Added §§102–103. Stretched-exponential endpoint balance for the actual favorable projection, including the critical half-power filter; no hard-cut convergence claim.
