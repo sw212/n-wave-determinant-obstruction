@@ -1,0 +1,4 @@
+690 span-envelope checks across both order regimes and scales.
+47538 exact cross-tile spans, packet counts and endpoint-index checks.
+9448 rounded observation-order lower bounds with finite safety margin.
+94006 additional exact unequal-period spans, including multiple long packets.
