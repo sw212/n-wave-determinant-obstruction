@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.43 — 31 December 2026
+
+- Added §95. The actual favorable projection has simultaneous adaptive mesoscopic counts and clipped lower weights at typical Lebesgue and occupied-atom starts.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.42 — 31 December 2026
 
 - Added §94. The positive occupied atoms of the actual favorable projection satisfy a clipped annular mass lower bound and a density-one normalized lower weight bound.
