@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.55 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.56 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.55.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.55.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.56.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.56.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -113,6 +113,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Quantitative density-one law (§108).** On a single set of logarithmic density one, normalized phase cancellation is at most (log M)^(-1/70), uniformly over every positive stretched exponent and the hard cutoff. Neither an all-scale nor polynomial-in-M estimate.
 
 **Higher-resolvent tail test (§109).** For each fixed supercritical power and each fixed positive integer resolvent weight order, the actual signed numerator has an all-scale sublinear bound in the weighted mass, giving necessary remote tail growth for a failure of normalized cancellation. Unconditional all-scale normalized cancellation is not claimed.
+
+**Exponentially damped tail test (§110).** For each fixed supercritical power, subcritical stretched-exponential tail weights and critical square-root exponential weights with arbitrary fixed coefficient give stronger all-scale numerator bounds and necessary remote mass growth for cancellation failure. Unconditional all-scale normalized cancellation is not claimed.
 
 ## What the proof tests
 
@@ -245,6 +247,8 @@ bash verification/check.sh
 
 [favorable_logdensity_phase_balance.py](verification/favorable_logdensity_phase_balance.py) and [reference output](verification/favorable-logdensity-phase-balance-reference.log) give the finite diagnostics for §99.
 
+[favorable_damped_tail.py](verification/favorable_damped_tail.py) and [reference output](verification/favorable-damped-tail-reference.log) give the finite diagnostics for §110.
+
 [favorable_higher_resolvent_tail.py](verification/favorable_higher_resolvent_tail.py) and [reference output](verification/favorable-higher-resolvent-tail-reference.log) give the finite diagnostics for §109.
 
 [favorable_density_one_quantitative.py](verification/favorable_density_one_quantitative.py) and [reference output](verification/favorable-density-one-quantitative-reference.log) give the finite diagnostics for §108.
@@ -337,8 +341,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.55.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.55.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.56.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.56.tex
 ```
 
 ## Contributions and review
@@ -347,4 +351,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.55, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.55).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.56, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.56).

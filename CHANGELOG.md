@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.56 — 31 December 2026
+
+- Added §110. For each fixed supercritical power, subcritical stretched-exponential tail weights and critical square-root exponential weights with arbitrary fixed coefficient give stronger all-scale numerator bounds and necessary remote mass growth for cancellation failure. Unconditional all-scale normalized cancellation is not claimed.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.55 — 31 December 2026
 
 - Added §109. For each fixed supercritical power and each fixed positive integer resolvent weight order, the actual signed numerator has an all-scale sublinear bound in the weighted mass, giving necessary remote tail growth for a failure of normalized cancellation. Unconditional all-scale normalized cancellation is not claimed.
