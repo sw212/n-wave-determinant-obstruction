@@ -1,0 +1,10 @@
+250 synthetic finite spectra; 1000 domain/kernel checks; max error < 1e-10.
+8 low sites: synthetic cross force/tail reciprocal mass = 1.671324.
+32 low sites: synthetic cross force/tail reciprocal mass = 2.131497.
+128 low sites: synthetic cross force/tail reciprocal mass = 2.577682.
+512 low sites: synthetic cross force/tail reciprocal mass = 3.020193.
+320 exact-tone compression and quadratic perturbation comparisons.
+4500 weighted circular-arc lower bounds, including variable centers and widths.
+Three direct localized endpoint Fourier-transform pairings.
+882 signed derivative diagnostics (including zero and near resonance).
+400 finite dyadic suffix-maximum tests.
