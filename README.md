@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.52 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.53 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.52.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.52.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.53.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.53.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -107,6 +107,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Mass-sensitive stretched filter (§105).** Mass-sensitive supercritical numerator bounds, conditional fixed-exponent cancellation and a sharper unconditional near-critical window.
 
 **Common spectral scales (§106).** A single set of scales of lower logarithmic density at least one half gives normalized cancellation uniformly on every fixed compact stretched-exponent interval starting at one half; sharpness pertains only to the positive mass comparison.
+
+**Density-one uniform law (§107).** A common set of scales of logarithmic density one gives normalized phase cancellation uniformly over every positive stretched exponent, including arbitrary moving exponents and the hard cutoff. Qualitative convergence, not an all-scale bound.
 
 ## What the proof tests
 
@@ -239,6 +241,8 @@ bash verification/check.sh
 
 [favorable_logdensity_phase_balance.py](verification/favorable_logdensity_phase_balance.py) and [reference output](verification/favorable-logdensity-phase-balance-reference.log) give the finite diagnostics for §99.
 
+[favorable_density_one_uniform.py](verification/favorable_density_one_uniform.py) and [reference output](verification/favorable-density-one-uniform-reference.log) give the finite diagnostics for §107.
+
 [favorable_common_scales.py](verification/favorable_common_scales.py) and [reference output](verification/favorable-common-scales-reference.log) give the finite diagnostics for §106.
 
 [favorable_mass_adaptive_filter.py](verification/favorable_mass_adaptive_filter.py) and [reference output](verification/favorable-mass-adaptive-filter-reference.log) give the finite diagnostics for §105.
@@ -325,8 +329,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.52.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.52.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.53.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.53.tex
 ```
 
 ## Contributions and review
@@ -335,4 +339,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.52, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.52).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.53, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.53).

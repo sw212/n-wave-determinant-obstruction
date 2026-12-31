@@ -1,0 +1,3 @@
+Six signed-mixture variation checks, 18 compactified thin-band comparisons, and four exact boundary-atom mass checks.
+These are transfer-mechanism diagnostics, not observations of the actual optimizer or a proof of all-height cancellation.
+864 exact translated-annulus atom tests, including signed, zero, and positive support endpoints.
