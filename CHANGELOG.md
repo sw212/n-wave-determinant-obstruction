@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.58 — 31 December 2026
+
+- Added §§112–113. For the actual favorable projection, the exceptional logarithmic length is O(1+log log S) at fixed supercritical filter and O((1+log log S)^2) uniformly for moving bounded exponents, with the stated power thresholds. The synthetic growth diagnostic is not sharpness for the actual signed phase or an all-scale cancellation claim.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.57 — 31 December 2026
 
 - Added §111. On a sequence of nonvanishing normalized cancellation defect, the forced critical square-root tail coefficient can grow at an explicit logarithmic-mass rate under the stated parameters. This is a necessary mass-growth obstruction, not unconditional all-scale normalized cancellation.
