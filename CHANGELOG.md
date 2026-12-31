@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.54 — 31 December 2026
+
+- Added §108. On a single set of logarithmic density one, normalized phase cancellation is at most (log M)^(-1/70), uniformly over every positive stretched exponent and the hard cutoff. Neither an all-scale nor polynomial-in-M estimate.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.53 — 31 December 2026
 
 - Added §107. A common set of scales of logarithmic density one gives normalized phase cancellation uniformly over every positive stretched exponent, including arbitrary moving exponents and the hard cutoff. Qualitative convergence, not an all-scale bound.
