@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.44 — 31 December 2026
+
+- Added §96. A bounded-gap synthetic lattice shows that the logarithmic scale in the mesoscopic-window method is sharp from the stated input estimates; this need not be necessary for the actual projection.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.43 — 31 December 2026
 
 - Added §95. The actual favorable projection has simultaneous adaptive mesoscopic counts and clipped lower weights at typical Lebesgue and occupied-atom starts.
