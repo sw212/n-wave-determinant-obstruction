@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.55 — 31 December 2026
+
+- Added §109. For each fixed supercritical power and each fixed positive integer resolvent weight order, the actual signed numerator has an all-scale sublinear bound in the weighted mass, giving necessary remote tail growth for a failure of normalized cancellation. Unconditional all-scale normalized cancellation is not claimed.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.54 — 31 December 2026
 
 - Added §108. On a single set of logarithmic density one, normalized phase cancellation is at most (log M)^(-1/70), uniformly over every positive stretched exponent and the hard cutoff. Neither an all-scale nor polynomial-in-M estimate.
