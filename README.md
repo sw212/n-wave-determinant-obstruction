@@ -1,8 +1,8 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.41 · 30 December 2026**
+**Stefan Welsh · Research draft v0.1.42 · 30 December 2026**
 
-[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.41.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.41.tex) · [Verification](verification) · [Citation](CITATION.cff)
+[Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.42.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.42.tex) · [Verification](verification) · [Citation](CITATION.cff)
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 
@@ -85,6 +85,8 @@ This includes arbitrary jointly smooth position and finite-jet ordered kernels (
 **Uniform waiting budgets (§92).** One finite-logarithmic-measure exceptional set controls all occupied-frequency waiting orders, including growing and adaptively selected orders.
 
 **Growing-order method sharpness (§93).** A synthetic separated sequence shows the exponentially uniform budgets alone cannot improve the growing-order waiting bound. No sharpness is asserted for the actual favorable projection.
+
+**Clipped atomic mass (§94).** The positive occupied atoms of the actual favorable projection satisfy a clipped annular mass lower bound and a density-one normalized lower weight bound.
 
 ## What the proof tests
 
@@ -211,6 +213,8 @@ bash verification/check.sh
 
 [narrow_effective_seams.py](verification/narrow_effective_seams.py) checks exact barycentric identities, divided differences, finite moment Wronskians, wedge slopes, synchronized flows and positivity examples. [Reference output](verification/narrow-effective-seams-reference.log).
 
+[favorable_clipped_mass.py](verification/favorable_clipped_mass.py) and [reference output](verification/favorable-clipped-mass-reference.log) give the finite diagnostics for §94.
+
 [favorable_growing_sharpness.py](verification/favorable_growing_sharpness.py) and [reference output](verification/favorable-growing-sharpness-reference.log) give the finite diagnostics for §93.
 
 [favorable_uniform_wait.py](verification/favorable_uniform_wait.py) and [reference output](verification/favorable-uniform-wait-reference.log) give the finite diagnostics for §92.
@@ -281,8 +285,8 @@ To rebuild the PDF with a full TeX Live installation, run the following from the
 
 ```bash
 cd paper
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.41.tex
-xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.41.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.42.tex
+xelatex -halt-on-error N-Wave-Determinant-Obstruction-v0.1.42.tex
 ```
 
 ## Contributions and review
@@ -291,4 +295,4 @@ Stefan Welsh directed the investigation. OpenAI ChatGPT and Codex agents contrib
 
 ## Citation
 
-Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.41, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.41).
+Welsh, Stefan. *A finite-separability obstruction for the N-wave determinant*. Research draft v0.1.42, 30 December 2026. [Versioned source and verification files](https://github.com/sw212/n-wave-determinant-obstruction/tree/v0.1.42).

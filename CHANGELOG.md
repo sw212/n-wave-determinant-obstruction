@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.42 — 31 December 2026
+
+- Added §94. The positive occupied atoms of the actual favorable projection satisfy a clipped annular mass lower bound and a density-one normalized lower weight bound.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.41 — 31 December 2026
 
 - Added §93. A synthetic separated sequence shows the exponentially uniform budgets alone cannot improve the growing-order waiting bound. No sharpness is asserted for the actual favorable projection.
