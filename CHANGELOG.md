@@ -1,5 +1,10 @@
 # Revision history
 
+## v0.1.47 — 31 December 2026
+
+- Added §100. A bounded-endpoint positive spectrum has logarithmic mass but fails all-height phase balance on sublinear-width bands; this is a method countermodel, not the actual optimal projection.
+- Cumulative manuscript, deterministic verification and manifest updated. Earlier immutable releases unchanged.
+
 ## v0.1.46 — 31 December 2026
 
 - Added §99. For the actual favorable half-line projection, mass-weighted first phase balance holds in logarithmic density.

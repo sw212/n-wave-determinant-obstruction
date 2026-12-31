@@ -1,0 +1,2 @@
+480 direct positive-tone packet/endpoint estimates; 4800 two-sided harmonic hard-cut checks. No optimization claim.
+7518 exact two-sided hard-cut lattice sums, including endpoint ties; 50 exact log-scale geometric sums.
