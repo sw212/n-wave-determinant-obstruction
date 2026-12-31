@@ -1,0 +1,3 @@
+42 signed full-kernel transforms and 12 mass/variation tests across six exponents, including beta=.49.
+9 conditional transfer kernels, 18 damped envelope checks, and 4 complex finite-spectrum replays passed.
+Independent audit: 16 complex Stieltjes transforms, six total-variation calibrations and 15 dual-integral Abel replays.
