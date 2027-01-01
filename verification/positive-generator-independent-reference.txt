@@ -1,0 +1,2 @@
+3640 exact periodized histogram comparisons; 5350 signed gap-charge elimination checks.
+Independent rational arctangent enclosures confirm both constants and the strict test c_ell < ell.

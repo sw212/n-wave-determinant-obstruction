@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.72 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.73 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.73: A uniform obstruction for nonnegative generators
+
+[Companion PDF](paper/Positive-Generator-Method-Barrier-v0.1.73.pdf) · [TeX](paper/Positive-Generator-Method-Barrier-v0.1.73.tex) · [Markdown](paper/Positive-Generator-Method-Barrier-v0.1.73.md).
+
+Every finite affine-window upper-bound certificate with a nonnegative unit-mass generator has output uniformly greater than 2/(1−π²/72). The one-lattice variational bound is sharp exactly for translates of a compact half-cosine; a second lattice and strong L² compactness give a strict, nonquantitative gap for the method. Neither is a lower bound on the actual zeta slope. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.72: Weighted five-site energy and an all-window method barrier
 

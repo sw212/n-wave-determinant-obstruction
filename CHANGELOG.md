@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.73 — 1 January 2027
+
+- Every finite affine-window upper-bound certificate with a nonnegative unit-mass generator has output uniformly greater than 2/(1−π²/72). The one-lattice variational bound is sharp exactly for translates of a compact half-cosine; a second lattice and strong L² compactness give a strict, nonquantitative gap for the method. Neither is a lower bound on the actual zeta slope.
+
 ## v0.1.72 — 1 January 2027
 
 - Under RH, with full signed multiplicities and a fixed nonempty finite erasure set, five-site weights improve the upper double-logarithmic leakage slope from 2.390231400991315 to 2.389446297372029. The lower slope remains 2. A five-configuration witness puts 2.38910 below every five-site affine output; Parseval puts 2.384301309706786 below or at every finite-window output for this fixed cosine kernel. Neither is a lower bound for the actual slope.

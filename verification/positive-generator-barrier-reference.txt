@@ -1,0 +1,1 @@
+1023 exact rational step densities; C via pairwise distance versus integrated CDF, calibrated inequality and both rational constant enclosures PASS.
