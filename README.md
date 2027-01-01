@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.78 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.79 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.79: Eight phase modes in the affine-window method bound
+
+[Companion PDF](paper/Eight-Phase-Modes-v0.1.79.pdf) · [TeX](paper/Eight-Phase-Modes-v0.1.79.tex) · [Markdown](paper/Eight-Phase-Modes-v0.1.79.md).
+
+Every nonnegative affine-window certificate returns at least M19, with 2.3623111147 < M19 < 2.3623111148. The joint eight-mode Gram bound uses midpoint symmetry of the probes without assuming symmetry of the input. The actual arithmetic lower and RH-conditional upper slope bounds remain 2 and 2.389446297372029. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.78: A positive cosine calibration for the two-lattice barrier
 

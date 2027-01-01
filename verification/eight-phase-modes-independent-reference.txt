@@ -1,0 +1,11 @@
+{
+  "centered_probes": 8,
+  "distinct_gram_products": 36,
+  "explicit_floor": "2.362311114762622363092994",
+  "explicit_surplus": "0.0008506130022244554533947719",
+  "nonsymmetric_perturbations": 12,
+  "parity_energy_and_completed_squares_agree_digits": 45,
+  "primal_dual_agree_digits": 45,
+  "quadrature_nodes": 96,
+  "relaxed_optimum": "0.0008506130031988588550223538"
+}

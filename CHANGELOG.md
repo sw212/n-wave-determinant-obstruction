@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.79 — 1 January 2027
+
+- Every nonnegative affine-window certificate returns at least M19, with 2.3623111147 < M19 < 2.3623111148. The joint eight-mode Gram bound uses midpoint symmetry of the probes without assuming symmetry of the input. The actual arithmetic lower and RH-conditional upper slope bounds remain 2 and 2.389446297372029.
+
 ## v0.1.78 — 1 January 2027
 
 - Every nonnegative affine-window certificate has method output at least 2/(1−r−3/819200) > 2.36113520422452. The proof retains the energy in both same-charge lattice tests, calibrates against an explicit cosine, and controls pair spread. The actual RH slope bounds remain 2 and 2.389446297372029.
