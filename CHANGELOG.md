@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.80 — 1 January 2027
+
+- Every nonnegative affine-window certificate returns at least M20, with 2.3624662246 < M20 < 2.3624662247. An explicit continuum Neumann inverse characterizes the entire odd spectral relaxation and gives a computable dual residual bound. The actual arithmetic lower and RH-conditional upper slope bounds remain 2 and 2.389446297372029.
+
 ## v0.1.79 — 1 January 2027
 
 - Every nonnegative affine-window certificate returns at least M19, with 2.3623111147 < M19 < 2.3623111148. The joint eight-mode Gram bound uses midpoint symmetry of the probes without assuming symmetry of the input. The actual arithmetic lower and RH-conditional upper slope bounds remain 2 and 2.389446297372029.

@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.79 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.80 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.80: The complete odd spectral relaxation of the affine-window bound
+
+[Companion PDF](paper/Odd-Spectral-Relaxation-v0.1.80.pdf) · [TeX](paper/Odd-Spectral-Relaxation-v0.1.80.tex) · [Markdown](paper/Odd-Spectral-Relaxation-v0.1.80.md).
+
+Every nonnegative affine-window certificate returns at least M20, with 2.3624662246 < M20 < 2.3624662247. An explicit continuum Neumann inverse characterizes the entire odd spectral relaxation and gives a computable dual residual bound. The actual arithmetic lower and RH-conditional upper slope bounds remain 2 and 2.389446297372029. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.79: Eight phase modes in the affine-window method bound
 

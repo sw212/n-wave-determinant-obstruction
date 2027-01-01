@@ -1,0 +1,2 @@
+Exact Neumann resolvent, 16-mode rational vector; 256 symmetry interval comparisons
+0.00096178531487 < T < 0.00096178531488; 2.3624662246 < M20 < 2.3624662247

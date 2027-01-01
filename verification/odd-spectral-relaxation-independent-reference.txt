@@ -1,0 +1,9 @@
+{
+  "certified_by_separate_rational_check": true,
+  "even_Neumann_modes": 4096,
+  "finite_primal_dual": true,
+  "gram_entries": 256,
+  "mean_ode_and_endpoint_checks": 16,
+  "quadrature_nodes": 192,
+  "tail_probes": 31
+}
