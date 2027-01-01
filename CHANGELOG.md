@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.64 — 1 January 2027
+
+- Under classical RH, for all scalar zeta ordinates counted with multiplicity, the quantitative leakage floor is uniform over data-dependent finite erasure sets, without bounding their heights or multiplicities. With angular half-bandwidth B and at most r distinct erased nodes, the clipped triple logarithm of inverse normalized leakage is bounded by max(B, clipped log log r)+O(1) with an absolute constant. At every fixed B≥4, the clipped triple logarithm equals log log r+o_B(1) as r grows; sharpness in B at fixed r is not established. This is a static sampling result for the full multiplicity-weighted spectrum, not a new conservation theorem.
+
 ## v0.1.63 — 1 January 2027
 
 - For the actual scalar zeta spectrum, classical RH gives a quantitative lower leakage floor at each angular half-bandwidth B after any fixed finite erasure. In the stated normalization, the limsup of the triple natural logarithm of its inverse, divided by B, is at most 1. This is a one-sided conditional sampling result, not a sharp asymptotic, a simple-zero-only statement or a new N-wave conservation theorem.

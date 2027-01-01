@@ -1,0 +1,5 @@
+PASS 630 independent exact grids; 32760 net probes; 615 extremal cell counts.
+PASS 5595 ordered sine factors including 2010 individually capped remote factors.
+PASS 60 logarithmic weight/sinc pairs; 106 positive integral and cosine-margin checks.
+PASS 396 exact dyadic tail probes; 35754 weighted synthetic samples for converse.
+Finite checks only: no numerical assertion about RH, a simple-only subsequence, or sharp bandwidth.

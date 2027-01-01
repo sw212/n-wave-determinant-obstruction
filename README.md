@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.63 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.64 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.64: Moving target leakage under RH
+
+[Companion PDF](paper/RH-Moving-Target-Packet-Leakage-v0.1.64.pdf) · [TeX](paper/RH-Moving-Target-Packet-Leakage-v0.1.64.tex) · [Markdown](paper/RH-Moving-Target-Packet-Leakage-v0.1.64.md).
+
+Under classical RH, for all scalar zeta ordinates counted with multiplicity, the quantitative leakage floor is uniform over data-dependent finite erasure sets, without bounding their heights or multiplicities. With angular half-bandwidth B and at most r distinct erased nodes, the clipped triple logarithm of inverse normalized leakage is bounded by max(B, clipped log log r)+O(1) with an absolute constant. At every fixed B≥4, the clipped triple logarithm equals log log r+o_B(1) as r grows; sharpness in B at fixed r is not established. This is a static sampling result for the full multiplicity-weighted spectrum, not a new conservation theorem. Earlier core and fixed-width companion unchanged. See verification for finite synthetic diagnostics.
 
 ## Companion v0.1.63: Quantitative leakage under RH
 
