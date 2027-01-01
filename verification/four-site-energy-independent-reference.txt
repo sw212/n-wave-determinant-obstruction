@@ -1,0 +1,2 @@
+Independent normalized cosine moments: 4096 closed cells; 3 sites: visited, span leaves, energy leaves = (401, 20, 281)
+Independent normalized cosine moments: 4096 closed cells; 4 sites: visited, span leaves, energy leaves = (6633, 104, 5700)

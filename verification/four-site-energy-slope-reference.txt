@@ -1,0 +1,4 @@
+PASS all closed dyadic boxes for 3 sites: a=3200000/1000000000, b=1/6250, nodes=483, energy leaves=232, span leaves=10, max depth=24.
+PASS all closed dyadic boxes for 4 sites: a=6800000/1000000000, b=1/4000, nodes=9413, energy leaves=4675, span leaves=32, max depth=38.
+PASS 3068 exact ownership and span checks with arbitrary window masks.
+PASS strict ordering of S10 and both block improvements; high-r Cauchy margin is uniform.

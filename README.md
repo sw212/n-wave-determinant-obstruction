@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.70 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.71 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.71: Weighted four-site energy improves the upper double-logarithmic slope
+
+[Companion PDF](paper/RH-Four-Site-Energy-Slope-v0.1.71.pdf) · [TeX](paper/RH-Four-Site-Energy-Slope-v0.1.71.tex) · [Markdown](paper/RH-Four-Site-Energy-Slope-v0.1.71.md).
+
+Conditional on classical RH, all four-site windows in each translated interval pay a certified weighted pair energy or a span cost. For fixed finite nonempty erasures on the full signed real zeta spectrum with multiplicities, the upper double-logarithmic leakage slope decreases from 2.391511494836518 to 2.390231400991315. The lower slope remains 2; no matching limit is claimed. Two independent exact rational certificates cover all closed gap boxes, not just sampled points. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.70: Triple energy improves the upper double-logarithmic slope
 

@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.71 — 1 January 2027
+
+- Conditional on classical RH, all four-site windows in each translated interval pay a certified weighted pair energy or a span cost. For fixed finite nonempty erasures on the full signed real zeta spectrum with multiplicities, the upper double-logarithmic leakage slope decreases from 2.391511494836518 to 2.390231400991315. The lower slope remains 2; no matching limit is claimed. Two independent exact rational certificates cover all closed gap boxes, not just sampled points.
+
 ## v0.1.70 — 1 January 2027
 
 - For every fixed finite nonempty site erasure on the full signed real zeta spectrum, under classical RH, positive triple energy outside the close pairs reduces the upper double-logarithmic slope from 2.391628291216987 to 2.391511494836518. The lower slope remains 2. The triple inequality has an analytic proof and a separate rational interval certificate covering the entire domain. No equality or N-wave dynamical conclusion is claimed.
