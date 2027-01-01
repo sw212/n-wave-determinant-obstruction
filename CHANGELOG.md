@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.74 — 1 January 2027
+
+- Every allowed nonnegative unit-support generator has affine certificate output at least 2/(1−π²/72−1/200000). This gives an explicit margin above the one-lattice method floor via quantitative control of tail overlap, not a new estimate on the actual zeta slope. The actual RH-conditional upper bound remains 2.389446297372029, with lower bound 2.
+
 ## v0.1.73 — 1 January 2027
 
 - Every finite affine-window upper-bound certificate with a nonnegative unit-mass generator has output uniformly greater than 2/(1−π²/72). The one-lattice variational bound is sharp exactly for translates of a compact half-cosine; a second lattice and strong L² compactness give a strict, nonquantitative gap for the method. Neither is a lower bound on the actual zeta slope.

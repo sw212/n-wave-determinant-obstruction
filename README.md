@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.73 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.74 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.74: A quantitative two-lattice margin
+
+[Companion PDF](paper/Quantitative-Two-Lattice-Margin-v0.1.74.pdf) · [TeX](paper/Quantitative-Two-Lattice-Margin-v0.1.74.tex) · [Markdown](paper/Quantitative-Two-Lattice-Margin-v0.1.74.md).
+
+Every allowed nonnegative unit-support generator has affine certificate output at least 2/(1−π²/72−1/200000). This gives an explicit margin above the one-lattice method floor via quantitative control of tail overlap, not a new estimate on the actual zeta slope. The actual RH-conditional upper bound remains 2.389446297372029, with lower bound 2. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.73: A uniform obstruction for nonnegative generators
 

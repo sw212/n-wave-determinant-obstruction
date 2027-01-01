@@ -1,0 +1,1 @@
+6318 exact tail-pair covering checks; quantitative tail, periodization and gap comparisons PASS.

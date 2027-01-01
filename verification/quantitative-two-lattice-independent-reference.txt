@@ -1,0 +1,3 @@
+6558 exact direct folding/overlap agreements;
+15404 fractional-cell central-quantile and tail comparisons;
+Machin constant enclosure and positive quadratic-root test PASS.
