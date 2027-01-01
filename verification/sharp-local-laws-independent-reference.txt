@@ -1,0 +1,2 @@
+8 independent Fourier modes: direct CDF-distance and mass integrals recover t(1-1/(4k²)).
+12 matched endpoint-sliver densities: direct mean, squared distance, deficit and shifted overlap pass.

@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.76 — 1 January 2027
+
+- For arbitrary nonnegative unit-interval densities, as the deficit tends to zero the sharp lower ratio to squared distance from the true-mean half-cosine is 3t/4, while the sharp upper ratio of preferred-period overlap to deficit is 1/(2t), where t=π²/72. An interior cosine and matched endpoint slivers attain the respective limits. The finite-deficit certificate floor remains 2.322191281142701; the actual RH-conditional slope bounds remain 2 and 2.389446297372029.
+
 ## v0.1.75 — 1 January 2027
 
 - The deficit controls squared L2 distance to the true-mean translate of the half-cosine: the coefficient is sharp on the optimal interval. A linear bound on the folded overlap implies that affine-window method outputs are at least 2/(1−π²/72−1/600), approximately 2.322191281142701. This is a lower bound on method outputs, not on the true slope. The actual RH-conditional upper bound remains 2.389446297372029, with lower bound 2.

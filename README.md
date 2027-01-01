@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.75 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.76 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.76: Sharp local stability and folded overlap
+
+[Companion PDF](paper/Sharp-Local-Half-Cosine-Laws-v0.1.76.pdf) · [TeX](paper/Sharp-Local-Half-Cosine-Laws-v0.1.76.tex) · [Markdown](paper/Sharp-Local-Half-Cosine-Laws-v0.1.76.md).
+
+For arbitrary nonnegative unit-interval densities, as the deficit tends to zero the sharp lower ratio to squared distance from the true-mean half-cosine is 3t/4, while the sharp upper ratio of preferred-period overlap to deficit is 1/(2t), where t=π²/72. An interior cosine and matched endpoint slivers attain the respective limits. The finite-deficit certificate floor remains 2.322191281142701; the actual RH-conditional slope bounds remain 2 and 2.389446297372029. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.75: True-mean half-cosine stability
 
