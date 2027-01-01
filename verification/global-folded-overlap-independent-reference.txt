@@ -1,0 +1,2 @@
+35 nonuniform/disconnected histograms: spectral remainder after odd mode 1023 between zero and bounded-variation tail (floating tolerance 1e-10).
+447 exact rational feasible shared-charge triples satisfy the bound; final method-output floor in (2.35813532403368,2.35813532403370).

@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.77 — 1 January 2027
+
+- The preferred-period folded overlap obeys the sharp global bound R ≤ E/(2t). The exact excess is the sum of an odd-harmonic spectral remainder and a positive pair-spread term. Combining two lattice tests at one common charge raises the affine-window method-output floor to 2.35813532403369; the actual RH slope bounds remain 2 and 2.389446297372029.
+
 ## v0.1.76 — 1 January 2027
 
 - For arbitrary nonnegative unit-interval densities, as the deficit tends to zero the sharp lower ratio to squared distance from the true-mean half-cosine is 3t/4, while the sharp upper ratio of preferred-period overlap to deficit is 1/(2t), where t=π²/72. An interior cosine and matched endpoint slivers attain the respective limits. The finite-deficit certificate floor remains 2.322191281142701; the actual RH-conditional slope bounds remain 2 and 2.389446297372029.

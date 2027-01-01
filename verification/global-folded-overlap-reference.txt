@@ -1,0 +1,2 @@
+18 asymmetric/disconnected nonuniform histograms: defect minus twice t overlap = antiperiodic gap + twice expected excess distance, error < 1e-30.
+Exact Machin rational enclosure: 2.34014136823231 < floor < 2.34014136823233; cutoff and denominator conditions pass.

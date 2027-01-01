@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.76 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.77 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.77: A sharp global bound for folded overlap
+
+[Companion PDF](paper/Global-Folded-Overlap-v0.1.77.pdf) · [TeX](paper/Global-Folded-Overlap-v0.1.77.tex) · [Markdown](paper/Global-Folded-Overlap-v0.1.77.md).
+
+The preferred-period folded overlap obeys the sharp global bound R ≤ E/(2t). The exact excess is the sum of an odd-harmonic spectral remainder and a positive pair-spread term. Combining two lattice tests at one common charge raises the affine-window method-output floor to 2.35813532403369; the actual RH slope bounds remain 2 and 2.389446297372029. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.76: Sharp local stability and folded overlap
 
