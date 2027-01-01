@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.62 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.63 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.63: Quantitative leakage under RH
+
+[Companion PDF](paper/RH-Quantitative-Packet-Leakage-v0.1.63.pdf) · [TeX](paper/RH-Quantitative-Packet-Leakage-v0.1.63.tex) · [Markdown](paper/RH-Quantitative-Packet-Leakage-v0.1.63.md).
+
+For the actual scalar zeta spectrum, classical RH gives a quantitative lower leakage floor at each angular half-bandwidth B after any fixed finite erasure. In the stated normalization, the limsup of the triple natural logarithm of its inverse, divided by B, is at most 1. This is a one-sided conditional sampling result, not a sharp asymptotic, a simple-zero-only statement or a new N-wave conservation theorem. Earlier core and fixed-width companion unchanged. See verification for finite synthetic diagnostics.
 
 ## Companion v0.1.62: Qualitative count and support-dependent leakage
 

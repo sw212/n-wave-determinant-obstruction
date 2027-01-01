@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.63 — 1 January 2027
+
+- For the actual scalar zeta spectrum, classical RH gives a quantitative lower leakage floor at each angular half-bandwidth B after any fixed finite erasure. In the stated normalization, the limsup of the triple natural logarithm of its inverse, divided by B, is at most 1. This is a one-sided conditional sampling result, not a sharp asymptotic, a simple-zero-only statement or a new N-wave conservation theorem.
+
 ## v0.1.62 — 1 January 2027
 
 - A symmetric simple synthetic spectrum can satisfy the prescribed two-sided qualitative logarithmic fixed-window counting law while the optimal packet leakage of smooth compact-support signed profiles tends to zero faster than any preassigned positive nonincreasing support-dependent rate. This quantifier concerns a spectrum constructed for the prescribed rate. It does not assert such behavior of arithmetic spectra, contradict the strict positive fixed-width theorem, or revise the conservation or spatial-site result.

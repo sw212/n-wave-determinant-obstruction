@@ -1,0 +1,5 @@
+PASS rational finite net probes: 7740; factorial products: 15; log-mask bounds: 240
+PASS exact signed-mass and endpoint-margin identities: 595
+PASS analytic autocorrelation vs numerical quadrature: 388; sign probes: 804
+PASS finite prime-power shells: 36; synthetic tail probes: 2400
+No finite computation tests RH, infinite tail coverage or asymptotic optimality.
