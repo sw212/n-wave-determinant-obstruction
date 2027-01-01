@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.66 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.67 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.67: Joint bandwidth and erasure bounds under RH
+
+[Companion PDF](paper/RH-Joint-Bandwidth-Erasure-v0.1.67.pdf) · [TeX](paper/RH-Joint-Bandwidth-Erasure-v0.1.67.tex) · [Markdown](paper/RH-Joint-Bandwidth-Erasure-v0.1.67.md).
+
+Under classical RH for the complete signed scalar zeta spectrum with full multiplicities, the logarithm of inverse minimum leakage after r distinct site erasures has absolute order B r/log(e+r) throughout 4≤B≤c log(e+r). At fixed positive cardinality the double logarithm of inverse leakage has order B as B grows, even for one prescribed ordinate. This joint theorem concerns static packets, not N-wave dynamics. The exact limiting bandwidth slope and crossover constant are not identified. Earlier core and fixed-width companion unchanged. See verification for finite synthetic diagnostics.
 
 ## Companion v0.1.66: Cardinality leakage under RH
 

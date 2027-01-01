@@ -1,0 +1,6 @@
+PASS 193 exact spline transform/support checks; minorant area = 97*pi/150.
+PASS 4001 signed window-minorant probes.
+PASS 7 independent quadratures of Fourier transform versus exact spline, with analytic truncation tails.
+PASS 14850 exact continuous-window deletion integrations, including interval-end losses.
+PASS 8580 sine-product zero sets, normalization bounds and independent layer-cake sums.
+PASS 264 rational interpolation moments plus separated-node coefficient-sum bounds.

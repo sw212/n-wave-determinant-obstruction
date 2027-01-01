@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.67 — 1 January 2027
+
+- Under classical RH for the complete signed scalar zeta spectrum with full multiplicities, the logarithm of inverse minimum leakage after r distinct site erasures has absolute order B r/log(e+r) throughout 4≤B≤c log(e+r). At fixed positive cardinality the double logarithm of inverse leakage has order B as B grows, even for one prescribed ordinate. This joint theorem concerns static packets, not N-wave dynamics. The exact limiting bandwidth slope and crossover constant are not identified.
+
 ## v0.1.66 — 1 January 2027
 
 - Under classical RH for the complete scalar zeta spectrum with multiplicity, at fixed angular half-bandwidth B≥4 the worst log inverse leakage outside at most r distinct erased ordinates grows as Θ_B(r/log r). This is a fixed-bandwidth static sampling result and closes the earlier raw cardinality gap. It does not imply sharpness in bandwidth, simple-only sampling, or an N-wave conservation theorem.
