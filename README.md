@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research draft v0.1.60 · 30 December 2026**
+**Stefan Welsh · Research collection v0.1.61 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.61: Compact-support packet leakage
+
+[Companion PDF](paper/Compact-Support-Packet-Leakage-v0.1.61.pdf) · [TeX](paper/Compact-Support-Packet-Leakage-v0.1.61.tex) · [Markdown](paper/Compact-Support-Packet-Leakage-v0.1.61.md) · [Optional NumPy diagnostics](verification/compact_support_packet_leakage.py).
+
+Under the multiplicity-weighted two-sided fixed-window count stated by arithmetic tensor curve I and IV, profiles of fixed compact time width at a fixed finite Galois level cannot approximate a nonzero finitely supported packet array in full arithmetic energy arbitrarily well. This is a static sampling obstruction, not a new site count, intrinsic flow or revision of the original conservation theorem. The source counting theorem is an explicit upstream preprint hypothesis; the cumulative v0.1.60 manuscript and its standard-library verification remain unchanged. For independent finite synthetic checks, install the optional `verification/compact-support-packet-leakage-requirements.txt`, run `python3 verification/compact_support_packet_leakage.py` and compare with `verification/compact-support-packet-leakage-reference.txt`.
 
 Can a conserved quantity for the periodic N-wave equation agree with $\det(A-H)$ on every spatially constant field if it only uses finitely many local averages?
 

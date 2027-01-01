@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.61 — 1 January 2027
+
+- Added the conditional compact-support packet leakage companion. Under the multiplicity-weighted two-sided fixed-window count stated by arithmetic tensor curve I and IV, profiles of fixed compact time width at a fixed finite Galois level cannot approximate a nonzero finitely supported packet array in full arithmetic energy arbitrarily well. This is a static sampling obstruction, not a new site count, intrinsic flow or revision of the original conservation theorem. Earlier cumulative manuscript unchanged.
+
 ## v0.1.60 — 31 December 2026
 
 - Added §§117–119. For the actual favorable projection, the endpoint radius is an aperture derivative. Contact coercivity yields a positive weighted square-cell moment and finite total forward angular variation whenever the radius is positive. Backward winding remains undecided.

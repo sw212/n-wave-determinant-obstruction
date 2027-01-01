@@ -1,0 +1,5 @@
+Synthetic weighted spectrum: 16 pairs; profile basis rank 6.
+Sharp one-pair concentration in finite basis: 0.746985.
+Minimum surviving fraction after two pairs erased (120 masks): 0.121076.
+Largest change if multiplicities are discarded: 0.286416.
+PASS. Synthetic diagnostics only; no numerical arithmetic-sampling constant is certified.
