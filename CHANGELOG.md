@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.75 — 1 January 2027
+
+- The deficit controls squared L2 distance to the true-mean translate of the half-cosine: the coefficient is sharp on the optimal interval. A linear bound on the folded overlap implies that affine-window method outputs are at least 2/(1−π²/72−1/600), approximately 2.322191281142701. This is a lower bound on method outputs, not on the true slope. The actual RH-conditional upper bound remains 2.389446297372029, with lower bound 2.
+
 ## v0.1.74 — 1 January 2027
 
 - Every allowed nonnegative unit-support generator has affine certificate output at least 2/(1−π²/72−1/200000). This gives an explicit margin above the one-lattice method floor via quantitative control of tail overlap, not a new estimate on the actual zeta slope. The actual RH-conditional upper bound remains 2.389446297372029, with lower bound 2.

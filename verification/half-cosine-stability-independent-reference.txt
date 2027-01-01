@@ -1,0 +1,3 @@
+324 nonuniform true-mean translations: exact two-variable interaction = -2 times primitive energy.
+972 signed non-grid folds: direct periodization = A + 2R; all disjoint-slice bounds pass.
+Independent arctangent intervals certify kappa, both lattice regimes and 2.32219128114270083 < floor < 2.32219128114270085.

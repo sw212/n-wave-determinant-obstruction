@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.74 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.75 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.75: True-mean half-cosine stability
+
+[Companion PDF](paper/Half-Cosine-Stability-v0.1.75.pdf) · [TeX](paper/Half-Cosine-Stability-v0.1.75.tex) · [Markdown](paper/Half-Cosine-Stability-v0.1.75.md).
+
+The deficit controls squared L2 distance to the true-mean translate of the half-cosine: the coefficient is sharp on the optimal interval. A linear bound on the folded overlap implies that affine-window method outputs are at least 2/(1−π²/72−1/600), approximately 2.322191281142701. This is a lower bound on method outputs, not on the true slope. The actual RH-conditional upper bound remains 2.389446297372029, with lower bound 2. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.74: A quantitative two-lattice margin
 

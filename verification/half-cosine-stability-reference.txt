@@ -1,0 +1,2 @@
+3125 signed mean-matched primitive/interaction identities; 9375 disjoint-slice overlap bounds;
+rational enclosures verify coercivity, fold admissibility and 2.32219128114270... floor.
