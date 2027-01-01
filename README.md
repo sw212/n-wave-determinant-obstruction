@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.71 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.72 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.72: Weighted five-site energy and an all-window method barrier
+
+[Companion PDF](paper/RH-Five-Site-Window-Barrier-v0.1.72.pdf) · [TeX](paper/RH-Five-Site-Window-Barrier-v0.1.72.tex) · [Markdown](paper/RH-Five-Site-Window-Barrier-v0.1.72.md).
+
+Under RH, with full signed multiplicities and a fixed nonempty finite erasure set, five-site weights improve the upper double-logarithmic leakage slope from 2.390231400991315 to 2.389446297372029. The lower slope remains 2. A five-configuration witness puts 2.38910 below every five-site affine output; Parseval puts 2.384301309706786 below or at every finite-window output for this fixed cosine kernel. Neither is a lower bound for the actual slope. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.71: Weighted four-site energy improves the upper double-logarithmic slope
 

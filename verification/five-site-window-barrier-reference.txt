@@ -1,0 +1,4 @@
+7500000 [150, 200, 300, 600, 150, 200, 300, 150, 200, 150] [200, 200, 200, 200] visited 32813 energy leaves 16222 span leaves 185 max depth 48
+7800000 [120, 192, 300, 600, 180, 216, 300, 180, 192, 120] [155, 243, 243, 155] visited 339037 energy leaves 169242 span leaves 277 max depth 55
+PASS: five configurations, mean gap 15/2; E[T] < 0.00211302; localization ceiling gives 2/c >= 2.38910.
+PASS: all-window fixed-kernel Parseval barrier lies strictly between 2.38430130970678 and 2.38430130970680.

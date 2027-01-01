@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.72 — 1 January 2027
+
+- Under RH, with full signed multiplicities and a fixed nonempty finite erasure set, five-site weights improve the upper double-logarithmic leakage slope from 2.390231400991315 to 2.389446297372029. The lower slope remains 2. A five-configuration witness puts 2.38910 below every five-site affine output; Parseval puts 2.384301309706786 below or at every finite-window output for this fixed cosine kernel. Neither is a lower bound for the actual slope.
+
 ## v0.1.71 — 1 January 2027
 
 - Conditional on classical RH, all four-site windows in each translated interval pay a certified weighted pair energy or a span cost. For fixed finite nonempty erasures on the full signed real zeta spectrum with multiplicities, the upper double-logarithmic leakage slope decreases from 2.391511494836518 to 2.390231400991315. The lower slope remains 2; no matching limit is claimed. Two independent exact rational certificates cover all closed gap boxes, not just sampled points.

@@ -1,0 +1,3 @@
+Exact rational moment/5-configuration replay; finite-window Parseval floor, both slope enclosures, charge ceilings PASS.
+16-child cover: a= 7500 nodes= 57633 energy= 52870 span= 1161
+16-child cover: a= 7800 nodes= 598769 energy= 559842 span= 1504
