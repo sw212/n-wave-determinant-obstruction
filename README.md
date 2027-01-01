@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.68 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.69 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.69: Explicit upper double-logarithmic slope
+
+[Companion PDF](paper/RH-Explicit-Double-Log-Slope-v0.1.69.pdf) · [TeX](paper/RH-Explicit-Double-Log-Slope-v0.1.69.tex) · [Markdown](paper/RH-Explicit-Double-Log-Slope-v0.1.69.md).
+
+For every fixed finite nonempty set erased from the full signed real zeta spectrum, classical RH gives an upper limit of 8/(5−√2 cot(1/√2)) = 2.391628291216987… for the bandwidth-normalized double logarithm of inverse leakage. The earlier lower limit is at least 2. A translated pair estimate and separated-site selection yield the upper bound by Jensen’s formula. No matching slope or global optimality is claimed. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.68: Exact theta-kernel interpolation for fixed targets
 

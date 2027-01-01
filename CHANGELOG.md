@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.69 — 1 January 2027
+
+- For every fixed finite nonempty set erased from the full signed real zeta spectrum, classical RH gives an upper limit of 8/(5−√2 cot(1/√2)) = 2.391628291216987… for the bandwidth-normalized double logarithm of inverse leakage. The earlier lower limit is at least 2. A translated pair estimate and separated-site selection yield the upper bound by Jensen’s formula. No matching slope or global optimality is claimed.
+
 ## v0.1.68 — 1 January 2027
 
 - At fixed nonempty finite targets on the signed real zeta spectrum, under classical RH there is exact interpolation with survivor energy at most exp(-2π exp(2B) + O_D(B)) times the multiplicity-weighted target energy. This gives a lower double-logarithmic slope of 2, not a sharp slope. Unconditionally, the bound extends to arbitrary fixed target jets when observations use the actual complex coordinates of nontrivial zeros, not their projections onto the real line.

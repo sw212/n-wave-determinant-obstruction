@@ -1,0 +1,11 @@
+PASS exact cosine autocorrelation and endpoint slope identities.
+PASS 30 independent autocorrelation and nonnegative pair-test quadratures.
+A = 1.0061271908658286226  C = 0.32137210545475973162
+Explicit upper double-log slope = 2.391628291216987241337718
+PASS 729 exhaustive labelled-multigraph multiplicity-to-distinct selection bounds.
+PASS 60 exact rational complex Lagrange majorants on spaced node lists.
+PASS exact rational interval enclosures and the two-regime integer refinement.
+PASS 1099 complete labelled-graph cases through five vertices (independent enumeration).
+PASS 1680 exact singleton/dimer equality witnesses.
+PASS 49 mass-zero polynomial perturbations: exact energy sign and coercivity.
+PASS 10 translated finite-prime mean squares against direct quadrature (including ±10^12).
