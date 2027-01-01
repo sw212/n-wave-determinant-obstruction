@@ -1,7 +1,7 @@
 cff-version: "1.2.0"
 message: "Please cite the versioned research draft when referring to the proposed result or its verification code."
 title: "A finite-separability obstruction for the N-wave determinant"
-version: "0.1.64"
+version: "0.1.65"
 authors:
   - family-names: "Welsh"
     given-names: "Stefan"
@@ -39,6 +39,14 @@ references:
     year: 2027
     version: "0.1.64"
     url: "https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.64"
+  - type: generic
+    title: "Packet leakage with finite normalized zeta erasure price"
+    authors:
+      - family-names: "Welsh"
+        given-names: "Stefan"
+    year: 2027
+    version: "0.1.65"
+    url: "https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.65"
 preferred-citation:
   type: generic
   title: "A finite-separability obstruction for the N-wave determinant"

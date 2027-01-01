@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.64 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.65 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.65: Finite normalized erasure price under RH
+
+[Companion PDF](paper/RH-Erasure-Price-Packet-Leakage-v0.1.65.pdf) · [TeX](paper/RH-Erasure-Price-Packet-Leakage-v0.1.65.tex) · [Markdown](paper/RH-Erasure-Price-Packet-Leakage-v0.1.65.md).
+
+Under classical RH on all scalar zeta ordinates counted with multiplicity, a finite normalized erasure price sum m_d/log(e+|d|) permits even infinite target sets. At a fixed angular half-bandwidth B, the worst log inverse leakage grows on the order of the price budget as that budget grows. This is sharp in price, not in bandwidth or distinct target count; it does not revise the N-wave conservation theorem. Earlier core and fixed-width companion unchanged. See verification for finite synthetic diagnostics.
 
 ## Companion v0.1.64: Moving target leakage under RH
 

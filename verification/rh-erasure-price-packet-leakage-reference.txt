@@ -1,0 +1,3 @@
+PASS 6561 exhaustive finite budget cases; 170586 closed-window probes; 10566 three-cell contacts; 10 cases attain the factor three.
+PASS 80 nonuniform weighted survivor averages; 100 adaptive masks, 1456 capped factors; strict cosine margin and logarithmic transfer.
+PASS 420 exact dyadic tail envelopes; 693 sinc bounds; 282 multiplicity jump/half-weight checks.

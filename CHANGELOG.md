@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.65 — 1 January 2027
+
+- Under classical RH on all scalar zeta ordinates counted with multiplicity, a finite normalized erasure price sum m_d/log(e+|d|) permits even infinite target sets. At a fixed angular half-bandwidth B, the worst log inverse leakage grows on the order of the price budget as that budget grows. This is sharp in price, not in bandwidth or distinct target count; it does not revise the N-wave conservation theorem.
+
 ## v0.1.64 — 1 January 2027
 
 - Under classical RH, for all scalar zeta ordinates counted with multiplicity, the quantitative leakage floor is uniform over data-dependent finite erasure sets, without bounding their heights or multiplicities. With angular half-bandwidth B and at most r distinct erased nodes, the clipped triple logarithm of inverse normalized leakage is bounded by max(B, clipped log log r)+O(1) with an absolute constant. At every fixed B≥4, the clipped triple logarithm equals log log r+o_B(1) as r grows; sharpness in B at fixed r is not established. This is a static sampling result for the full multiplicity-weighted spectrum, not a new conservation theorem.
