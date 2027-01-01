@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.62 — 1 January 2027
+
+- A symmetric simple synthetic spectrum can satisfy the prescribed two-sided qualitative logarithmic fixed-window counting law while the optimal packet leakage of smooth compact-support signed profiles tends to zero faster than any preassigned positive nonincreasing support-dependent rate. This quantifier concerns a spectrum constructed for the prescribed rate. It does not assert such behavior of arithmetic spectra, contradict the strict positive fixed-width theorem, or revise the conservation or spatial-site result.
+
 ## v0.1.61 — 1 January 2027
 
 - Added the conditional compact-support packet leakage companion. Under the multiplicity-weighted two-sided fixed-window count stated by arithmetic tensor curve I and IV, profiles of fixed compact time width at a fixed finite Galois level cannot approximate a nonzero finitely supported packet array in full arithmetic energy arbitrarily well. This is a static sampling obstruction, not a new site count, intrinsic flow or revision of the original conservation theorem. Earlier cumulative manuscript unchanged.

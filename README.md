@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.61 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.62 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.62: Qualitative count and support-dependent leakage
+
+[Companion PDF](paper/Qualitative-Count-No-Uniform-Leakage-Rate-v0.1.62.pdf) · [TeX](paper/Qualitative-Count-No-Uniform-Leakage-Rate-v0.1.62.tex) · [Markdown](paper/Qualitative-Count-No-Uniform-Leakage-Rate-v0.1.62.md).
+
+A symmetric simple synthetic spectrum can satisfy the prescribed two-sided qualitative logarithmic fixed-window counting law while the optimal packet leakage of smooth compact-support signed profiles tends to zero faster than any preassigned positive nonincreasing support-dependent rate. This quantifier concerns a spectrum constructed for the prescribed rate. It does not assert such behavior of arithmetic spectra, contradict the strict positive fixed-width theorem, or revise the conservation or spatial-site result. Earlier core and fixed-width companion unchanged. See verification for finite synthetic diagnostics.
 
 ## Companion v0.1.61: Compact-support packet leakage
 

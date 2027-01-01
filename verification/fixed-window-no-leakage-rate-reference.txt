@@ -1,0 +1,4 @@
+PASS: 5011 distinct positive nodes; 8921 cumulative-count probes; 36 reflected mesh-transition windows.
+PASS: 3196 cardinal off-target lattice zeros; 24 old-node zeros; 8 exactly normalized targets.
+PASS: 16-fold cluster-width reduction, off-target energy ratio 256.059645 (quadratic limit 256).
+Finite synthetic diagnostics only; no arithmetic ordinates, numerical decay-rate claim, or infinite-tail certification.
