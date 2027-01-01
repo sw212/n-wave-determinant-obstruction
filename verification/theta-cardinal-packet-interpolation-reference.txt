@@ -1,0 +1,8 @@
+PASS 9 theta Mellin quadratures, real and complex arguments.
+PASS 18 independent one- and two-sided primitive identities, including repeated zeros.
+PASS 59 exponential collar balances.
+PASS 1875 exact target-correction solves with survivor-norm bounds.
+PASS 8 incomplete-gamma reconstructions of the full theta transform.
+PASS 6 divided-profile tails at real zeta nodes and complex probes (quadrature diagnostics).
+PASS 7 repeated complex-centre inverse-division differential and boundary identities.
+PASS 27 exact complex confluent target matrices with nonconstant analytic multiplier.

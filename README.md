@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.67 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.68 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.68: Exact theta-kernel interpolation for fixed targets
+
+[Companion PDF](paper/Theta-Cardinal-Packet-Interpolation-v0.1.68.pdf) · [TeX](paper/Theta-Cardinal-Packet-Interpolation-v0.1.68.tex) · [Markdown](paper/Theta-Cardinal-Packet-Interpolation-v0.1.68.md).
+
+At fixed nonempty finite targets on the signed real zeta spectrum, under classical RH there is exact interpolation with survivor energy at most exp(-2π exp(2B) + O_D(B)) times the multiplicity-weighted target energy. This gives a lower double-logarithmic slope of 2, not a sharp slope. Unconditionally, the bound extends to arbitrary fixed target jets when observations use the actual complex coordinates of nontrivial zeros, not their projections onto the real line. Earlier core and fixed-width companion unchanged. See verification for synthetic and actual-zero diagnostics. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.67: Joint bandwidth and erasure bounds under RH
 

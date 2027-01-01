@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.68 — 1 January 2027
+
+- At fixed nonempty finite targets on the signed real zeta spectrum, under classical RH there is exact interpolation with survivor energy at most exp(-2π exp(2B) + O_D(B)) times the multiplicity-weighted target energy. This gives a lower double-logarithmic slope of 2, not a sharp slope. Unconditionally, the bound extends to arbitrary fixed target jets when observations use the actual complex coordinates of nontrivial zeros, not their projections onto the real line.
+
 ## v0.1.67 — 1 January 2027
 
 - Under classical RH for the complete signed scalar zeta spectrum with full multiplicities, the logarithm of inverse minimum leakage after r distinct site erasures has absolute order B r/log(e+r) throughout 4≤B≤c log(e+r). At fixed positive cardinality the double logarithm of inverse leakage has order B as B grows, even for one prescribed ordinate. This joint theorem concerns static packets, not N-wave dynamics. The exact limiting bandwidth slope and crossover constant are not identified.
