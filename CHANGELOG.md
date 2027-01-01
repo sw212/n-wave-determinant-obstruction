@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.70 — 1 January 2027
+
+- For every fixed finite nonempty site erasure on the full signed real zeta spectrum, under classical RH, positive triple energy outside the close pairs reduces the upper double-logarithmic slope from 2.391628291216987 to 2.391511494836518. The lower slope remains 2. The triple inequality has an analytic proof and a separate rational interval certificate covering the entire domain. No equality or N-wave dynamical conclusion is claimed.
+
 ## v0.1.69 — 1 January 2027
 
 - For every fixed finite nonempty set erased from the full signed real zeta spectrum, classical RH gives an upper limit of 8/(5−√2 cot(1/√2)) = 2.391628291216987… for the bandwidth-normalized double logarithm of inverse leakage. The earlier lower limit is at least 2. A translated pair estimate and separated-site selection yield the upper bound by Jensen’s formula. No matching slope or global optimality is claimed.

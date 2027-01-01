@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.69 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.70 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.70: Triple energy improves the upper double-logarithmic slope
+
+[Companion PDF](paper/RH-Triple-Energy-Slope-v0.1.70.pdf) · [TeX](paper/RH-Triple-Energy-Slope-v0.1.70.tex) · [Markdown](paper/RH-Triple-Energy-Slope-v0.1.70.md).
+
+For every fixed finite nonempty site erasure on the full signed real zeta spectrum, under classical RH, positive triple energy outside the close pairs reduces the upper double-logarithmic slope from 2.391628291216987 to 2.391511494836518. The lower slope remains 2. The triple inequality has an analytic proof and a separate rational interval certificate covering the entire domain. No equality or N-wave dynamical conclusion is claimed. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.69: Explicit upper double-logarithmic slope
 

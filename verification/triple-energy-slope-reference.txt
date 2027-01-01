@@ -1,0 +1,7 @@
+PASS exact Machin/Taylor enclosures, triple concentration and weighted additive-root contradiction, and density constants.
+PASS 1022 exact consecutive-triple incidence masks.
+PASS 16471 grid diagnostics (not the certificate); grid minimum 0.000829856386481.
+Previous upper slope 2.3916282912169872413377
+Improved upper slope 2.3915114948365180070168
+PASS independent interval lower bound 711665/10^9 on q(x)+q(y)+q(x+y); 3640 closed cells and 3316040 admissible unordered cell pairs. No spacings omitted.
+PASS 1512 independent multiplicity-weighted triple ownership tests.
