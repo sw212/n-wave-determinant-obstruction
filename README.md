@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.65 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.66 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.66: Cardinality leakage under RH
+
+[Companion PDF](paper/RH-Cardinality-Packet-Leakage-v0.1.66.pdf) · [TeX](paper/RH-Cardinality-Packet-Leakage-v0.1.66.tex) · [Markdown](paper/RH-Cardinality-Packet-Leakage-v0.1.66.md).
+
+Under classical RH for the complete scalar zeta spectrum with multiplicity, at fixed angular half-bandwidth B≥4 the worst log inverse leakage outside at most r distinct erased ordinates grows as Θ_B(r/log r). This is a fixed-bandwidth static sampling result and closes the earlier raw cardinality gap. It does not imply sharpness in bandwidth, simple-only sampling, or an N-wave conservation theorem. Earlier core and fixed-width companion unchanged. See verification for finite synthetic diagnostics.
 
 ## Companion v0.1.65: Finite normalized erasure price under RH
 

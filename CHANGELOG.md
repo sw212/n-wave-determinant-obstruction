@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.66 — 1 January 2027
+
+- Under classical RH for the complete scalar zeta spectrum with multiplicity, at fixed angular half-bandwidth B≥4 the worst log inverse leakage outside at most r distinct erased ordinates grows as Θ_B(r/log r). This is a fixed-bandwidth static sampling result and closes the earlier raw cardinality gap. It does not imply sharpness in bandwidth, simple-only sampling, or an N-wave conservation theorem.
+
 ## v0.1.65 — 1 January 2027
 
 - Under classical RH on all scalar zeta ordinates counted with multiplicity, a finite normalized erasure price sum m_d/log(e+|d|) permits even infinite target sets. At a fixed angular half-bandwidth B, the worst log inverse leakage grows on the order of the price budget as that budget grows. This is sharp in price, not in bandwidth or distinct target count; it does not revise the N-wave conservation theorem.

@@ -1,0 +1,4 @@
+PASS 75 translated von Mangoldt polynomial Gram integrals vs direct quadrature; 7650 off-diagonal integral bounds.
+PASS 9612 weighted sinc-square diagonal tests (overlapping neighborhoods); 24 endpoint collars.
+PASS 46656 exhaustive distinct-erasure/multiplicity window-charging cases.
+PASS 1320 separated interpolation configurations, 5280 exact moment identities, 2640 trigonometric remainders, 16 scale/absorption checks.
