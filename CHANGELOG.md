@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.78 — 1 January 2027
+
+- Every nonnegative affine-window certificate has method output at least 2/(1−r−3/819200) > 2.36113520422452. The proof retains the energy in both same-charge lattice tests, calibrates against an explicit cosine, and controls pair spread. The actual RH slope bounds remain 2 and 2.389446297372029.
+
 ## v0.1.77 — 1 January 2027
 
 - The preferred-period folded overlap obeys the sharp global bound R ≤ E/(2t). The exact excess is the sum of an odd-harmonic spectral remainder and a positive pair-spread term. Combining two lattice tests at one common charge raises the affine-window method-output floor to 2.35813532403369; the actual RH slope bounds remain 2 and 2.389446297372029.

@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.77 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.78 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.78: A positive cosine calibration for the two-lattice barrier
+
+[Companion PDF](paper/Positive-Cosine-Calibration-v0.1.78.pdf) · [TeX](paper/Positive-Cosine-Calibration-v0.1.78.tex) · [Markdown](paper/Positive-Cosine-Calibration-v0.1.78.md).
+
+Every nonnegative affine-window certificate has method output at least 2/(1−r−3/819200) > 2.36113520422452. The proof retains the energy in both same-charge lattice tests, calibrates against an explicit cosine, and controls pair spread. The actual RH slope bounds remain 2 and 2.389446297372029. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.77: A sharp global bound for folded overlap
 

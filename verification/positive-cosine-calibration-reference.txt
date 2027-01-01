@@ -1,0 +1,1 @@
+{'slope_floor_interval': ['2.36113520422452', '2.36113520422455'], 'bare': 2.3611249962130305, 'surplus_floor': 2.361135204224536, 'near_spread_lower': 4.938216592057535e-05, 'theta_gamma_lower': 0.03023138584167364, 'endpoint_profile_lower': 0.5330816950755765}

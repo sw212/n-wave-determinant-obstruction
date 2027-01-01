@@ -1,0 +1,10 @@
+{
+  "c_above_d": 138,
+  "c_above_d_nonzero_charge": 99,
+  "disconnected": 38,
+  "energy_perturbations": 42,
+  "floor": "2.361135204224535882026",
+  "potential_sites": 13,
+  "profiles": 90,
+  "relaxed_lattice_inputs": 1620
+}
