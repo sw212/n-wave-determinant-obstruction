@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.81 — 1 January 2027
+
+- Every nonnegative affine-window certificate returns at least M21, with 2.36253147789 < M21 < 2.36253147790. Antiperiodic Parseval yields a finite expression for the entire dual residual, giving a two-sided enclosure of the complete odd spectral relaxation. The actual arithmetic lower and RH-conditional upper slope bounds remain 2 and 2.389446297372029.
+
 ## v0.1.80 — 1 January 2027
 
 - Every nonnegative affine-window certificate returns at least M20, with 2.3624662246 < M20 < 2.3624662247. An explicit continuum Neumann inverse characterizes the entire odd spectral relaxation and gives a computable dual residual bound. The actual arithmetic lower and RH-conditional upper slope bounds remain 2 and 2.389446297372029.

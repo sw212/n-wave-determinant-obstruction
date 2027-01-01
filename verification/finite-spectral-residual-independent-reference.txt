@@ -1,0 +1,3 @@
+Four independent Neumann shooting solves; four split-fold quadratures and 68 cosine moment comparisons passed.
+Four independent 65,536-point complex DFT residual energies agree within 5e-5.
+S20 witness full squared residual is 0.00089297916 to numerical precision.

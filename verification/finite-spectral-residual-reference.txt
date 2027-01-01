@@ -1,0 +1,3 @@
+Certified full odd spectral relaxation: 0.00100855013021 < T_infinity < 0.00121181565108
+Entire residual: 0.00089297915912 < R^2 < 0.00089297915913; 289 shifted Gram products
+Method-output floor: 2.36253147789 < M21 < 2.36253147790. Arithmetic bounds unchanged.
