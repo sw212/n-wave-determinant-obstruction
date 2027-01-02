@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.84 — 2 January 2027
+
+- The exact varying-denominator relaxation has a unique positive optimizer with strict slack in the norm-plus-distance budget. Its ratio is between 0.001119357047693 and 0.001119357047695. The method-output floor exceeds 2.36424928296492; the arithmetic bounds remain unchanged.
+
 ## v0.1.83 — 2 January 2027
 
 - Retaining the full spread kernel and every antiperiodic mode leaves a strictly convex real mass-one relaxation. Its unique minimizer is even and its energy is in (0.00213698058297685, 0.00213698058297688), giving a method-output floor above 2.36410712720346. The arithmetic lower and RH-conditional upper bounds remain 2 and 2.389446297372029….

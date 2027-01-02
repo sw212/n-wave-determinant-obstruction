@@ -1,0 +1,3 @@
+24 ratio 0.00111935704769415 second minus first before division 0.00912638975795
+48 ratio 0.00111935704769411 second minus first before division 0.00912638975795
+14 independent primal ratio minima. The two 36-dimensional optima agree with the transmission result within 1e-13.

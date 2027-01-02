@@ -1,0 +1,2 @@
+range 0.2801205399028995 1.4233092474834446 M 2.364249282964932 2.3642492829649373
+opposite signs at the two rational endpoints; 16 whole time cells per interval cover the one-sided ranges of the positive generator

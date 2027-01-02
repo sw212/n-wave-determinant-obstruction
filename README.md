@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.83 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.84 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.84: The varying-denominator affine-window relaxation has an attained positive generator
+
+[Companion PDF](paper/Varying-Denominator-Relaxation-v0.1.84.pdf) · [TeX](paper/Varying-Denominator-Relaxation-v0.1.84.tex) · [Markdown](paper/Varying-Denominator-Relaxation-v0.1.84.md).
+
+The exact varying-denominator relaxation has a unique positive optimizer with strict slack in the norm-plus-distance budget. Its ratio is between 0.001119357047693 and 0.001119357047695. The method-output floor exceeds 2.36424928296492; the arithmetic bounds remain unchanged. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.83: Retaining the entire pair-spread kernel in the affine-window relaxation
 
