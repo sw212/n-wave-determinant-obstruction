@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.88 · 2 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.89 · 2 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.89: Which lattice periods change the one-charge optimum?
+
+[Companion PDF](paper/Lattice-Period-Exclusion-and-Joint-Redundancy-v0.1.89.pdf) · [TeX](paper/Lattice-Period-Exclusion-and-Joint-Redundancy-v0.1.89.tex) · [Markdown](paper/Lattice-Period-Exclusion-and-Joint-Redundancy-v0.1.89.md).
+
+For periods 1, .5 and .92, each extra period in [.730,.9194] or [.921,.999] raises the infimum above 2.3735432401044, whereas adding the entire interval [.502,.718] leaves the infimum unchanged with the same charge. This concerns a static sampling relaxation; the arithmetic bounds do not change. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.88: Opposite charge slopes and individually necessary lattice periods
 

@@ -1,0 +1,3 @@
+whole added interval 251/500 29/50 trial slack lower / error / uniform remainder 0.0005071266589320275 0.00031277941178777105 0.0001943472471442565
+whole added interval 29/50 359/500 trial slack lower / error / uniform remainder 0.000590012670215564 0.0002747713097395924 0.0003152413604759716
+exact infimum equality V(L union [.502,.718]) = V(L), with unchanged charge
