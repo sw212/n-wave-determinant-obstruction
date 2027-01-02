@@ -1,0 +1,3 @@
+Direct convolution: two vectors, 4,840,000 cell coefficients each (integer accumulation).
+Differentiated smooth-plus-atomic correlation: 18 exact identities determine the full degree-17 numerator.
+Independent saddle budgets and outward coefficient endpoints agree exactly.

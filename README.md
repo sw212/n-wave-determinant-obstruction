@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.91 · 2 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.92 · 2 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.92: The continuum coefficient for a free period in a three-period sampling optimum
+
+[Companion PDF](paper/Free-Period-Continuum-Coefficient-v0.1.92.pdf) · [TeX](paper/Free-Period-Continuum-Coefficient-v0.1.92.tex) · [Markdown](paper/Free-Period-Continuum-Coefficient-v0.1.92.md) · [Verification](verification/free_period_continuum_coefficient/).
+
+The quadratic cost coefficient at the free crossing lies strictly between 0.06874 and 0.06988. Every near-optimal family has the same strong first-order density response. Seven scalar matching conditions determine the continuum inverse independently of the rational bounds. These statements concern the fixed three-period sampling relaxation, not the arithmetic slope or either pinned linear coefficient.
 
 ## Companion v0.1.91: Quadratic and linear costs of additional periods at a sampling optimum
 

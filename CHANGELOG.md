@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.92 — 2 January 2027
+
+- The quadratic cost coefficient at the free crossing lies strictly between 0.06874 and 0.06988. Every near-optimal family has the same strong first-order density response. Seven scalar matching conditions determine the continuum inverse independently of the rational bounds. These statements concern the fixed three-period sampling relaxation, not the arithmetic slope or either pinned linear coefficient.
+
 ## v0.1.91 — 2 January 2027
 
 - At the unique three-period optimum, entering the forbidden set at the free crossing costs quadratically, while perturbing either pinned endpoint costs linearly. A compressed inverse quadratic form gives the exact leading coefficient at the free crossing, uniformly for arbitrary simultaneous additions in its right collar. These are costs in the fixed one-charge sampling relaxation, not the arithmetic slope.

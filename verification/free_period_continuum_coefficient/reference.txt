@@ -1,0 +1,17 @@
+verified bin normal lower 0.0535602987501
+witness norm upper 2.01084542523
+trial dual functional 0.927363919793
+continuum residual upper 0.0130978438645
+tangent correction upper 2.73966712193e-05
+dual cost error 0.000725454113061
+D lower 0.926637745754
+D upper 0.932488181955
+slope lower 0.20830478815
+slope upper 0.209350353853
+B lower 1.90677204254
+B upper 1.90678042999
+coefficient lower 0.0687414650083
+coefficient upper 0.0698719616655
+slope error, jumpsum, jump2, projected bin L2 error 0.000517548757361 1.9570214854 0.923714349847 0.00028551382334
+Reflection transfer: 1 four-sheet interval, 5 two-sheet intervals; 7 independent matching conditions.
+Exact inequalities; all displayed decimals are diagnostic. Geometry: 9017/12500 721367/1000000 2200
