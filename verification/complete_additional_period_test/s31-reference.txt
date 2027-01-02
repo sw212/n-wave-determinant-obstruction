@@ -1,0 +1,9 @@
+sheet count, principal lower bounds 4 ['0.149320107', '0.016816113', '0.002510984', '0.000066052']
+sheet count, principal lower bounds 2 ['0.149320107', '0.016816113']
+rank-one relative norm 0.7562310811913029 0.7562310811913029
+residual squared, trial surplus, global surplus 6.3556784475e-20 7.839638874185581e-14 7.839479982224393e-14
+upper charge and min slack 0.04538660666829307 7.281331127933315e-14
+three-period crossing bracket 2.3735432401013665 2.373543240101592
+individual period range, Bernstein upper, near-trial slack upper 0.8 0.84 -0.0019204151516385931 -0.002416250176257295
+individual period range, Bernstein upper, near-trial slack upper 0.84 0.842 -0.0026022718823589435 -0.009078373682807726
+three plus arbitrary one in range, method floor 2.373543254185861

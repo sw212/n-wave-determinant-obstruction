@@ -1,0 +1,7 @@
+below .730 .840 certified margin above .00066440 (display) 0.0006644014101561193
+below .840 84262210445849/100000000000000 certified margin above .01613095 (display) 0.016130950131136235
+above 84262210445849/100000000000000 .9194 certified margin above .00008829 (display) 8.829704463491923e-05
+above .921 .999 certified margin above .00001271 (display) 1.271697305126611e-05
+redundant .502 .580 certified margin above .00019434 (display) 0.0001943472471442565
+redundant .580 .718 certified margin above .00031524 (display) 0.0003152413604759716
+108 exact Bernstein coefficients; each from a symbolic antiderivative.

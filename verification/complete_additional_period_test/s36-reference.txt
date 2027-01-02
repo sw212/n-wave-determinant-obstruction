@@ -1,0 +1,11 @@
+upper sup projected trial residual 5.04529655410861e-06
+upper sup projected trial residual 5.045296155281805e-06
+upper sup projected trial residual 5.0452965536192254e-06
+upper sup projected trial residual 5.0452961557711595e-06
+trial derivative sign, interval, directed lower bound -1 .48 .5 .3524 0.35241248230925587
+trial derivative sign, interval, directed lower bound 1 .5 .500013 .3531 0.3531711694466562
+trial derivative sign, interval, directed lower bound -1 .721348 .721376 .2088 0.20880612609341742
+trial derivative sign, interval, directed lower bound 1 .9199959 .92 .4369 0.43697080725517334
+trial derivative sign, interval, directed lower bound -1 .92 .9200092 .1925 0.19253987542450393
+trial derivative sign, interval, directed lower bound 1 .9999922 1 .2488 0.24880862372314497
+All positive periods: jointly admitted (0,chi], {.92}, [1,infinity); chi in (.721348,.721376).

@@ -1,0 +1,7 @@
+.48 .5 min signed derivative bound > .3524
+.5 .500013 min signed derivative bound > .3531
+.721348 .721376 min signed derivative bound > .2088
+.9199959 .92 min signed derivative bound > .4369
+.92 .9200092 min signed derivative bound > .1925
+.9999922 1 min signed derivative bound > .2488
+108 exact folded-square integrations; 108 independently reconstructed Bernstein controls.

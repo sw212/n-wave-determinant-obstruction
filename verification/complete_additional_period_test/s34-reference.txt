@@ -1,0 +1,17 @@
+base exclusion surplus; upper-probe Y, Z^2, min true slack; radius 2.16974135410077e-16 -1.6882131812281908e-15 6.355678504426782e-20 3.558143013048909e-16 2.2e-07
+redundant .500013 .501 certified remainder (display) 1.0818943584770226e-07
+redundant .501 .580 certified remainder (display) 0.0002512486185864555
+redundant .580 .700 certified remainder (display) 0.0036518584304156138
+redundant .700 .720 certified remainder (display) 0.00023689425081880726
+redundant .720 .7213 certified remainder (display) 8.506671616545082e-06
+redundant .7213 .721348 certified remainder (display) 6.67224139475951e-08
+below .721376 .7215 certified remainder (display) 6.829991133343468e-08
+below .7215 .73 certified remainder (display) 1.061608481892102e-05
+below .73 .84 certified remainder (display) 0.0007702072680564196
+below .84 105327763057441/125000000000000 certified remainder (display) 0.016237630132932567
+above 105327763057441/125000000000000 .919 certified remainder (display) 0.00032530438433438837
+above .919 .9199959 certified remainder (display) 2.463975113684747e-08
+above .9200092 .921 certified remainder (display) 6.381767094527593e-09
+above .921 .999 certified remainder (display) 0.00011939697472148634
+above .999 .9999922 certified remainder (display) 1.0046501894121233e-08
+270 degree-17 Bernstein controls on 15 closed intervals; no arithmetic change.

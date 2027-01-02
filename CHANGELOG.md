@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.90 — 2 January 2027
+
+- The base periods 1, 1/2 and 23/25 have a unique optimizing triple. Adding any collection of positive periods preserves the infimum exactly when every added period belongs to (0, χ], {23/25}, or [1, ∞), where .721348 < χ < .721376. This classifies a static sampling method, not the arithmetic slope.
+
 ## v0.1.89 — 2 January 2027
 
 - For periods 1, .5 and .92, each extra period in [.730,.9194] or [.921,.999] raises the infimum above 2.3735432401044, whereas adding the entire interval [.502,.718] leaves the infimum unchanged with the same charge. This concerns a static sampling relaxation; the arithmetic bounds do not change.

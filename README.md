@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.89 · 2 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.90 · 2 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.90: The complete additional-period test for a three-period sampling optimum
+
+[Companion PDF](paper/Complete-Additional-Period-Test-v0.1.90.pdf) · [TeX](paper/Complete-Additional-Period-Test-v0.1.90.tex) · [Markdown](paper/Complete-Additional-Period-Test-v0.1.90.md).
+
+The base periods 1, 1/2 and 23/25 have a unique optimizing triple. Adding any collection of positive periods preserves the infimum exactly when every added period belongs to (0, χ], {23/25}, or [1, ∞), where .721348 < χ < .721376. This classifies a static sampling method, not the arithmetic slope. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.89: Which lattice periods change the one-charge optimum?
 

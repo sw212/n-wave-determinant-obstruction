@@ -1,0 +1,448 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={The complete additional-period test for a three-period sampling optimum},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The complete additional-period test for a three-period sampling
+optimum}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{S34--S36: a unique density, a single threshold, and an
+isolated redundant period}
+\author{}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\subsection{Problem and theorem}\label{problem-and-theorem}
+
+Require a nonnegative real density \(p\in L^2[0,1]\) of mass one and
+extend it by zero. Write \(n=\|p\|_2^2\), \(F=3-n\), \(K(x,y)=|x-y|\),
+\(C(p)=\langle p,Kp\rangle\), and let \[
+ J_j(p)=j\int_0^j\left|\sum_{k\in\mathbb Z} p(u+kj)\right|^2du .
+\] For a set of positive periods \(T\), let \(V(T)\) be the infimum of
+\(2/c\) over triples \((p,\alpha,c)\) satisfying \(c>0\),
+\(0\le \alpha<F-C\), and \[
+ c(3-J_j)\le F-C+(c/j-1)\alpha \qquad(j\in T).
+\] The density and charge are shared by all constraints. Write
+\(L=\{1,h,s\}\), \(h=1/2\), \(s=23/25\). We prove that a unique triple
+attains the infimum for \(L\), and that there is a number
+\(0.721348<\chi<0.721376\) such that adjoining any set of positive
+periods leaves this infimum unchanged precisely when every added period
+belongs to \((0,\chi]\cup\{s\}\cup[1,\infty)\). In particular adding a
+single period near but distinct from \(s\) strictly raises the infimum.
+This is not a classification of indispensable constraints in the optimum
+with \emph{all} periods imposed.
+
+Notation for the signed certificate follows
+\href{https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.89}{the
+three-period localization proof}. For \(x\in[h,1)\), let
+\(U_xp(t)=p(t+x)\) using zero extension, \(D_x=x(I+U_x+U_x^*)\), and
+\(B_x=F-x(n-J_x)/(1-x)\). Then \(J_x=\langle p,D_xp\rangle\) and
+\(B_h=3-\langle p,A_h^{\rm op}p\rangle\) with
+\(A_h^{\rm op}=(1+h)I-h^2(U_h+U_h^*)/(1-h)\). The unit slack bounds
+\(\alpha\) above by \(F-C/(1-c)\); the half slack bounds it below by
+\([c(3-J_h)-F+C]/(c/h-1)\). Their consistency yields \(A_m=C-m B_h\le0\)
+for \(m=1-c\). Mixing the half and outer inequalities with weight \(w\)
+such that \(w/h+(1-w)/s=1/c\) yields the second necessary form \(B_m\)
+in the dual proof below. All decimals used as certificates are rational
+endpoints.
+
+\subsection{Quantitative localization}\label{quantitative-localization}
+
+With \(m_-=.1573778955404710\), \(m_+=.1573778955404720\), \(u=1-m_-\),
+\(c=1-m_+\), \[
+ 2/u\ \le V(L)<2/c,\qquad
+ 2.3735432401014821<V(L)<2.3735432401014850 .
+\] The entire band \([.500013,.721348]\) is jointly redundant. Every
+period in \([.721376,.9199959]\cup[.9200092,.9999922]\) individually
+raises the cost to at least \(2/c>V(L)\). The previously unclassified
+middle interval of width .012 is thus narrowed to .000028; this is a
+pair of certified regions, not a proof of a unique switch, endpoint
+sharpness or monotonicity. The floor on individual exclusion is
+deliberately less than S32's rounded absolute floor; the old stronger
+floor on its smaller set remains valid. No arithmetic bound changes.
+
+\textbf{Why the radius improves.} Do not spend a uniform operator-norm
+budget to move the \emph{entire} lower functional from the old probe.
+Evaluate the residual \(Z\) and surplus \(Y(p_0)\) afresh at the two
+probes. On the signed mean-zero subspace the S31 lower Hessian gap
+persists with \(g=.039999999999\): from its original \(g_0=.04\), the
+loss is bounded by \(M_1|m-.15737789554043|\), where \(M_1\) is the S32
+fixed-lattice derivative bound. No assumption is made that the optimal
+triple or its adjoint varies differentiably. At the lower probe the
+rational global lower surplus \(Y(p_0)-\|Z\|^2/g>2.16\,10^{-16}\), so no
+base triple attains \(u\). At the upper probe choose the original trial
+and \(\alpha=n_0-J_h(p_0)\): the minimum of the \emph{three original}
+feasibility slacks exceeds \(3.55\,10^{-16}\), so a slightly larger
+\(c\) is feasible at the same density and charge (finite set of strict
+inequalities). Consequently \(V(L)<2/c\). Exact integration at the upper
+probe yields \(Y(p_0)>-1.689\,10^{-15}\), \(\|Z\|<2.522\,10^{-10}\). If
+\(D=\|p-p_0\|\) and \(p\) is feasible at \(c\), the signed-gap expansion
+forces \(gD^2-2\|Z\|D+Y(p_0)\le0\). At \(R=.00000022\) the lower
+quadratic is strictly positive and increasing thereafter, hence \(D<R\).
+This improves S32's uniform radius by a factor exceeding 81, without
+identifying or assuming an optimizer.
+
+\textbf{Continuum.} For \(h<j<c\), a base triple at the lower probe
+\(c\) satisfies \(\alpha\ge H_h/(c/h-1)\), where \(H_h=c(3-J_h)-F+C\).
+Check the extra slack at \(u\) using this lower endpoint, since
+\(u/j-1>0\). Positivity there implies strict slack at every intermediate
+probe for that same triple by affine interpolation with its positive
+slack at zero. For an exclusion at \(h<j\le c\), use the unit upper
+bound on the charge: it gives \(C-(1-c)B_j\le0\) as a necessary
+condition. For \(c\le j<1\), mixing the half and \(j\) inequalities with
+weights \(h(j-c)/(c(j-h))\) and its complement cancels the charge.
+Violation at \(c\) in either case excludes all larger probes. In each
+comparison the signed distance bound controls the change of a quadratic
+form \(Q\) from its trial value by \((\|p\|+\|p_0\|)\|Q\|R\); the exact
+piecewise constants and polynomials are in the bundled direct checker.
+Only the probes, the radius and the fifteen rationally bounded pieces
+change. Symbolic integration and power-to-Bernstein conversion return
+six positive admission margins (smallest above \(6.67\,10^{-8}\)), four
+positive unit exclusion margins (smallest above \(6.82\,10^{-8}\)), and
+five positive cancellation margins (smallest above \(6.38\,10^{-9}\)).
+Each is after radius perturbation. Compactness of the density space and
+attainment are not used; the S33 infimum argument now applies with the
+new probes.
+
+\textbf{Why a numerical crossing is not an exact transition.} There is
+an upper semicontinuity statement independent of trial choice. Fix a
+compact range of positive periods bounded away from zero. For any
+compact feasible test set \(T\) and any \(\epsilon>0\), there exists a
+neighbourhood \(U\) of \(T\) and a single triple feasible for every
+\(j\in U\) with cost at most \(V(T)+\epsilon\), whenever
+\(V(T)<\infty\). Indeed choose a nearly best triple, then replace \(c\)
+by \((1-\eta)c\) with small \(\eta>0\). The slack of every test in \(T\)
+is then at least \(\eta(F-C-\alpha)>0\). For this fixed density the
+overlap correlations \(R_{kj}\) are continuous by strong continuity of
+translations of the zero extension in \(L^2(\mathbb R)\); the sum
+defining \(J_j\) has boundedly many terms on the chosen range. Uniform
+continuity extends the strict slack to one common neighbourhood. Thus
+\(T\mapsto V(T)\) is upper semicontinuous in Hausdorff distance on
+nonempty compact sets in this range. In particular individually
+redundant periods for a fixed base form a relative \(G_\delta\): they
+are \(\bigcap_{n\ge1}\{j: V(L\cup\{j\})<V(L)+1/n\}\). This one-sided
+result does not imply continuity, connectedness, uniqueness of a switch,
+or redundancy in an entire neighbourhood of each redundant period. A
+natural next target is a junction proof insensitive to arbitrary
+small-scale translation defects, not a further sample grid.
+
+\subsection{Attainment and the unique signed
+contact}\label{attainment-and-the-unique-signed-contact}
+
+Use S32/S33 notation \(m=1-c\). Let \(A_m(p)=C(p)-mB_h(p)\) be the
+necessary unit/half signed form and
+\(B_m(p)=C(p)+n-3m-c[wJ_h+(1-w)J_s]\) the necessary half/outer
+charge-canceling form with \(w=h(s-c)/(c(s-h))\). Both must be
+nonpositive. Write
+\(Y_{m,\lambda}=(1-\lambda)A_m+\lambda B_m=C+\langle p,T_{m,\lambda}p\rangle-3m\)
+and minimize it over \textbf{all real signed} \(p\) of mass one. No
+positivity or common-charge constraint is assumed on this minimizing
+problem. Take the rectangle
+\(m_-=.1573778955404710\le m\le m_+=.1573778955404720\),
+\(|\lambda-\lambda_0|\le10^{-5}\), \(\lambda_0=.14279053238086\). On the
+mean-zero subspace its quadratic part is bounded below by \(gI\),
+\(g=.039\): start from the S31 gap .04, move \(m\) by the S32 bound
+\(M_1|m-.15737789554043|\) at fixed \(\lambda_0\), then move \(\lambda\)
+by at most \(10^{-5}(1+2m)\). The latter uses \(\|A_h^{\rm op}\|\le2\)
+and \(\|I-c[wD_h+(1-w)D_s]\|\le1\). The gap identifies a positive
+boundedly invertible compressed operator on the mean-zero space.
+Therefore \(Y\) has a unique signed minimizer \(p_{m,\lambda}\); it
+varies continuously by inversion in operator norm. The minimum, denoted
+\(e(m,\lambda)\), is continuous and differentiable in the interior with
+respect to \(\lambda\), with derivative
+\(B_m(p_{m,\lambda})-A_m(p_{m,\lambda})\). This follows by the chain
+rule: the derivative of the minimizer has mass zero, and stationarity
+kills that term. Inversion is differentiable since the operator is
+uniformly coercive and depends polynomially on the two parameters.
+
+\textbf{Interior contact, not merely a near-root.} At \(m_-,\lambda_0\)
+the S34 residual lower test gives \(e>2.16\,10^{-16}\). At \(m_+\) and
+both side endpoints the signed trial \(p_0\) gives
+\(Y<-1.68\,10^{-15}\); the same is true all along that edge by affinity
+in \(\lambda\). On each vertical side
+\(\lambda=\lambda_0+\sigma10^{-5}\), \(\sigma=\pm1\), use the fixed
+trial \(p_0-\sigma5\,10^{-6}f\), \(f(x)=x(1-x)-1/6\). It has mass one
+because \(\int f=0\). Its quadratic value is at most
+\(Y(p_0)+2d\langle f,(K+T)p_0\rangle+3d^2\|f\|^2\) with
+\(d=-\sigma5\,10^{-6}\), since \(\|K+T\|\le3\). All four side-corner
+bounds are below \(-6.45\,10^{-13}\). The side trials are fixed in
+\(m\), and \(T\) is affine in \(m\) at fixed \(\lambda\) (the
+coefficients \(cw,c(1-w)\) are affine). Thus the side minima are
+strictly negative for every \(m\) in the rectangle. The continuous
+function \(\max_\lambda e(m,\lambda)\) has an interior zero \(m_*\), and
+at that point any maximizing \(\lambda_*\) lies in the interior of its
+interval. Hence \(e=0=\partial_\lambda e\). Solving the two linear
+equations gives \(A_{m_*}(p_*)=B_{m_*}(p_*)=0\).
+
+\textbf{Signed minimizers really are positive here.} Put
+\(f_*=p_{m,\lambda}-p_0\) and \(Z=P_{\mathbf1^\perp}(K+T)p_0\). The
+four-corner computation gives \(\|Z\|_2<2\,10^{-6}\) and
+\(\|Z\|_\infty<.000342\) throughout the rectangle: \(Z\) is separately
+affine and lies in the convex hull of its corner values; on each cell
+use the absolute power-coefficient sum for the sup bound. Coercivity and
+stationarity give \(\|f_*\|_2\le\|Z\|_2/g<.000052\). To infer positivity
+one needs a \textbf{pointwise} estimate; the \(L^2\) bound alone is
+insufficient. On the two- and four-sheet blocks of S31, \(T\) is an
+ordinary symmetric matrix with diagonal
+\(d=(1-\lambda)m(1+h)+\lambda[1-c(wh+(1-w)s)]\); its negative
+off-diagonals on half and outer edges are
+\(a=-(1-\lambda)mh^2/(1-h)-\lambda cwh\), \(b=-\lambda c(1-w)s\). There
+is at most one edge of each type per row. Every corner has
+\(d-|a|-|b|>.067\); the bound extends over the rectangle by separate
+affinity and the fixed signs. Thus
+\(\|T^{-1}\|_{\infty\to\infty}\le1/.067\) on the six-cell
+representation, by taking a component of largest modulus on each finite
+fibre. Stationarity gives \(Tf_*=\gamma-Kf_*-Z\); averaging,
+\(|\gamma|\le3\|f_*\|_2\) because \(Z\) has mean zero. Also
+\(\|Kf_*\|_\infty\le\|f_*\|_2\), so \(\|f_*\|_\infty<.009\). The trial's
+minimum Bernstein bound is \(>.566\), so all the signed minimizers in
+this chart are strictly positive. Its \(n_0-J_h(p_0)>.045\) and
+\(\|I-D_h\|\le1\) likewise ensure \(n_*-J_h(p_*)>0\) at the contact.
+
+\textbf{From the dual zero to the actual optimum.} Define
+\(\alpha_*=n_*-J_h(p_*)\). At \(h=1/2\), \(B_h=F-(n-J_h)\); the actual
+unit slack at this charge is \(mB_h-C=-A_m\). The half-period slack
+equals the unit slack because \((1/h-1)\alpha=n-J_h\). Both are
+therefore zero. The canceled equality \(B_m=0\), with positive outer
+weight, now forces the actual outer slack to vanish. Since \(C>0\),
+\(F-C-\alpha_*=(1-m)C/m>0\). Thus this is a genuine common-charge
+admissible triple. Improving \(c_*=1-m_*\) would, by lowering a better
+feasible triple back to \(c_*\), give \emph{strict} slacks in all three
+tests (after lowering \(c\) by a factor \(1-\eta\) each slack is at
+least \(\eta(F-C-\alpha)>0\)). Both necessary signed forms would then be
+strictly negative, contradicting their convex combination's minimum
+zero. At \(c_*\) the signed minimizer is unique, so all feasible triples
+at the optimum have the same density. The unit upper bound and the
+half-period lower bound coincide there, fixing the charge as well.
+
+\textbf{No escape along weakly oscillatory sequences.} If
+\((p_k,\alpha_k,c_k)\) is a minimizing sequence, then \(m_k\to m_*\),
+\(n_k<3\) and \(Y_{m_k,\lambda_*}(p_k)\le0\) eventually. The operator
+derivative bound gives \(Y_{m_*,\lambda_*}(p_k)\le O(|m_k-m_*|)\). By
+stationarity and coercivity,
+\(Y_{m_*,\lambda_*}(p_k)\ge g\|p_k-p_*\|_2^2\). Hence strong
+convergence. The continuous half lower and unit upper endpoints for
+\(\alpha_k\) squeeze its limit to \(\alpha_*\). For any fixed \(j>0\),
+\(J_j\) is a bounded quadratic form, so any sequence attaining the base
+infimum while passing the extra set must pass every one of its tests in
+the same limit. Conversely the actual triple is a witness for every
+inequality \(H(j)\ge0\), where
+\(H(j)=F_*-C(p_*)-c_*(3-J_j(p_*))+(c_*/j-1)\alpha_*\). This proves the
+equivalence even for an uncountable extra family. Continuity of
+\(J_j(p_*)\) in \(j>0\) follows as in S34 from finite translation
+correlations.
+
+\textbf{An exact finite-dimensional description and finite phase count.}
+On each sheet block, write \(U=\beta\mathbf1-Kp_*=Tp_*\). On a base
+coordinate interval its entries are the shifted components of this same
+function on the physical cells. Since \((Kp_*)''=2p_*\), the vector
+field obeys \(U''=-2T^{-1}U\) there. Across the five physical joins
+impose continuity of \(U,U'\), with \(U'(0)=1\) and \(U'(1)=-1\).
+Conversely these conditions recover \(\int p=1\) and \(U+Kp\) constant,
+so the signed stationary problem on this chart is exactly a finite
+linear boundary problem for each pair \((m,\lambda)\). On the six sheets
+the density is analytic up to the endpoints and extends to an entire
+function of the sheet coordinate by the constant-coefficient ODE. For
+\(j\in[1/2,1]\), \(J_j=j(n+2R_j)\). Between consecutive differences of
+the six-cell endpoints, \(R_j\) integrates products of entire functions
+between affine endpoints, hence extends analytically across that closed
+subinterval. Each analytic piece of \(H\) either vanishes identically or
+has only finitely many zeros (compactness and the identity theorem).
+There are finitely many pieces; this proves the finite-component
+conclusion. A sharper next step is to isolate the zero count of \(H\)
+itself, including its contacts with .5, .92 and 1, by validated
+ODE/interval differentiation. The finite-component conclusion is not
+that count.
+
+\subsection{Classifying all periods}\label{classifying-all-periods}
+
+By S35 let \(p_*,\alpha_*,c_*\) denote the unique optimal triple,
+\(n_*=\|p_*\|^2\) and \(\alpha_*=n_*-J_h(p_*)\). Unit saturation
+simplifies the original slack divided by \(c_*>0\) to \[
+ G_*(j)=J_j(p_*)-n_*+(1/j-1)\alpha_*.
+\] It vanishes at all three base periods. The unique-triple criterion
+says exactly \(G_*\ge0\) admits a period, and all such periods may be
+imposed together. It is not sufficient merely to show that a trial
+changes sign.
+
+\textbf{A pointwise error and uniform variation bounds.} The true
+optimum is feasible at the S34 lower-\(c\) probe and hence
+\(\|f\|_2<R=2.2\,10^{-7}\) for \(f=p_*-p_0\). At the four corners
+re-enclose the projected trial residual \(Z\) by the maximum absolute
+Bernstein coefficient of each cell, instead of the absolute
+power-coefficient sum. This gives \(\|Z\|_\infty<.000005046\) throughout
+the rectangle, by separate affinity. The sheetwise diagonal dominance
+bound \(.067\) and the stationary equation from S35 then give \[
+ \|f\|_\infty \le (4R+.000005046)/.067 < e=.00009.
+\] This essential supremum controls both one-sided traces inside the
+polynomial/analytic cells. The trial has \(\|p_0\|_\infty<1.281\) and
+zero-extended \({\rm TV}(p_0)<5.868\): use the Bernstein maximum for the
+former and the sum of absolute jumps and integrated absolute derivative
+coefficient bounds for the latter. The stationary relation
+\(Tp_*=\beta-Kp_*\) on translated sheets gives
+\(\|p_*'\|_\infty\le1/.067\) inside the cells, because
+\(|(Kp_*)'|\le\int p_*=1\). There are five internal jumps and two
+endpoint jumps, each of magnitude at most \(1.282\) since \(p_*\) is
+positive and bounded above by \(1.281+e\). Hence
+\({\rm TV}(p_*)\le1/.067+7(1.282)\), and
+\({\rm TV}(p_0)+{\rm TV}(p_*)<30\).
+
+\textbf{Derivative transfer without assuming \(f'\) is small.} Write
+\(R_p(t)=\int p(x)p(x+t)\,dx\), using zero extensions. For each shift
+\(t\), \(|R_*(t)-R_0(t)|\le3R\). More importantly, \(R_*-R_0\) is
+globally Lipschitz with constant \(30e\): split the difference as
+\(\int f(x)p_*(x+t)\,dx+\int p_0(x)f(x+t)\,dx\). In the second term
+change variables to shift \(p_0\), not \(f\); then use
+\(\|\tau_\delta p-p\|_1\le{\rm TV}(p)|\delta|\) on both terms.
+Consequently the difference of the derivatives has absolute value at
+most \(30e\) almost everywhere. Also
+\(|n_*-n_0|,|\alpha_*-\alpha_0|\le3R\), where \(\alpha_0=n_0-J_h(p_0)\),
+since \(\|I-D_h\|\le1\). For \(j\in[.5,1]\), \(J_j=j(n+2R_p(j))\), while
+for \(j\in[.48,.5]\) there is one more term \(2jR_p(2j)\). The folded
+expressions agree at .5. For \(G_0(j)=J_j(p_0)-n_0+(1/j-1)\alpha_0\),
+these estimates imply, almost everywhere, \[
+ |G_*'-G_0'|<
+ \begin{cases}
+ 15R+3(30e)+3R/.48^2<.009,&.48<j<.5,\\
+ 9R+2(30e)+3R/.5^2<.006,&.5<j<1.
+ \end{cases}
+\] The term \(3(30e)\) uses \(6j\le3\) for the short-period piece. Both
+functions are Lipschitz on this compact range, so strict derivative
+signs almost everywhere imply strict monotonicity on closed pieces,
+including endpoints with one-sided slopes.
+
+\textbf{Six derivative certificates.} On each interval the S33 checker
+computes the physical polynomial \(R_0(j)\) by exact shifted cell-pair
+integration; also compute \(R_0(2j)\) by polynomial composition on the
+first piece. No endpoint-difference breakpoint of either relevant shift
+lies inside any piece. For sign \(\sigma\), form
+\(\sigma[j^2 J_j'(p_0)-\alpha_0]\); this is a polynomial of degree at
+most seventeen. Its least Bernstein coefficient divided by the square of
+the \emph{right} endpoint is a lower bound for \(\sigma G_0'(j)\).
+Respectively the following bounds hold:
+
+\begin{longtable}[]{@{}lcr@{}}
+\toprule\noalign{}
+Interval & Sign & Lower bound before transfer \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\([.48,.5]\) & \(-\) & .3524 \\
+\([.5,.500013]\) & \(+\) & .3531 \\
+\([.721348,.721376]\) & \(-\) & .2088 \\
+\([.9199959,.92]\) & \(+\) & .4369 \\
+\([.92,.9200092]\) & \(-\) & .1925 \\
+\([.9999922,1]\) & \(+\) & .2488 \\
+\end{longtable}
+
+Thus even the smallest margin stays positive after derivative transfer.
+Together with \(G_*(h)=G_*(s)=G_*(1)=0\), these one-sided slopes give
+the signs in all the collars next to the three base periods. On the
+central interval \(G_*\) decreases strictly. At its left endpoint S34's
+uniform admission slack is strictly positive, not merely nonnegative:
+its comparison tests at \(u>c_*\) had uniformly positive slack and
+scaling down \(c\) preserves strict positivity. At the right endpoint
+the necessary exclusion bound rules out the base optimum, so \(G_*<0\).
+Continuity supplies exactly one zero \(\chi\). The S34 interior ranges
+fill the remaining intervals up to 1 without a sampling assumption.
+
+\textbf{All other positive periods.} For \(j\le .48\), Cauchy--Schwarz
+on the folded period gives \(J_j\ge (\int p_*)^2=1\). As \(n_*<1.048\)
+and \(\alpha_*>.04538\), \(G_*(j)\ge1-1.048+(1/.48-1).04538>0\). For
+\(j\ge1\) the copies do not overlap, so \(J_j=jn_*\) and
+\(G_*(j)=(j-1)(n_*-\alpha_*/j)\). This is positive for \(j>1\) since
+\(0<\alpha_*=n_*-J_h(p_*)<n_*\). The endpoint \(1\) passes with
+equality. This proves the claimed classification on the whole positive
+axis, by the preceding localization and contact theorems.
+
+\subsection{Verification and limits}\label{verification-and-limits}
+
+The scripts and reference outputs accompany this paper. Run
+\texttt{s31.py}, \texttt{base\_contract.py}, \texttt{direct.py},
+\texttt{s34.py}, \texttt{s35.py}, \texttt{s36.py} and
+\texttt{independent.py} with Python 3 from the verification directory.
+The last checker independently integrates the square of the folded trial
+on every physical cut, including three copies when the period is below
+one half. It reconstructs the six derivative polynomials by Newton
+interpolation of the exact degree-at-most-17 polynomial \(jG_0(j)\). The
+absence of interior changes of cell order is checked before
+interpolation. It verifies all 108 derivative controls without importing
+the overlap-polynomial or S36 code. The quadrature here is polynomial
+integration with rational coefficients, not point sampling of an unknown
+function.
+
+This result concerns a static one-charge relaxation. It neither computes
+the optimum with all periods nor changes the RH-conditional arithmetic
+slope bound in
+\href{https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.72}{S12}.
+The numerical crossover and the gaps refer only to this base.
+AI-assisted research draft; not human peer reviewed.
+
+\end{document}
