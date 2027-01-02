@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.85 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.86 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.86: Three lattice periods with one gap charge
+
+[Companion PDF](paper/Three-Period-Relaxation-v0.1.86.pdf) · [TeX](paper/Three-Period-Relaxation-v0.1.86.tex) · [Markdown](paper/Three-Period-Relaxation-v0.1.86.md).
+
+For periods 1, π²/12 and 1/2, the relaxed infimum of 2/c lies in (2.37293523051837, 2.37293523051849). A full-space dual bound and a feasible common-charge trial certify opposite endpoints. Only the lower side applies to the all-site method. Neither endpoint changes the arithmetic slope bounds. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.85: The sharp balanced two-lattice relaxation for affine-window certificates
 

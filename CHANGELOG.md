@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.86 — 2 January 2027
+
+- For periods 1, π²/12 and 1/2, the relaxed infimum of 2/c lies in (2.37293523051837, 2.37293523051849). A full-space dual bound and a feasible common-charge trial certify opposite endpoints. Only the lower side applies to the all-site method. Neither endpoint changes the arithmetic slope bounds.
+
 ## v0.1.85 — 2 January 2027
 
 - The two necessary Parseval tests have a sharp common generator floor between 2.36484579422550 and 2.36484579422551. A unique positive density attains it and both periods bind. The finite-site certificate optimum and the arithmetic bounds remain unchanged.

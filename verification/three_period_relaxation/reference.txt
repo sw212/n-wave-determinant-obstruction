@@ -1,0 +1,6 @@
+sheet count, principal lower bounds 4 ['0.140782392', '0.014963578', '0.002106131', '0.000132065']
+sheet count, principal lower bounds 2 ['0.140782392', '0.014963578']
+rank-one relative norm 0.7134303364232066 0.7712857713225144
+saddle residual squared 2.4483236109798e-17 2.4483236109828e-17 certified surplus 2.3977867829311618e-14
+two primal surpluses at upper endpoint -4.955432929435865e-14 -7.534816153964e-14
+three-period infimum inside 2.372935230518371 2.372935230518484

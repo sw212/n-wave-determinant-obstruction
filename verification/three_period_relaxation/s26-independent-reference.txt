@@ -1,0 +1,4 @@
+degree count 4 half-swap norm squared 0.0501694991
+degree count 6 half-swap norm squared 0.0501688307
+degree count 9 half-swap norm squared 0.0501688251
+degree count 12 half-swap norm squared 0.0501688251
