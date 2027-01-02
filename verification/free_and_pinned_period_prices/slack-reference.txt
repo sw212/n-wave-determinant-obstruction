@@ -1,0 +1,3 @@
+128 exact dual-slack calibrations; all chart weights above .12 at corners.
+Every pinned-gradient cut misses the crossing by more than .018.
+Crossing gradient jump exceeds .80; four transferred slope margins exceed .18.

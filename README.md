@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.90 · 2 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.91 · 2 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.91: Quadratic and linear costs of additional periods at a sampling optimum
+
+[Companion PDF](paper/Free-and-Pinned-Period-Prices-v0.1.91.pdf) · [TeX](paper/Free-and-Pinned-Period-Prices-v0.1.91.tex) · [Markdown](paper/Free-and-Pinned-Period-Prices-v0.1.91.md).
+
+At the unique three-period optimum, entering the forbidden set at the free crossing costs quadratically, while perturbing either pinned endpoint costs linearly. A compressed inverse quadratic form gives the exact leading coefficient at the free crossing, uniformly for arbitrary simultaneous additions in its right collar. These are costs in the fixed one-charge sampling relaxation, not the arithmetic slope. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.90: The complete additional-period test for a three-period sampling optimum
 

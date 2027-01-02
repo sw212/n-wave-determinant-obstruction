@@ -1,0 +1,3 @@
+96 exact constrained quadratic minimizers agree by saddle-point and tangent-basis solves.
+96 opposite-normal second-order pin corrections reproduce the exact common slack.
+The crossing bracket contains no correlation breakpoint; rigorous D < 207 and free coefficient > 0.00023.
