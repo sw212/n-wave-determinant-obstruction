@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.85 — 2 January 2027
+
+- The two necessary Parseval tests have a sharp common generator floor between 2.36484579422550 and 2.36484579422551. A unique positive density attains it and both periods bind. The finite-site certificate optimum and the arithmetic bounds remain unchanged.
+
 ## v0.1.84 — 2 January 2027
 
 - The exact varying-denominator relaxation has a unique positive optimizer with strict slack in the norm-plus-distance budget. Its ratio is between 0.001119357047693 and 0.001119357047695. The method-output floor exceeds 2.36424928296492; the arithmetic bounds remain unchanged.

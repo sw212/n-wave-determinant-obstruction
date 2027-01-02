@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.84 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.85 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.85: The sharp balanced two-lattice relaxation for affine-window certificates
+
+[Companion PDF](paper/Balanced-Two-Lattice-Relaxation-v0.1.85.pdf) · [TeX](paper/Balanced-Two-Lattice-Relaxation-v0.1.85.tex) · [Markdown](paper/Balanced-Two-Lattice-Relaxation-v0.1.85.md).
+
+The two necessary Parseval tests have a sharp common generator floor between 2.36484579422550 and 2.36484579422551. A unique positive density attains it and both periods bind. The finite-site certificate optimum and the arithmetic bounds remain unchanged. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.84: The varying-denominator affine-window relaxation has an attained positive generator
 

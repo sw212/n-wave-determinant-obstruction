@@ -1,0 +1,188 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=0.8in]{geometry}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={The sharp balanced two-lattice relaxation for affine-window certificates},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The sharp balanced two-lattice relaxation for affine-window
+certificates}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{D31-S25}
+\author{}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\textbf{Theorem.} On \(I=[-1/2,1/2]\) write \(n=\|p\|^2\), \(F=3-n\),
+\(C=\iint|x-y|p(x)p(y)\,dx\,dy\), \(R_d=\int p(x)p(x+d)\,dx\) (zero
+extension), \(t=\pi^2/72\), \(d=6t\), \(a=(1-d)/6\). Generator
+admissibility means \(p\ge0\), mass one, \(n+C<3\). The \emph{sharp
+generator minimum} of \[
+\max\{C,\ C+a n-2tR_d\}/F
+\] is a number \(\mu_*\) with
+\(2.36484579422550<2/(1-\mu_*)<2.36484579422551\). It is attained at one
+positive normalized generator with \(a n=2tR_d\). The endpoint fractions
+in the max are exactly
+\href{https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.79}{S19,
+equation (1)}, not the all-site inequalities; \(2/c\) is at least this
+floor by S19 if \(c>d\) and trivially otherwise. This also saturates the
+pair of underlying \textbf{upper-bounded Parseval sums} with a common
+nonnegative gap charge, but not necessarily any finite-lag pair sums or
+the original all-site class. The arithmetic lower and RH upper bounds do
+not change.
+
+\textbf{Reduction.} Put \(L=1/2\), \(h=d-L\), \(\ell=(1-d)/2\),
+\(N_\beta=C+\beta(a n-2tR_d)\), \(0\le\beta\le1\). For fixed
+\(\beta,\mu\) minimize \(N_\beta-\mu F\) on the affine mass-one real
+space. At a stationary point, \(V(x)=\int |x-y| p(y)\,dy\) obeys \[
+V+up-\alpha S p=\Lambda,\qquad V''=2p,\quad u=\mu+\beta a,\quad\alpha=\beta t,
+\] where \(Sp(x)=p(x+d)+p(x-d)\). Pair with \(p\) to see that the
+minimized surplus is \(\Lambda-3\mu\).
+
+\textbf{Even inhomogeneous solution.} Let \(k=\sqrt{2/u}\),
+\(k_+=\sqrt{2/(u-\alpha)}\), \(k_-=\sqrt{2/(u+\alpha)}\). On \([0,h]\)
+one has \(V=\Lambda+D\cos(kx)\) by symmetry. On \([h,d/2]\) use
+\(Y=V(d-x)\) and \(W=V+Y-2\Lambda\), \(Z=V-Y\). The equations are
+\(W''=-k_+^2 W\), \(Z''=-k_-^2 Z\) with \(W'(d/2)=Z(d/2)=0\). An even
+unit-mass density yields \(V(L)=L\), \(V'(L)=1\). At \(h\), \(Y=L\),
+\(Y'=-1\). Write \(v=\cos(kh)\) and \(v'=-k\sin(kh)\). Then
+\(W=Dv+L-\Lambda\), \(W'=Dv'-1\), \(Z=Dv+\Lambda-L\), \(Z'=Dv'+1\).
+Solving the two terminal conditions for \(D,\Lambda\) gives the 2-by-2
+matrix and right-hand side in the checker. Conversely the potential
+constructed this way has \(V''=2p\) and its endpoint value and
+derivative give mass one and the correct convolution constant. In
+particular it is an actual Euler solution, not just a pointwise guess.
+
+\textbf{Coercivity on all signed perturbations.} Work in the rectangle
+\(.839\le\beta\le.928\), \(.1540\le\mu\le.1545\). There \(u>\alpha\),
+\(\|S\|\le1\) because opposite end intervals are disjoint, and the
+compact distance-kernel perturbation of \(uI-\alpha S\) (compressed to
+zero mean) has positive essential lower bound. At \(\beta_0=1-\theta\)
+from S23 one has \(N_{\beta_0}=rF+E\) exactly. Since \(\mu>r\), the
+\href{https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.83}{S23
+signed Hessian gap} gives a positive starting point for each fixed
+\(\mu\). Along the segment in \(\beta\) the lowest eigenvalue cannot
+cross zero without a zero eigenfunction. Reflection commutes with the
+quadratic. An even zero eigenfunction solves the preceding transmission
+system with \(V(L)=V'(L)=0\) and constant multiplier; the same even
+2-by-2 determinant must vanish. For an odd zero eigenfunction the
+multiplier is zero; \(V=D\sin(kx)\) in the center. At \(h\) the
+reflected potential value \(Y=b_0\) is free while \(Y'=0\) (the physical
+mass is zero). The shifted density on the opposite wing now enters with
+a minus sign. Thus \(W=V+Y\) propagates with \(k_-\), \(Z=V-Y\) with
+\(k_+\), initialized by \(W=D\sin(kh)+b_0\), \(Z=D\sin(kh)-b_0\),
+\(W'=Z'=D k\cos(kh)\). The same terminal conditions determine a
+homogeneous 2-by-2 matrix in \(D,b_0\). The directed checker covers the
+entire rectangle in 20 \(\beta\) intervals: even determinant in
+\((-4.59,-4.24)\), odd determinant in \((-.411,-.335)\). No zero
+crossing; the unique affine minimizer is even everywhere in this
+rectangle. No assumption of generator positivity is needed to invoke
+coercivity.
+
+\textbf{Balancing the two tests.} Define \(g(\beta)=\inf N_\beta/F\)
+over admissible generators. As an infimum of affine functions of
+\(\beta\), it is concave. Near \(b=.92678406\) set \(e=10^{-7}\). For
+every \(\beta\in[b-2e,b+e]\) the strict signs of \(\Lambda-3\mu\) are
+opposite at \(.1540\) and \(.1545\). Over this narrow maximizing-weight
+rectangle, both one-sided central/wing densities evaluated from the
+explicit \(W,Z\) formula over 16 closed time cells in each interval lie
+in \((.386,1.418)\) a.e. Thus \(F>0\) and \(n+C<3\) by mass one,
+positivity, and interval diameter one. For each such \(\beta\) a root is
+an attained admissible ratio and provides the \emph{global} lower bound
+on that ratio via the signed minimum. In particular \(g\) there is
+exactly that root. The root is differentiable since the minimized
+residual is analytic at its unique stationary solution, and
+\(\partial_\mu(\Lambda-3\mu)=-F<0\) by stationarity. Its derivative is
+\((a n-2tR_d)/F\) at the minimizer.
+
+The directed roots at \(b-e\) and \(b+e\) are both strictly below the
+root at \(b\). Concavity localizes every possible maximizing \(\beta\)
+to \((b-e,b+e)\); at the maximum \(g'=0\), so \(a n=2tR_d\). Every
+admissible generator satisfies the minimax lower bound by domination of
+this convex mix. At the positive optimizer, the two expressions
+coincide, attaining the lower bound. Every minimax optimizer must
+minimize this fixed mix, hence uniqueness of the density. A lower
+enclosure is \(g(b)\); an upper enclosure is
+\(g(b-e)+2[g(b-e)-g(b-2e)]\), using the concave upper secant extension
+to the right of \(b-e\). The directed checker gives the displayed output
+bracket after \(2/(1-\mu)\). No assertion of uniqueness of the
+maximizing weight is needed.
+
+\textbf{Which two lattice tests are sharp?} At balance,
+\(J_d=d(n+2R_d)=n=J_1\). For the two necessary Parseval tests alone,
+take common charge \(\Gamma=0\), intercept \(a'=n-1<2\). The bounds
+\(a'\le J_j-1+2\pi\Gamma/j\) at \(j=1,d\) both bind; then
+\(c=(F-C)/(2-a')=1-C/F=1-\mu_*\). They do \emph{not} say an original
+finite configuration and common weights exist that achieve both full
+Fourier sums. Subsequent research should go directly to a third period,
+the finite-lag tail, or constraints varying the configurations
+continuously. For a third period \(s\) an immediate specific test at the
+balanced optimizer is the sign of \(J_s-n\); a strict deficit prevents
+simultaneous equality at \(\Gamma=0\).
+
+\textbf{Independent check.} A physical-space Legendre calculation
+enforces the mass constraint by a bordered solve and tests both
+reflection sectors, without using the shooting equations. A second
+calculation on the full interval integrates the original two kernels
+exactly on pairs of constant cells, imposes mass against cell lengths,
+and balances the derivative directly. These are numerical checks; only
+the outward rational enclosures certify the displayed decimals. This is
+a result about two necessary tests on an affine-window certificate, not
+a revised zeta estimate or an all-site optimizer. Human review is
+pending.
+
+\end{document}

@@ -1,0 +1,4 @@
+cells 48 weight 0.92533136 floor 2.364996534 range 0.5129 1.3407
+cells 96 weight 0.92641995 floor 2.364883584 range 0.4983 1.3439
+cells 192 weight 0.92669297 floor 2.364855248 range 0.4909 1.3447
+Exact cell-pair integrals, unrestricted real trial vectors. Numerical consistency check only.
