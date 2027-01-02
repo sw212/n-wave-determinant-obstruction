@@ -1,7 +1,7 @@
 cff-version: "1.2.0"
 message: "Please cite the versioned research draft when referring to the proposed result or its verification code."
 title: "A finite-separability obstruction for the N-wave determinant"
-version: "0.1.87"
+version: "0.1.88"
 authors:
   - family-names: "Welsh"
     given-names: "Stefan"
@@ -223,6 +223,14 @@ references:
     year: 2027
     version: "0.1.87"
     url: "https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.87"
+  - type: generic
+    title: "Opposite charge slopes and individually necessary lattice periods"
+    authors:
+      - family-names: "Welsh"
+        given-names: "Stefan"
+    year: 2027
+    version: "0.1.88"
+    url: "https://github.com/sw212/n-wave-determinant-obstruction/releases/tag/v0.1.88"
 preferred-citation:
   type: generic
   title: "A finite-separability obstruction for the N-wave determinant"

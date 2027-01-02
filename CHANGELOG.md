@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.88 — 2 January 2027
+
+- In the six-period one-charge relaxation the infimum of 2/c lies strictly between 2.3737355375204 and 2.376099. For the base periods 1, .5 and .92 its value lies in (2.3735432401013, 2.3735432401017); every individual extra period in [.800,.842] raises it to at least 2.3735432541858. No actual arithmetic bound changes.
+
 ## v0.1.87 — 2 January 2027
 
 - In the five-period relaxation, the infimum of 2/c lies in (2.37332511586300, 2.37332511586305). Omitting either .840 or .842 strictly reduces the infimum, even retaining the old irrational period. Adding the old period leaves the joint infimum unchanged. Only the lower side transfers to the all-site method; this is not a new arithmetic slope bound.

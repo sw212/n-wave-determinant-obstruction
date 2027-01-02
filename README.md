@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.87 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.88 · 2 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.88: Opposite charge slopes and individually necessary lattice periods
+
+[Companion PDF](paper/Opposite-Charge-Slopes-and-Lattice-Periods-v0.1.88.pdf) · [TeX](paper/Opposite-Charge-Slopes-and-Lattice-Periods-v0.1.88.tex) · [Markdown](paper/Opposite-Charge-Slopes-and-Lattice-Periods-v0.1.88.md).
+
+In the six-period one-charge relaxation the infimum of 2/c lies strictly between 2.3737355375204 and 2.376099. For the base periods 1, .5 and .92 its value lies in (2.3735432401013, 2.3735432401017); every individual extra period in [.800,.842] raises it to at least 2.3735432541858. No actual arithmetic bound changes. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.87: Two nearby lattice periods are independently necessary
 
