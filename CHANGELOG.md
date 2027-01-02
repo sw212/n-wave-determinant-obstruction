@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.83 — 2 January 2027
+
+- Retaining the full spread kernel and every antiperiodic mode leaves a strictly convex real mass-one relaxation. Its unique minimizer is even and its energy is in (0.00213698058297685, 0.00213698058297688), giving a method-output floor above 2.36410712720346. The arithmetic lower and RH-conditional upper bounds remain 2 and 2.389446297372029….
+
 ## v0.1.82 — 2 January 2027
 
 - Three scalar shooting unknowns solve the complete odd spectral relaxation. The energy equals the endpoint-gauged multiplier and gives an affine-window method-output floor in (2.36256223721850, 2.36256223721853). The arithmetic lower and RH-conditional upper bounds remain 2 and 2.389446297372029.

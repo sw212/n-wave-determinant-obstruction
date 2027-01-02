@@ -1,0 +1,1 @@
+14 direct mass-constrained Galerkin solves, independently integrating both positive-part triangles. Both 36-dimensional objectives agree with the transmission value within 1e-13.

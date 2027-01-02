@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.82 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.83 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.83: Retaining the entire pair-spread kernel in the affine-window relaxation
+
+[Companion PDF](paper/Pair-Spread-Transmission-v0.1.83.pdf) · [TeX](paper/Pair-Spread-Transmission-v0.1.83.tex) · [Markdown](paper/Pair-Spread-Transmission-v0.1.83.md).
+
+Retaining the full spread kernel and every antiperiodic mode leaves a strictly convex real mass-one relaxation. Its unique minimizer is even and its energy is in (0.00213698058297685, 0.00213698058297688), giving a method-output floor above 2.36410712720346. The arithmetic lower and RH-conditional upper bounds remain 2 and 2.389446297372029…. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.82: Three-scalar solution of the full odd spectral relaxation
 
