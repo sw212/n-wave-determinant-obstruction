@@ -1,0 +1,3 @@
+S28 exact signed-normalized residual squared 1.250133269113e-17 lower surplus 2.893861703683e-14 direct folds 1.002993695738 1.032557086581
+S29 exact signed-normalized residual squared 1.077775826468e-20 lower surplus 4.477751020299e-15 direct folds 1.002916966133 1.032518020833 1.032621419794
+Deletion of .84: rational retained tests have minimum slack 3.808226923850e-09

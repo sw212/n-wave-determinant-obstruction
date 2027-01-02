@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.86 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.87 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.87: Two nearby lattice periods are independently necessary
+
+[Companion PDF](paper/Two-Nearby-Parseval-Periods-v0.1.87.pdf) · [TeX](paper/Two-Nearby-Parseval-Periods-v0.1.87.tex) · [Markdown](paper/Two-Nearby-Parseval-Periods-v0.1.87.md).
+
+In the five-period relaxation, the infimum of 2/c lies in (2.37332511586300, 2.37332511586305). Omitting either .840 or .842 strictly reduces the infimum, even retaining the old irrational period. Adding the old period leaves the joint infimum unchanged. Only the lower side transfers to the all-site method; this is not a new arithmetic slope bound. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.86: Three lattice periods with one gap charge
 

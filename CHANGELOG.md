@@ -1,5 +1,9 @@
 # Revision history
 
+## v0.1.87 — 2 January 2027
+
+- In the five-period relaxation, the infimum of 2/c lies in (2.37332511586300, 2.37332511586305). Omitting either .840 or .842 strictly reduces the infimum, even retaining the old irrational period. Adding the old period leaves the joint infimum unchanged. Only the lower side transfers to the all-site method; this is not a new arithmetic slope bound.
+
 ## v0.1.86 — 2 January 2027
 
 - For periods 1, π²/12 and 1/2, the relaxed infimum of 2/c lies in (2.37293523051837, 2.37293523051849). A full-space dual bound and a feasible common-charge trial certify opposite endpoints. Only the lower side applies to the all-site method. Neither endpoint changes the arithmetic slope bounds.

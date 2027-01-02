@@ -1,0 +1,10 @@
+sheet count, principal lower bounds 4 ['0.140855147', '0.014882184', '0.002096028', '0.000116530']
+sheet count, principal lower bounds 2 ['0.140855147', '0.014882184']
+rank-one relative norm 0.7272688740440135 0.7555096721690548
+saddle residual squared 1.250133269112e-17 1.2501332691151e-17 certified surplus 2.893861703683362e-14
+two primal surpluses at upper endpoint -5.144112893137319e-14 -1.6390545725637083e-14
+old period B and primal slack 1.92496357210393 1.92496357210393 0.0001566951451840398
+three and four-period method bracket 2.373288850841444 2.3732888508415564
+uniform signed L2 radius 8e-06 prior-period surplus after perturbation 0.00010869514510704125
+interval [0.8,0.825], minimum Bernstein numerator, uniform slack 1.9043649383269682e-05 4.721824691634841e-05
+fifth period, maximum near-optimal slack and resulting floor 0.842 -0.00013265244763643752 2.373288850869719
