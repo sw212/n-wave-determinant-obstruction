@@ -1,0 +1,1 @@
+14 independent mass-constrained Galerkin solves; both 36-dimensional direct objectives agree with the transmission certificate within 1e-13.

@@ -1,8 +1,14 @@
 # A finite-separability obstruction for the N-wave determinant
 
-**Stefan Welsh · Research collection v0.1.81 · 1 January 2027 (main manuscript v0.1.60)**
+**Stefan Welsh · Research collection v0.1.82 · 1 January 2027 (main manuscript v0.1.60)**
 
 [Read the paper](paper/N-Wave-Determinant-Obstruction-v0.1.60.pdf) · [LaTeX source](paper/N-Wave-Determinant-Obstruction-v0.1.60.tex) · [Verification](verification) · [Citation](CITATION.cff)
+
+## Companion v0.1.82: Three-scalar solution of the full odd spectral relaxation
+
+[Companion PDF](paper/Three-Scalar-Transmission-v0.1.82.pdf) · [TeX](paper/Three-Scalar-Transmission-v0.1.82.tex) · [Markdown](paper/Three-Scalar-Transmission-v0.1.82.md).
+
+Three scalar shooting unknowns solve the complete odd spectral relaxation. The energy equals the endpoint-gauged multiplier and gives an affine-window method-output floor in (2.36256223721850, 2.36256223721853). The arithmetic lower and RH-conditional upper bounds remain 2 and 2.389446297372029. Earlier core and companions unchanged. This is a static sampling result, not an N-wave dynamical claim.
 
 ## Companion v0.1.81: A finite residual identity for the full odd spectral relaxation
 
